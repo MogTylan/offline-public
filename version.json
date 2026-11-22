@@ -1,7 +1,7 @@
 {
-  "versionCode": 122,
-  "versionName": "2.0.34\n\n• Carte : s'ouvre sur une position envoyée par une autre application (CoMaps, Google Maps…)\n• Téléphone couché : plein écran sur toutes les pages, un appui fait revenir les barres\n• Barres du téléphone toujours affichées, à la couleur d'Offline",
-  "version": "2.0.34",
-  "notes": "• Carte : s'ouvre sur une position envoyée par une autre application (CoMaps, Google Maps…)\n• Téléphone couché : plein écran sur toutes les pages, un appui fait revenir les barres\n• Barres du téléphone toujours affichées, à la couleur d'Offline",
-  "apk": "https://github.com/MogTylan/offline-public/releases/download/v2.0.34/offline-2.0.34.apk"
+  "versionCode": 123,
+  "versionName": "2.0.35\n\nAccueil et Outils : icônes sans contour\nBarre du bas : SOS à gauche, Accueil au centre\nMes documents : un dossier du téléphone, cherchable par nom et par contenu\nMédicaments : la base publique de l'ANSM, sans réseau, aussi dans la recherche\nBatterie : niveau à jour sur les Xiaomi",
+  "version": "2.0.35",
+  "notes": "Accueil et Outils : icônes sans contour\nBarre du bas : SOS à gauche, Accueil au centre\nMes documents : un dossier du téléphone, cherchable par nom et par contenu\nMédicaments : la base publique de l'ANSM, sans réseau, aussi dans la recherche\nBatterie : niveau à jour sur les Xiaomi",
+  "apk": "https://github.com/MogTylan/offline-public/releases/download/v2.0.35/offline-2.0.35.apk"
 }
