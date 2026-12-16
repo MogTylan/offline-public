@@ -1,7 +1,7 @@
 {
-  "versionCode": 136,
-  "versionName": "2.48\n\nAmélioration de l'écran de démarrage\nIcône des notifications agrandie",
-  "version": "2.48",
-  "notes": "Amélioration de l'écran de démarrage\nIcône des notifications agrandie",
-  "apk": "https://github.com/MogTylan/offline-public/releases/download/v2.48/offline-2.48.apk"
+  "versionCode": 137,
+  "versionName": "2.49\n\nSynchronisation : date de la dernière mise à jour affichée hors connexion",
+  "version": "2.49",
+  "notes": "Synchronisation : date de la dernière mise à jour affichée hors connexion",
+  "apk": "https://github.com/MogTylan/offline-public/releases/download/v2.49/offline-2.49.apk"
 }
