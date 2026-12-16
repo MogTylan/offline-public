@@ -1,7 +1,7 @@
 {
-  "versionCode": 137,
-  "versionName": "2.49\n\nSynchronisation : date de la dernière mise à jour affichée hors connexion",
-  "version": "2.49",
-  "notes": "Synchronisation : date de la dernière mise à jour affichée hors connexion",
-  "apk": "https://github.com/MogTylan/offline-public/releases/download/v2.49/offline-2.49.apk"
+  "versionCode": 138,
+  "versionName": "2.50\n\nRéglages : thème, couleur et lisibilité séparés\nAmélioration de l'accueil en mode paysage\nAmélioration de l'écran de démarrage\nDéplacement des tuiles du tableau de bord corrigé",
+  "version": "2.50",
+  "notes": "Réglages : thème, couleur et lisibilité séparés\nAmélioration de l'accueil en mode paysage\nAmélioration de l'écran de démarrage\nDéplacement des tuiles du tableau de bord corrigé",
+  "apk": "https://github.com/MogTylan/offline-public/releases/download/v2.50/offline-2.50.apk"
 }
