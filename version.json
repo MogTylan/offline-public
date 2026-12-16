@@ -1,7 +1,7 @@
 {
-  "versionCode": 123,
-  "versionName": "2.0.35\n\nAccueil et Outils : icônes sans contour\nBarre du bas : SOS à gauche, Accueil au centre\nMes documents : un dossier du téléphone, cherchable par nom et par contenu\nMédicaments : la base publique de l'ANSM, sans réseau, aussi dans la recherche\nBatterie : niveau à jour sur les Xiaomi",
-  "version": "2.0.35",
-  "notes": "Accueil et Outils : icônes sans contour\nBarre du bas : SOS à gauche, Accueil au centre\nMes documents : un dossier du téléphone, cherchable par nom et par contenu\nMédicaments : la base publique de l'ANSM, sans réseau, aussi dans la recherche\nBatterie : niveau à jour sur les Xiaomi",
-  "apk": "https://github.com/MogTylan/offline-public/releases/download/v2.0.35/offline-2.0.35.apk"
+  "versionCode": 124,
+  "versionName": "2.0.36\n\nDictionnaire : termes médicaux, français complet, anglais, espagnol, allemand, italien\nAppui long sur un mot : sa définition, comme sur une liseuse\nTraduction : définition d'un mot sélectionné ou touché\nFiches : lecture à voix haute, partie par partie",
+  "version": "2.0.36",
+  "notes": "Dictionnaire : termes médicaux, français complet, anglais, espagnol, allemand, italien\nAppui long sur un mot : sa définition, comme sur une liseuse\nTraduction : définition d'un mot sélectionné ou touché\nFiches : lecture à voix haute, partie par partie",
+  "apk": "https://github.com/MogTylan/offline-public/releases/download/v2.0.36/offline-2.0.36.apk"
 }
