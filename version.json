@@ -1,7 +1,7 @@
 {
-  "versionCode": 140,
-  "versionName": "2.52\n\nBibliothèque : recherche dans les médicaments, dictionnaires et documents\nRecherche : la fiche qui porte le nom cherché arrive en premier",
-  "version": "2.52",
-  "notes": "Bibliothèque : recherche dans les médicaments, dictionnaires et documents\nRecherche : la fiche qui porte le nom cherché arrive en premier",
-  "apk": "https://github.com/MogTylan/offline-public/releases/download/v2.52/offline-2.52.apk"
+  "versionCode": 141,
+  "versionName": "2.53\n\nNouvel outil Stock : provisions, codes-barres, dates limites et rappels\nAmélioration des annonces et de la page Synchronisation",
+  "version": "2.53",
+  "notes": "Nouvel outil Stock : provisions, codes-barres, dates limites et rappels\nAmélioration des annonces et de la page Synchronisation",
+  "apk": "https://github.com/MogTylan/offline-public/releases/download/v2.53/offline-2.53.apk"
 }
