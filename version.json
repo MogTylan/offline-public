@@ -1,7 +1,7 @@
 {
   "versionCode": 134,
-  "versionName": "2.46\n\nAnimation de démarrage à chaque ouverture, environ 7 secondes, même si la synchronisation est déjà faite",
+  "versionName": "2.46\n\nAmélioration de l'animation de démarrage",
   "version": "2.46",
-  "notes": "Animation de démarrage à chaque ouverture, environ 7 secondes, même si la synchronisation est déjà faite",
+  "notes": "Amélioration de l'animation de démarrage",
   "apk": "https://github.com/MogTylan/offline-public/releases/download/v2.46/offline-2.46.apk"
 }
