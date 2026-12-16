@@ -1,7 +1,7 @@
 {
-  "versionCode": 125,
-  "versionName": "2.0.37\n\nMétéo › Ciel : soleil et lune sur l'image de l'appareil photo, avec leur course dans la journée\nCurseur pour voir où seront le soleil et la lune à une autre heure",
-  "version": "2.0.37",
-  "notes": "Météo › Ciel : soleil et lune sur l'image de l'appareil photo, avec leur course dans la journée\nCurseur pour voir où seront le soleil et la lune à une autre heure",
-  "apk": "https://github.com/MogTylan/offline-public/releases/download/v2.0.37/offline-2.0.37.apk"
+  "versionCode": 126,
+  "versionName": "2.0.38\n\nTableau de bord à gauche de l'accueil : cap, altitude, position, pression, soleil, vitesse en direct\nTuiles au choix, à déplacer, par un appui long\nVitesse : compteur avec maximum, moyenne et distance",
+  "version": "2.0.38",
+  "notes": "Tableau de bord à gauche de l'accueil : cap, altitude, position, pression, soleil, vitesse en direct\nTuiles au choix, à déplacer, par un appui long\nVitesse : compteur avec maximum, moyenne et distance",
+  "apk": "https://github.com/MogTylan/offline-public/releases/download/v2.0.38/offline-2.0.38.apk"
 }
