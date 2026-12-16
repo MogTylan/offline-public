@@ -1,7 +1,7 @@
 {
-  "versionCode": 128,
-  "versionName": "2.0.40\n\nAntennes-relais : les antennes autour de moi, avec distance, direction et guidage\nL'antenne utilisée probable, d'après l'opérateur et la distance\nCiel : choix de ce qui s'affiche (étoiles, constellations, planètes, soleil, lune…)\nRisques : sites rangés par niveau de danger, puis par activité, en mots simples",
-  "version": "2.0.40",
-  "notes": "Antennes-relais : les antennes autour de moi, avec distance, direction et guidage\nL'antenne utilisée probable, d'après l'opérateur et la distance\nCiel : choix de ce qui s'affiche (étoiles, constellations, planètes, soleil, lune…)\nRisques : sites rangés par niveau de danger, puis par activité, en mots simples",
-  "apk": "https://github.com/MogTylan/offline-public/releases/download/v2.0.40/offline-2.0.40.apk"
+  "versionCode": 129,
+  "versionName": "2.0.41\n\nNouveaux thèmes dans Réglages › Couleurs : Montagne, Forêt, Désert, Océan, Graphite\nPlein soleil : contraste maximal pour lire dehors\nÉconomie : noir pur, moins de batterie sur écran OLED\nGrande lisibilité : texte agrandi et contrasté pour les personnes qui voient mal",
+  "version": "2.0.41",
+  "notes": "Nouveaux thèmes dans Réglages › Couleurs : Montagne, Forêt, Désert, Océan, Graphite\nPlein soleil : contraste maximal pour lire dehors\nÉconomie : noir pur, moins de batterie sur écran OLED\nGrande lisibilité : texte agrandi et contrasté pour les personnes qui voient mal",
+  "apk": "https://github.com/MogTylan/offline-public/releases/download/v2.0.41/offline-2.0.41.apk"
 }
