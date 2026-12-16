@@ -1,7 +1,7 @@
 {
-  "versionCode": 126,
-  "versionName": "2.0.38\n\nTableau de bord à gauche de l'accueil : cap, altitude, position, pression, soleil, vitesse en direct\nTuiles au choix, à déplacer, par un appui long\nVitesse : compteur avec maximum, moyenne et distance",
-  "version": "2.0.38",
-  "notes": "Tableau de bord à gauche de l'accueil : cap, altitude, position, pression, soleil, vitesse en direct\nTuiles au choix, à déplacer, par un appui long\nVitesse : compteur avec maximum, moyenne et distance",
-  "apk": "https://github.com/MogTylan/offline-public/releases/download/v2.0.38/offline-2.0.38.apk"
+  "versionCode": 127,
+  "versionName": "2.0.39\n\nCiel : nouvel outil en plein écran, dans Autour de moi\nÉtoiles, constellations et planètes, sur l'image de l'appareil photo ou sur fond de nuit\nL'Étoile Polaire pour trouver le nord sans boussole\nDictionnaire rangé dans la Bibliothèque",
+  "version": "2.0.39",
+  "notes": "Ciel : nouvel outil en plein écran, dans Autour de moi\nÉtoiles, constellations et planètes, sur l'image de l'appareil photo ou sur fond de nuit\nL'Étoile Polaire pour trouver le nord sans boussole\nDictionnaire rangé dans la Bibliothèque",
+  "apk": "https://github.com/MogTylan/offline-public/releases/download/v2.0.39/offline-2.0.39.apk"
 }
