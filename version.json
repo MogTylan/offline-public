@@ -1,7 +1,7 @@
 {
-  "versionCode": 141,
-  "versionName": "2.53\n\nNouvel outil Stock : provisions, codes-barres, dates limites et rappels\nAmélioration des annonces et de la page Synchronisation",
-  "version": "2.53",
-  "notes": "Nouvel outil Stock : provisions, codes-barres, dates limites et rappels\nAmélioration des annonces et de la page Synchronisation",
-  "apk": "https://github.com/MogTylan/offline-public/releases/download/v2.53/offline-2.53.apk"
+  "versionCode": 142,
+  "versionName": "2.54\n\nNotification quand une nouvelle version est disponible, même Offline fermé",
+  "version": "2.54",
+  "notes": "Notification quand une nouvelle version est disponible, même Offline fermé",
+  "apk": "https://github.com/MogTylan/offline-public/releases/download/v2.54/offline-2.54.apk"
 }
