@@ -1,7 +1,7 @@
 {
-  "versionCode": 132,
-  "versionName": "2.44\n\nSynchronisation animée au démarrage, avant l'accueil\nVersion affichée sous le titre de l'écran de démarrage\nBouton Accueil en pastille, météo en couleur\nNouvelle numérotation : 2.44 après 2.0.43",
-  "version": "2.44",
-  "notes": "Synchronisation animée au démarrage, avant l'accueil\nVersion affichée sous le titre de l'écran de démarrage\nBouton Accueil en pastille, météo en couleur\nNouvelle numérotation : 2.44 après 2.0.43",
-  "apk": "https://github.com/MogTylan/offline-public/releases/download/v2.44/offline-2.44.apk"
+  "versionCode": 133,
+  "versionName": "2.45\n\nDémarrage animé : le O d'Offline reste allumé pendant la synchronisation, puis s'éteint\nFin de synchronisation plus douce avant l'accueil",
+  "version": "2.45",
+  "notes": "Démarrage animé : le O d'Offline reste allumé pendant la synchronisation, puis s'éteint\nFin de synchronisation plus douce avant l'accueil",
+  "apk": "https://github.com/MogTylan/offline-public/releases/download/v2.45/offline-2.45.apk"
 }
