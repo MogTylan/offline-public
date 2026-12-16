@@ -1,7 +1,7 @@
 {
-  "versionCode": 133,
-  "versionName": "2.45\n\nDémarrage animé : le O d'Offline reste allumé pendant la synchronisation, puis s'éteint\nFin de synchronisation plus douce avant l'accueil",
-  "version": "2.45",
-  "notes": "Démarrage animé : le O d'Offline reste allumé pendant la synchronisation, puis s'éteint\nFin de synchronisation plus douce avant l'accueil",
-  "apk": "https://github.com/MogTylan/offline-public/releases/download/v2.45/offline-2.45.apk"
+  "versionCode": 134,
+  "versionName": "2.46\n\nAnimation de démarrage à chaque ouverture, environ 7 secondes, même si la synchronisation est déjà faite",
+  "version": "2.46",
+  "notes": "Animation de démarrage à chaque ouverture, environ 7 secondes, même si la synchronisation est déjà faite",
+  "apk": "https://github.com/MogTylan/offline-public/releases/download/v2.46/offline-2.46.apk"
 }
