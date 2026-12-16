@@ -1,7 +1,7 @@
 {
-  "versionCode": 131,
-  "versionName": "2.0.43\n\nAccueil : troisième écran à droite avec agenda, tâches et favoris\nMétéo en couleur : icônes, températures et fond des heures\nVeille nationale avec un fond à la couleur du niveau\nTableau de bord en couleur, bouton Accueil mis en avant",
-  "version": "2.0.43",
-  "notes": "Accueil : troisième écran à droite avec agenda, tâches et favoris\nMétéo en couleur : icônes, températures et fond des heures\nVeille nationale avec un fond à la couleur du niveau\nTableau de bord en couleur, bouton Accueil mis en avant",
-  "apk": "https://github.com/MogTylan/offline-public/releases/download/v2.0.43/offline-2.0.43.apk"
+  "versionCode": 132,
+  "versionName": "2.44\n\nSynchronisation animée au démarrage, avant l'accueil\nVersion affichée sous le titre de l'écran de démarrage\nBouton Accueil en pastille, météo en couleur\nNouvelle numérotation : 2.44 après 2.0.43",
+  "version": "2.44",
+  "notes": "Synchronisation animée au démarrage, avant l'accueil\nVersion affichée sous le titre de l'écran de démarrage\nBouton Accueil en pastille, météo en couleur\nNouvelle numérotation : 2.44 après 2.0.43",
+  "apk": "https://github.com/MogTylan/offline-public/releases/download/v2.44/offline-2.44.apk"
 }
