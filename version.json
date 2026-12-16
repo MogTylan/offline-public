@@ -1,7 +1,7 @@
 {
-  "versionCode": 129,
-  "versionName": "2.0.41\n\nNouveaux thèmes dans Réglages › Couleurs : Montagne, Forêt, Désert, Océan, Graphite\nPlein soleil : contraste maximal pour lire dehors\nÉconomie : noir pur, moins de batterie sur écran OLED\nGrande lisibilité : texte agrandi et contrasté pour les personnes qui voient mal",
-  "version": "2.0.41",
-  "notes": "Nouveaux thèmes dans Réglages › Couleurs : Montagne, Forêt, Désert, Océan, Graphite\nPlein soleil : contraste maximal pour lire dehors\nÉconomie : noir pur, moins de batterie sur écran OLED\nGrande lisibilité : texte agrandi et contrasté pour les personnes qui voient mal",
-  "apk": "https://github.com/MogTylan/offline-public/releases/download/v2.0.41/offline-2.0.41.apk"
+  "versionCode": 130,
+  "versionName": "2.0.42\n\nAnnonces d'Offline : messages de l'équipe, notifiés même application fermée\nHistorique des notifications, dans les Réglages\nNouveau thème Violet\nRéglages : les couleurs passent à la ligne",
+  "version": "2.0.42",
+  "notes": "Annonces d'Offline : messages de l'équipe, notifiés même application fermée\nHistorique des notifications, dans les Réglages\nNouveau thème Violet\nRéglages : les couleurs passent à la ligne",
+  "apk": "https://github.com/MogTylan/offline-public/releases/download/v2.0.42/offline-2.0.42.apk"
 }
