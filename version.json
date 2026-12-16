@@ -1,7 +1,7 @@
 {
-  "versionCode": 130,
-  "versionName": "2.0.42\n\nAnnonces d'Offline : messages de l'équipe, notifiés même application fermée\nHistorique des notifications, dans les Réglages\nNouveau thème Violet\nRéglages : les couleurs passent à la ligne",
-  "version": "2.0.42",
-  "notes": "Annonces d'Offline : messages de l'équipe, notifiés même application fermée\nHistorique des notifications, dans les Réglages\nNouveau thème Violet\nRéglages : les couleurs passent à la ligne",
-  "apk": "https://github.com/MogTylan/offline-public/releases/download/v2.0.42/offline-2.0.42.apk"
+  "versionCode": 131,
+  "versionName": "2.0.43\n\nAccueil : troisième écran à droite avec agenda, tâches et favoris\nMétéo en couleur : icônes, températures et fond des heures\nVeille nationale avec un fond à la couleur du niveau\nTableau de bord en couleur, bouton Accueil mis en avant",
+  "version": "2.0.43",
+  "notes": "Accueil : troisième écran à droite avec agenda, tâches et favoris\nMétéo en couleur : icônes, températures et fond des heures\nVeille nationale avec un fond à la couleur du niveau\nTableau de bord en couleur, bouton Accueil mis en avant",
+  "apk": "https://github.com/MogTylan/offline-public/releases/download/v2.0.43/offline-2.0.43.apk"
 }
