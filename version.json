@@ -1,7 +1,7 @@
 {
-  "versionCode": 138,
-  "versionName": "2.50\n\nRéglages : thème, couleur et lisibilité séparés\nAmélioration de l'accueil en mode paysage\nAmélioration de l'écran de démarrage\nDéplacement des tuiles du tableau de bord corrigé",
-  "version": "2.50",
-  "notes": "Réglages : thème, couleur et lisibilité séparés\nAmélioration de l'accueil en mode paysage\nAmélioration de l'écran de démarrage\nDéplacement des tuiles du tableau de bord corrigé",
-  "apk": "https://github.com/MogTylan/offline-public/releases/download/v2.50/offline-2.50.apk"
+  "versionCode": 139,
+  "versionName": "2.51\n\nPlan familial de mise en sûreté repensé : plus simple à remplir, plus complet\nNouvel outil Kit d'urgence, avec dates de péremption\nPlan et kit accessibles depuis SOS\nMédicaments dans la Bibliothèque",
+  "version": "2.51",
+  "notes": "Plan familial de mise en sûreté repensé : plus simple à remplir, plus complet\nNouvel outil Kit d'urgence, avec dates de péremption\nPlan et kit accessibles depuis SOS\nMédicaments dans la Bibliothèque",
+  "apk": "https://github.com/MogTylan/offline-public/releases/download/v2.51/offline-2.51.apk"
 }
