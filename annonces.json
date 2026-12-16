@@ -1,3 +1,11 @@
 {
-  "annonces": []
+  "annonces": [
+    {
+      "id": "202612160211",
+      "titre": "L'hiver arrive",
+      "texte": "Chauffage vérifié, jamais d'appoint en continu (monoxyde de carbone), réserves pour 72 h. Pensez aux voisins isolés.",
+      "fin": "2027-01-15",
+      "lien": "#/c/Cold"
+    }
+  ]
 }
