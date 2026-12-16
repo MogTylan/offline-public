@@ -1,7 +1,7 @@
 {
-  "versionCode": 139,
-  "versionName": "2.51\n\nPlan familial de mise en sûreté repensé : plus simple à remplir, plus complet\nNouvel outil Kit d'urgence, avec dates de péremption\nPlan et kit accessibles depuis SOS\nMédicaments dans la Bibliothèque",
-  "version": "2.51",
-  "notes": "Plan familial de mise en sûreté repensé : plus simple à remplir, plus complet\nNouvel outil Kit d'urgence, avec dates de péremption\nPlan et kit accessibles depuis SOS\nMédicaments dans la Bibliothèque",
-  "apk": "https://github.com/MogTylan/offline-public/releases/download/v2.51/offline-2.51.apk"
+  "versionCode": 140,
+  "versionName": "2.52\n\nBibliothèque : recherche dans les médicaments, dictionnaires et documents\nRecherche : la fiche qui porte le nom cherché arrive en premier",
+  "version": "2.52",
+  "notes": "Bibliothèque : recherche dans les médicaments, dictionnaires et documents\nRecherche : la fiche qui porte le nom cherché arrive en premier",
+  "apk": "https://github.com/MogTylan/offline-public/releases/download/v2.52/offline-2.52.apk"
 }
