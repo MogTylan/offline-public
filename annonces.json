@@ -1,3 +1,11 @@
 {
-  "annonces": []
+  "annonces": [
+    {
+      "id": "202612160208",
+      "titre": "L'hiver arrive",
+      "texte": "Préparez-vous au froid : faites vérifier chaudière et poêle, aérez chaque jour et n'utilisez jamais de chauffage d'appoint en continu (risque de monoxyde de carbone). Gardez couvertures, lampe et piles, eau et nourriture pour 72 heures. Sur la route : pneus hiver, plein fait, couverture et raclette dans la voiture. Pensez à vos voisins âgés ou isolés.",
+      "fin": "2027-01-15",
+      "lien": "#/c/Cold"
+    }
+  ]
 }
