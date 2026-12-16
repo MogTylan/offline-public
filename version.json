@@ -1,7 +1,7 @@
 {
-  "versionCode": 127,
-  "versionName": "2.0.39\n\nCiel : nouvel outil en plein écran, dans Autour de moi\nÉtoiles, constellations et planètes, sur l'image de l'appareil photo ou sur fond de nuit\nL'Étoile Polaire pour trouver le nord sans boussole\nDictionnaire rangé dans la Bibliothèque",
-  "version": "2.0.39",
-  "notes": "Ciel : nouvel outil en plein écran, dans Autour de moi\nÉtoiles, constellations et planètes, sur l'image de l'appareil photo ou sur fond de nuit\nL'Étoile Polaire pour trouver le nord sans boussole\nDictionnaire rangé dans la Bibliothèque",
-  "apk": "https://github.com/MogTylan/offline-public/releases/download/v2.0.39/offline-2.0.39.apk"
+  "versionCode": 128,
+  "versionName": "2.0.40\n\nAntennes-relais : les antennes autour de moi, avec distance, direction et guidage\nL'antenne utilisée probable, d'après l'opérateur et la distance\nCiel : choix de ce qui s'affiche (étoiles, constellations, planètes, soleil, lune…)\nRisques : sites rangés par niveau de danger, puis par activité, en mots simples",
+  "version": "2.0.40",
+  "notes": "Antennes-relais : les antennes autour de moi, avec distance, direction et guidage\nL'antenne utilisée probable, d'après l'opérateur et la distance\nCiel : choix de ce qui s'affiche (étoiles, constellations, planètes, soleil, lune…)\nRisques : sites rangés par niveau de danger, puis par activité, en mots simples",
+  "apk": "https://github.com/MogTylan/offline-public/releases/download/v2.0.40/offline-2.0.40.apk"
 }
