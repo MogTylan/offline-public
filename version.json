@@ -1,7 +1,7 @@
 {
-  "versionCode": 142,
-  "versionName": "2.54\n\nNotification quand une nouvelle version est disponible, même Offline fermé",
-  "version": "2.54",
-  "notes": "Notification quand une nouvelle version est disponible, même Offline fermé",
-  "apk": "https://github.com/MogTylan/offline-public/releases/download/v2.54/offline-2.54.apk"
+  "versionCode": 144,
+  "versionName": "2.55\n\nUne langue s'installe d'un coup : dictionnaire et traduction ensemble\nItalien dans la Traduction\nOutils sans doublon avec la Bibliothèque et les Réglages\nLe Stock repasse en test : il reviendra dans une prochaine version, vos produits sont gardés",
+  "version": "2.55",
+  "notes": "Une langue s'installe d'un coup : dictionnaire et traduction ensemble\nItalien dans la Traduction\nOutils sans doublon avec la Bibliothèque et les Réglages\nLe Stock repasse en test : il reviendra dans une prochaine version, vos produits sont gardés",
+  "apk": "https://github.com/MogTylan/offline-public/releases/download/v2.55/offline-2.55.apk"
 }
