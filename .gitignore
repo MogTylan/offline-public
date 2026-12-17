@@ -1,0 +1,16 @@
+.gradle/
+build/
+local.properties
+*.iml
+.idea/
+app/src/main/assets/www/content.js
+apk/
+tools/wikimed-cache/
+cartes-travail/
+
+# Refonte : images des captures « après » et planches d'écarts (seuls les rapports sont versionnés)
+docs/refonte/captures/apres/*.webp
+docs/refonte/captures/apres/ecarts/
+
+# Clé de signature : hors de Git (secret OFFLINE_KEYSTORE de la CI ; garder une sauvegarde à part)
+signing/*.jks

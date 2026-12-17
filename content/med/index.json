@@ -1,0 +1,2955 @@
+{
+ "cats": [
+  [
+   "Urgences et premiers secours",
+   [
+    "m-etat-de-choc-circulatoire",
+    "m-choc-anaphylactique",
+    "m-hemorragie",
+    "m-plaie",
+    "m-brulure",
+    "m-fracture",
+    "m-luxation",
+    "m-entorse",
+    "m-traumatisme-cranien",
+    "m-commotion-cerebrale",
+    "m-noyade",
+    "m-electrisation",
+    "m-syncope",
+    "m-accident-vasculaire-cerebral",
+    "m-infarctus-du-myocarde",
+    "m-epilepsie",
+    "m-hypoglycemie",
+    "m-asthme"
+   ]
+  ],
+  [
+   "Froid, chaleur et altitude",
+   [
+    "m-hypothermie",
+    "m-gelure",
+    "m-engelure",
+    "m-hyperthermie",
+    "m-deshydratation",
+    "m-coup-de-soleil",
+    "m-ophtalmie-des-neiges",
+    "m-mal-aigu-des-montagnes",
+    "m-oedeme-pulmonaire-de-haute-altitude",
+    "m-intoxication-au-monoxyde-de-carbone",
+    "m-pied-de-tranchee",
+    "m-foudroiement"
+   ]
+  ],
+  [
+   "Animaux, piqûres et morsures",
+   [
+    "m-envenimation",
+    "m-morsure-de-serpent",
+    "m-vipere-aspic",
+    "m-vipere-peliade",
+    "m-piqure-d-insecte",
+    "m-scorpion",
+    "m-veuve-noire",
+    "m-tique",
+    "m-maladie-de-lyme",
+    "m-rage",
+    "m-tetanos",
+    "m-leptospirose",
+    "m-meduse",
+    "m-grande-vive",
+    "m-ciguatera"
+   ]
+  ],
+  [
+   "Eau, aliments et infections",
+   [
+    "m-diarrhee",
+    "m-gastro-enterite",
+    "m-cholera",
+    "m-fievre-typhoide",
+    "m-dysenterie",
+    "m-giardiase",
+    "m-cryptosporidiose",
+    "m-hepatite-a",
+    "m-paludisme",
+    "m-dengue",
+    "m-sepsis",
+    "m-gangrene",
+    "m-erysipele",
+    "m-abces",
+    "m-meningite",
+    "m-grippe",
+    "m-intoxication-alimentaire",
+    "m-botulisme",
+    "m-amanite-phalloide",
+    "m-intoxication-par-les-champignons",
+    "m-grande-cigue"
+   ]
+  ],
+  [
+   "Médicaments et soins",
+   [
+    "m-paracetamol",
+    "m-ibuprofene",
+    "m-antibiotique",
+    "m-amoxicilline",
+    "m-doxycycline",
+    "m-solute-de-rehydratation-orale",
+    "m-povidone-iodee",
+    "m-antiseptique",
+    "m-asticotherapie",
+    "m-aspirine",
+    "m-loperamide",
+    "m-diosmectite",
+    "m-cetirizine",
+    "m-omeprazole",
+    "m-phloroglucinol",
+    "m-salbutamol",
+    "m-adrenaline",
+    "m-prednisolone",
+    "m-insuline",
+    "m-metformine",
+    "m-levothyroxine",
+    "m-anticoagulants-avk",
+    "m-charbon-actif",
+    "m-chlorhexidine",
+    "m-serum-physiologique"
+   ]
+  ],
+  [
+   "Situations particulières",
+   [
+    "m-accouchement",
+    "m-carie-dentaire"
+   ]
+  ],
+  [
+   "Nutrition et santé mentale",
+   [
+    "m-malnutrition",
+    "m-scorbut",
+    "m-syndrome-de-renutrition-inappropriee",
+    "m-trouble-de-stress-post-traumatique",
+    "m-attaque-de-panique"
+   ]
+  ],
+  [
+   "Risques nucléaires et chimiques",
+   [
+    "m-syndrome-d-irradiation-aigue",
+    "m-iodure-de-potassium",
+    "m-gaz-moutarde",
+    "m-agent-innervant"
+   ]
+  ],
+  [
+   "Médecines douces et remèdes traditionnels",
+   [
+    "m-phytotherapie",
+    "m-homeopathie",
+    "m-aromatherapie",
+    "m-camomille",
+    "m-thym",
+    "m-sauge-officinale",
+    "m-menthe-poivree",
+    "m-souci-officinal",
+    "m-lavande-vraie",
+    "m-millepertuis-perfore",
+    "m-saule-blanc",
+    "m-valeriane-officinale",
+    "m-arnica",
+    "m-melisse-officinale",
+    "m-gingembre"
+   ]
+  ],
+  [
+   "Plantes sauvages comestibles",
+   [
+    "m-ortie",
+    "m-pissenlit",
+    "m-ail-des-ours",
+    "m-chataignier",
+    "m-noisetier",
+    "m-noyer-commun",
+    "m-sureau-noir",
+    "m-ronce-commune",
+    "m-eglantier",
+    "m-plantain",
+    "m-mauve",
+    "m-pourpier",
+    "m-chenopode-blanc",
+    "m-massette"
+   ],
+   "auto"
+  ],
+  [
+   "Plantes toxiques",
+   [
+    "m-colchique-d-automne",
+    "m-digitale-pourpre",
+    "m-muguet",
+    "m-belladone",
+    "m-datura",
+    "m-aconit-napel",
+    "m-if-commun",
+    "m-laurier-rose",
+    "m-oenanthe-safranee",
+    "m-cigue-aquatique",
+    "m-petite-cigue",
+    "m-berce-du-caucase",
+    "m-veratre-blanc",
+    "m-arum-tachete"
+   ],
+   "auto"
+  ],
+  [
+   "Champignons",
+   [
+    "m-cepe-de-bordeaux",
+    "m-girolle",
+    "m-trompette-de-la-mort",
+    "m-pied-de-mouton",
+    "m-coulemelle",
+    "m-rose-des-pres",
+    "m-morille",
+    "m-amanite-printaniere",
+    "m-amanite-vireuse",
+    "m-amanite-tue-mouches",
+    "m-amanite-panthere",
+    "m-lepiote-brun-rose",
+    "m-galere-marginee",
+    "m-cortinaire-couleur-de-rocou",
+    "m-gyromitre",
+    "m-entolome-livide"
+   ],
+   "auto"
+  ],
+  [
+   "Animaux de France",
+   [
+    "m-sanglier",
+    "m-chevreuil",
+    "m-lapin-de-garenne",
+    "m-couleuvre-a-collier",
+    "m-frelon-asiatique",
+    "m-processionnaire-du-pin",
+    "m-moustique-tigre",
+    "m-pistage-des-animaux"
+   ],
+   "auto"
+  ],
+  [
+   "Permaculture et potager",
+   [
+    "m-permaculture",
+    "m-jardin-potager",
+    "m-compost",
+    "m-paillis",
+    "m-culture-sur-butte",
+    "m-culture-associee",
+    "m-rotation-des-cultures",
+    "m-engrais-vert",
+    "m-purin-vegetal",
+    "m-semence-paysanne",
+    "m-recuperation-de-l-eau-de-pluie",
+    "m-toilettes-seches",
+    "m-pomme-de-terre",
+    "m-haricot",
+    "m-courge",
+    "m-poule"
+   ],
+   "auto"
+  ],
+  [
+   "Conservation des aliments",
+   [
+    "m-conservation-des-aliments",
+    "m-conserves-appertisation",
+    "m-pasteurisation",
+    "m-lactofermentation",
+    "m-salaison",
+    "m-fumage",
+    "m-saumure",
+    "m-confiture",
+    "m-date-limite-de-consommation"
+   ],
+   "auto"
+  ],
+  [
+   "Météo et ciel",
+   [
+    "m-nuage",
+    "m-cumulonimbus",
+    "m-orage",
+    "m-brouillard",
+    "m-vent",
+    "m-front-meteorologique",
+    "m-depression",
+    "m-anticyclone",
+    "m-pression-atmospherique",
+    "m-canicule",
+    "m-etoile-polaire",
+    "m-phases-de-la-lune"
+   ],
+   "auto"
+  ]
+ ],
+ "art": {
+  "m-etat-de-choc-circulatoire": {
+   "t": "État de choc circulatoire",
+   "w": "État de choc circulatoire",
+   "rev": 234086817,
+   "date": "14/03/2026",
+   "mod": false,
+   "cat": "Urgences et premiers secours",
+   "k": [
+    "état de choc",
+    "choc circulatoire",
+    "choc hémorragique",
+    "choc hypovolémique"
+   ],
+   "x": []
+  },
+  "m-choc-anaphylactique": {
+   "t": "Choc anaphylactique",
+   "w": "Anaphylaxie",
+   "rev": 240051987,
+   "date": "04/10/2026",
+   "mod": false,
+   "cat": "Urgences et premiers secours",
+   "k": [
+    "choc anaphylactique",
+    "anaphylaxie",
+    "réaction anaphylactique",
+    "œdème de Quincke"
+   ],
+   "x": []
+  },
+  "m-hemorragie": {
+   "t": "Hémorragie",
+   "w": "Hémorragie",
+   "rev": 231503036,
+   "date": "16/12/2025",
+   "mod": true,
+   "cat": "Urgences et premiers secours",
+   "k": [
+    "hémorragie",
+    "hémorragie interne"
+   ],
+   "x": []
+  },
+  "m-plaie": {
+   "t": "Plaie",
+   "w": "Plaie",
+   "rev": 237252134,
+   "date": "22/06/2026",
+   "mod": false,
+   "cat": "Urgences et premiers secours",
+   "k": [
+    "plaie"
+   ],
+   "x": []
+  },
+  "m-brulure": {
+   "t": "Brûlure",
+   "w": "Brûlure",
+   "rev": 238380857,
+   "date": "05/08/2026",
+   "mod": true,
+   "cat": "Urgences et premiers secours",
+   "k": [
+    "brûlure"
+   ],
+   "x": [
+    "brûlures aux yeux",
+    "détecter une brûlure",
+    "brûlure, rougeur",
+    "brûlure, voire",
+    "ni brûlure"
+   ]
+  },
+  "m-fracture": {
+   "t": "Fracture",
+   "w": "Fracture",
+   "rev": 239630590,
+   "date": "19/09/2026",
+   "mod": false,
+   "cat": "Urgences et premiers secours",
+   "k": [
+    "fracture",
+    "fracture ouverte"
+   ],
+   "x": []
+  },
+  "m-luxation": {
+   "t": "Luxation",
+   "w": "Luxation",
+   "rev": 239693330,
+   "date": "21/09/2026",
+   "mod": false,
+   "cat": "Urgences et premiers secours",
+   "k": [
+    "luxation"
+   ],
+   "x": []
+  },
+  "m-entorse": {
+   "t": "Entorse",
+   "w": "Entorse (médecine)",
+   "rev": 239491093,
+   "date": "14/09/2026",
+   "mod": false,
+   "cat": "Urgences et premiers secours",
+   "k": [
+    "entorse",
+    "foulure"
+   ],
+   "x": []
+  },
+  "m-traumatisme-cranien": {
+   "t": "Traumatisme crânien",
+   "w": "Traumatisme crânien",
+   "rev": 239281849,
+   "date": "06/09/2026",
+   "mod": false,
+   "cat": "Urgences et premiers secours",
+   "k": [
+    "traumatisme crânien",
+    "traumatismes crâniens"
+   ],
+   "x": []
+  },
+  "m-commotion-cerebrale": {
+   "t": "Commotion cérébrale",
+   "w": "Commotion cérébrale",
+   "rev": 236634007,
+   "date": "30/05/2026",
+   "mod": false,
+   "cat": "Urgences et premiers secours",
+   "k": [
+    "commotion cérébrale",
+    "commotion"
+   ],
+   "x": []
+  },
+  "m-noyade": {
+   "t": "Noyade",
+   "w": "Noyade",
+   "rev": 240829476,
+   "date": "29/10/2026",
+   "mod": false,
+   "cat": "Urgences et premiers secours",
+   "k": [
+    "noyade",
+    "noyé"
+   ],
+   "x": []
+  },
+  "m-electrisation": {
+   "t": "Électrisation",
+   "w": "Électrisation (santé)",
+   "rev": 240598366,
+   "date": "22/10/2026",
+   "mod": false,
+   "cat": "Urgences et premiers secours",
+   "k": [
+    "électrisation",
+    "électrocution",
+    "électrocuté"
+   ],
+   "x": []
+  },
+  "m-syncope": {
+   "t": "Syncope",
+   "w": "Syncope (médecine)",
+   "rev": 238609024,
+   "date": "13/08/2026",
+   "mod": false,
+   "cat": "Urgences et premiers secours",
+   "k": [
+    "syncope",
+    "évanouissement"
+   ],
+   "x": []
+  },
+  "m-accident-vasculaire-cerebral": {
+   "t": "Accident vasculaire cérébral",
+   "w": "Accident vasculaire cérébral",
+   "rev": 240986808,
+   "date": "03/11/2026",
+   "mod": false,
+   "cat": "Urgences et premiers secours",
+   "k": [
+    "accident vasculaire cérébral",
+    "AVC"
+   ],
+   "x": []
+  },
+  "m-infarctus-du-myocarde": {
+   "t": "Infarctus du myocarde",
+   "w": "Infarctus du myocarde",
+   "rev": 239781977,
+   "date": "24/09/2026",
+   "mod": false,
+   "cat": "Urgences et premiers secours",
+   "k": [
+    "infarctus",
+    "crise cardiaque"
+   ],
+   "x": []
+  },
+  "m-epilepsie": {
+   "t": "Épilepsie",
+   "w": "Épilepsie",
+   "rev": 240719267,
+   "date": "25/10/2026",
+   "mod": false,
+   "cat": "Urgences et premiers secours",
+   "k": [
+    "épilepsie",
+    "épileptique"
+   ],
+   "x": []
+  },
+  "m-hypoglycemie": {
+   "t": "Hypoglycémie",
+   "w": "Hypoglycémie",
+   "rev": 239445766,
+   "date": "13/09/2026",
+   "mod": false,
+   "cat": "Urgences et premiers secours",
+   "k": [
+    "hypoglycémie",
+    "diabète",
+    "diabétique"
+   ],
+   "x": []
+  },
+  "m-asthme": {
+   "t": "Asthme",
+   "w": "Asthme",
+   "rev": 240207903,
+   "date": "09/10/2026",
+   "mod": false,
+   "cat": "Urgences et premiers secours",
+   "k": [
+    "asthme",
+    "asthmatique"
+   ],
+   "x": []
+  },
+  "m-hypothermie": {
+   "t": "Hypothermie",
+   "w": "Hypothermie",
+   "rev": 238718690,
+   "date": "17/08/2026",
+   "mod": false,
+   "cat": "Froid, chaleur et altitude",
+   "k": [
+    "hypothermie"
+   ],
+   "x": []
+  },
+  "m-gelure": {
+   "t": "Gelure",
+   "w": "Gelure",
+   "rev": 221047876,
+   "date": "11/12/2024",
+   "mod": true,
+   "cat": "Froid, chaleur et altitude",
+   "k": [
+    "gelure"
+   ],
+   "x": []
+  },
+  "m-engelure": {
+   "t": "Engelure",
+   "w": "Engelure",
+   "rev": 231251037,
+   "date": "06/12/2025",
+   "mod": false,
+   "cat": "Froid, chaleur et altitude",
+   "k": [
+    "engelure"
+   ],
+   "x": []
+  },
+  "m-hyperthermie": {
+   "t": "Hyperthermie",
+   "w": "Hyperthermie",
+   "rev": 240241860,
+   "date": "10/10/2026",
+   "mod": true,
+   "cat": "Froid, chaleur et altitude",
+   "k": [
+    "hyperthermie",
+    "coup de chaleur",
+    "coups de chaleur"
+   ],
+   "x": []
+  },
+  "m-deshydratation": {
+   "t": "Déshydratation",
+   "w": "Déshydratation (médecine)",
+   "rev": 237312244,
+   "date": "24/06/2026",
+   "mod": false,
+   "cat": "Froid, chaleur et altitude",
+   "k": [
+    "déshydratation",
+    "déshydraté"
+   ],
+   "x": []
+  },
+  "m-coup-de-soleil": {
+   "t": "Coup de soleil",
+   "w": "Coup de soleil",
+   "rev": 231301496,
+   "date": "08/12/2025",
+   "mod": false,
+   "cat": "Froid, chaleur et altitude",
+   "k": [
+    "coup de soleil",
+    "coups de soleil"
+   ],
+   "x": []
+  },
+  "m-ophtalmie-des-neiges": {
+   "t": "Ophtalmie des neiges",
+   "w": "Photokératite",
+   "rev": 231619657,
+   "date": "19/12/2025",
+   "mod": false,
+   "cat": "Froid, chaleur et altitude",
+   "k": [
+    "ophtalmie des neiges",
+    "cécité des neiges",
+    "aveuglement des neiges"
+   ],
+   "x": []
+  },
+  "m-mal-aigu-des-montagnes": {
+   "t": "Mal aigu des montagnes",
+   "w": "Mal aigu des montagnes",
+   "rev": 223255829,
+   "date": "22/02/2025",
+   "mod": false,
+   "cat": "Froid, chaleur et altitude",
+   "k": [
+    "mal aigu des montagnes",
+    "mal des montagnes",
+    "mal de l'altitude"
+   ],
+   "x": []
+  },
+  "m-oedeme-pulmonaire-de-haute-altitude": {
+   "t": "Œdème pulmonaire de haute altitude",
+   "w": "Œdème pulmonaire de haute altitude",
+   "rev": 236597047,
+   "date": "28/05/2026",
+   "mod": false,
+   "cat": "Froid, chaleur et altitude",
+   "k": [
+    "œdème pulmonaire de haute altitude"
+   ],
+   "x": []
+  },
+  "m-intoxication-au-monoxyde-de-carbone": {
+   "t": "Intoxication au monoxyde de carbone",
+   "w": "Intoxication au monoxyde de carbone",
+   "rev": 239695301,
+   "date": "21/09/2026",
+   "mod": false,
+   "cat": "Froid, chaleur et altitude",
+   "k": [
+    "monoxyde de carbone",
+    "intoxication au monoxyde"
+   ],
+   "x": []
+  },
+  "m-pied-de-tranchee": {
+   "t": "Pied de tranchée",
+   "w": "Pied de tranchée",
+   "rev": 216105669,
+   "date": "20/06/2024",
+   "mod": false,
+   "cat": "Froid, chaleur et altitude",
+   "k": [
+    "pied de tranchée",
+    "pieds de tranchée",
+    "pied d'immersion",
+    "pieds d'immersion"
+   ],
+   "x": []
+  },
+  "m-foudroiement": {
+   "t": "Foudroiement",
+   "w": "Foudroiement",
+   "rev": 238384912,
+   "date": "05/08/2026",
+   "mod": false,
+   "cat": "Froid, chaleur et altitude",
+   "k": [
+    "foudroiement",
+    "foudre",
+    "foudroyé"
+   ],
+   "x": []
+  },
+  "m-envenimation": {
+   "t": "Envenimation",
+   "w": "Envenimation",
+   "rev": 230995606,
+   "date": "27/11/2025",
+   "mod": false,
+   "cat": "Animaux, piqûres et morsures",
+   "k": [
+    "envenimation"
+   ],
+   "x": []
+  },
+  "m-morsure-de-serpent": {
+   "t": "Morsure de serpent",
+   "w": "Morsure de serpent",
+   "rev": 236509696,
+   "date": "25/05/2026",
+   "mod": false,
+   "cat": "Animaux, piqûres et morsures",
+   "k": [
+    "morsure de serpent",
+    "morsures de serpent",
+    "morsures de serpents",
+    "morsure de vipère",
+    "morsures de vipère"
+   ],
+   "x": []
+  },
+  "m-vipere-aspic": {
+   "t": "Vipère aspic",
+   "w": "Vipère aspic",
+   "rev": 238762671,
+   "date": "19/08/2026",
+   "mod": false,
+   "cat": "Animaux, piqûres et morsures",
+   "k": [
+    "vipère aspic",
+    "aspic"
+   ],
+   "x": []
+  },
+  "m-vipere-peliade": {
+   "t": "Vipère péliade",
+   "w": "Vipère péliade",
+   "rev": 240864266,
+   "date": "30/10/2026",
+   "mod": false,
+   "cat": "Animaux, piqûres et morsures",
+   "k": [
+    "vipère péliade",
+    "péliade"
+   ],
+   "x": []
+  },
+  "m-piqure-d-insecte": {
+   "t": "Piqûre d'insecte",
+   "w": "Piqûre d'insecte",
+   "rev": 235737915,
+   "date": "30/04/2026",
+   "mod": false,
+   "cat": "Animaux, piqûres et morsures",
+   "k": [
+    "piqûre d'insecte",
+    "piqûres d'insectes",
+    "piqûre de guêpe",
+    "piqûres de guêpe",
+    "piqûre d'abeille",
+    "piqûres d'abeille",
+    "piqûre de frelon"
+   ],
+   "x": []
+  },
+  "m-scorpion": {
+   "t": "Scorpion",
+   "w": "Scorpiones",
+   "rev": 239973624,
+   "date": "01/10/2026",
+   "mod": false,
+   "cat": "Animaux, piqûres et morsures",
+   "k": [
+    "scorpion"
+   ],
+   "x": []
+  },
+  "m-veuve-noire": {
+   "t": "Veuve noire",
+   "w": "Veuve noire",
+   "rev": 240882718,
+   "date": "31/10/2026",
+   "mod": false,
+   "cat": "Animaux, piqûres et morsures",
+   "k": [
+    "veuve noire",
+    "veuves noires"
+   ],
+   "x": []
+  },
+  "m-tique": {
+   "t": "Tique",
+   "w": "Tique",
+   "rev": 239788996,
+   "date": "24/09/2026",
+   "mod": false,
+   "cat": "Animaux, piqûres et morsures",
+   "k": [
+    "tique"
+   ],
+   "x": []
+  },
+  "m-maladie-de-lyme": {
+   "t": "Maladie de Lyme",
+   "w": "Maladie de Lyme",
+   "rev": 240687530,
+   "date": "25/10/2026",
+   "mod": false,
+   "cat": "Animaux, piqûres et morsures",
+   "k": [
+    "maladie de Lyme",
+    "borréliose"
+   ],
+   "x": []
+  },
+  "m-rage": {
+   "t": "Rage",
+   "w": "Rage (maladie)",
+   "rev": 239286461,
+   "date": "06/09/2026",
+   "mod": false,
+   "cat": "Animaux, piqûres et morsures",
+   "k": [
+    "rage"
+   ],
+   "x": []
+  },
+  "m-tetanos": {
+   "t": "Tétanos",
+   "w": "Tétanos",
+   "rev": 240213363,
+   "date": "09/10/2026",
+   "mod": false,
+   "cat": "Animaux, piqûres et morsures",
+   "k": [
+    "tétanos"
+   ],
+   "x": []
+  },
+  "m-leptospirose": {
+   "t": "Leptospirose",
+   "w": "Leptospirose",
+   "rev": 239103222,
+   "date": "31/08/2026",
+   "mod": false,
+   "cat": "Animaux, piqûres et morsures",
+   "k": [
+    "leptospirose"
+   ],
+   "x": []
+  },
+  "m-meduse": {
+   "t": "Méduse",
+   "w": "Méduse (animal)",
+   "rev": 240858139,
+   "date": "30/10/2026",
+   "mod": false,
+   "cat": "Animaux, piqûres et morsures",
+   "k": [
+    "méduse"
+   ],
+   "x": []
+  },
+  "m-grande-vive": {
+   "t": "Grande vive",
+   "w": "Trachinus draco",
+   "rev": 238476654,
+   "date": "09/08/2026",
+   "mod": false,
+   "cat": "Animaux, piqûres et morsures",
+   "k": [
+    "grande vive"
+   ],
+   "x": []
+  },
+  "m-ciguatera": {
+   "t": "Ciguatera",
+   "w": "Ciguatera",
+   "rev": 240866261,
+   "date": "30/10/2026",
+   "mod": false,
+   "cat": "Animaux, piqûres et morsures",
+   "k": [
+    "ciguatera",
+    "ciguatéra"
+   ],
+   "x": []
+  },
+  "m-diarrhee": {
+   "t": "Diarrhée",
+   "w": "Diarrhée",
+   "rev": 238996615,
+   "date": "27/08/2026",
+   "mod": false,
+   "cat": "Eau, aliments et infections",
+   "k": [
+    "diarrhée"
+   ],
+   "x": []
+  },
+  "m-gastro-enterite": {
+   "t": "Gastro-entérite",
+   "w": "Gastro-entérite",
+   "rev": 240634818,
+   "date": "23/10/2026",
+   "mod": false,
+   "cat": "Eau, aliments et infections",
+   "k": [
+    "gastro-entérite"
+   ],
+   "x": []
+  },
+  "m-cholera": {
+   "t": "Choléra",
+   "w": "Choléra",
+   "rev": 240350024,
+   "date": "14/10/2026",
+   "mod": false,
+   "cat": "Eau, aliments et infections",
+   "k": [
+    "choléra"
+   ],
+   "x": []
+  },
+  "m-fievre-typhoide": {
+   "t": "Fièvre typhoïde",
+   "w": "Fièvre typhoïde",
+   "rev": 238146154,
+   "date": "27/07/2026",
+   "mod": false,
+   "cat": "Eau, aliments et infections",
+   "k": [
+    "fièvre typhoïde",
+    "typhoïde"
+   ],
+   "x": []
+  },
+  "m-dysenterie": {
+   "t": "Dysenterie",
+   "w": "Dysenterie",
+   "rev": 240382271,
+   "date": "15/10/2026",
+   "mod": false,
+   "cat": "Eau, aliments et infections",
+   "k": [
+    "dysenterie"
+   ],
+   "x": []
+  },
+  "m-giardiase": {
+   "t": "Giardiase",
+   "w": "Giardiase",
+   "rev": 235055971,
+   "date": "11/04/2026",
+   "mod": false,
+   "cat": "Eau, aliments et infections",
+   "k": [
+    "giardiase",
+    "giardiose",
+    "giardia",
+    "lamblia"
+   ],
+   "x": []
+  },
+  "m-cryptosporidiose": {
+   "t": "Cryptosporidiose",
+   "w": "Cryptosporidiose",
+   "rev": 234808223,
+   "date": "04/04/2026",
+   "mod": false,
+   "cat": "Eau, aliments et infections",
+   "k": [
+    "cryptosporidiose",
+    "cryptosporidium"
+   ],
+   "x": []
+  },
+  "m-hepatite-a": {
+   "t": "Hépatite A",
+   "w": "Hépatite A",
+   "rev": 239781928,
+   "date": "24/09/2026",
+   "mod": false,
+   "cat": "Eau, aliments et infections",
+   "k": [
+    "hépatite A"
+   ],
+   "x": []
+  },
+  "m-paludisme": {
+   "t": "Paludisme",
+   "w": "Paludisme",
+   "rev": 239814221,
+   "date": "25/09/2026",
+   "mod": false,
+   "cat": "Eau, aliments et infections",
+   "k": [
+    "paludisme",
+    "malaria"
+   ],
+   "x": []
+  },
+  "m-dengue": {
+   "t": "Dengue",
+   "w": "Dengue",
+   "rev": 240895014,
+   "date": "31/10/2026",
+   "mod": false,
+   "cat": "Eau, aliments et infections",
+   "k": [
+    "dengue"
+   ],
+   "x": []
+  },
+  "m-sepsis": {
+   "t": "Sepsis",
+   "w": "Sepsis",
+   "rev": 240718879,
+   "date": "25/10/2026",
+   "mod": false,
+   "cat": "Eau, aliments et infections",
+   "k": [
+    "sepsis",
+    "septicémie"
+   ],
+   "x": []
+  },
+  "m-gangrene": {
+   "t": "Gangrène",
+   "w": "Gangrène",
+   "rev": 234258380,
+   "date": "20/03/2026",
+   "mod": false,
+   "cat": "Eau, aliments et infections",
+   "k": [
+    "gangrène"
+   ],
+   "x": []
+  },
+  "m-erysipele": {
+   "t": "Érysipèle",
+   "w": "Érysipèle",
+   "rev": 238336402,
+   "date": "03/08/2026",
+   "mod": false,
+   "cat": "Eau, aliments et infections",
+   "k": [
+    "érysipèle"
+   ],
+   "x": []
+  },
+  "m-abces": {
+   "t": "Abcès",
+   "w": "Abcès",
+   "rev": 238049671,
+   "date": "23/07/2026",
+   "mod": false,
+   "cat": "Eau, aliments et infections",
+   "k": [
+    "abcès"
+   ],
+   "x": []
+  },
+  "m-meningite": {
+   "t": "Méningite",
+   "w": "Méningite",
+   "rev": 240973383,
+   "date": "03/11/2026",
+   "mod": false,
+   "cat": "Eau, aliments et infections",
+   "k": [
+    "méningite"
+   ],
+   "x": []
+  },
+  "m-grippe": {
+   "t": "Grippe",
+   "w": "Grippe",
+   "rev": 240761083,
+   "date": "27/10/2026",
+   "mod": false,
+   "cat": "Eau, aliments et infections",
+   "k": [
+    "grippe"
+   ],
+   "x": []
+  },
+  "m-intoxication-alimentaire": {
+   "t": "Intoxication alimentaire",
+   "w": "Intoxication alimentaire",
+   "rev": 240134134,
+   "date": "06/10/2026",
+   "mod": false,
+   "cat": "Eau, aliments et infections",
+   "k": [
+    "intoxication alimentaire",
+    "toxi-infection alimentaire"
+   ],
+   "x": []
+  },
+  "m-botulisme": {
+   "t": "Botulisme",
+   "w": "Botulisme",
+   "rev": 239247799,
+   "date": "05/09/2026",
+   "mod": false,
+   "cat": "Eau, aliments et infections",
+   "k": [
+    "botulisme"
+   ],
+   "x": []
+  },
+  "m-amanite-phalloide": {
+   "t": "Amanite phalloïde",
+   "w": "Amanite phalloïde",
+   "rev": 236878000,
+   "date": "08/06/2026",
+   "mod": false,
+   "cat": "Eau, aliments et infections",
+   "k": [
+    "amanite phalloïde"
+   ],
+   "x": []
+  },
+  "m-intoxication-par-les-champignons": {
+   "t": "Intoxication par les champignons",
+   "w": "Intoxication par les champignons",
+   "rev": 235403828,
+   "date": "21/04/2026",
+   "mod": true,
+   "cat": "Eau, aliments et infections",
+   "k": [
+    "champignon toxique",
+    "champignons toxiques",
+    "champignon vénéneux",
+    "champignons vénéneux",
+    "intoxication par les champignons"
+   ],
+   "x": []
+  },
+  "m-grande-cigue": {
+   "t": "Grande ciguë",
+   "w": "Grande ciguë",
+   "rev": 240558975,
+   "date": "20/10/2026",
+   "mod": false,
+   "cat": "Eau, aliments et infections",
+   "k": [
+    "grande ciguë",
+    "ciguë tachetée"
+   ],
+   "x": []
+  },
+  "m-paracetamol": {
+   "t": "Paracétamol",
+   "w": "Paracétamol",
+   "rev": 240982612,
+   "date": "03/11/2026",
+   "mod": false,
+   "cat": "Médicaments et soins",
+   "k": [
+    "paracétamol"
+   ],
+   "x": []
+  },
+  "m-ibuprofene": {
+   "t": "Ibuprofène",
+   "w": "Ibuprofène",
+   "rev": 239381918,
+   "date": "10/09/2026",
+   "mod": false,
+   "cat": "Médicaments et soins",
+   "k": [
+    "ibuprofène"
+   ],
+   "x": []
+  },
+  "m-antibiotique": {
+   "t": "Antibiotique",
+   "w": "Antibiotique",
+   "rev": 240973154,
+   "date": "03/11/2026",
+   "mod": false,
+   "cat": "Médicaments et soins",
+   "k": [
+    "antibiotique"
+   ],
+   "x": []
+  },
+  "m-amoxicilline": {
+   "t": "Amoxicilline",
+   "w": "Amoxicilline",
+   "rev": 234323603,
+   "date": "22/03/2026",
+   "mod": false,
+   "cat": "Médicaments et soins",
+   "k": [
+    "amoxicilline"
+   ],
+   "x": []
+  },
+  "m-doxycycline": {
+   "t": "Doxycycline",
+   "w": "Doxycycline",
+   "rev": 231734315,
+   "date": "23/12/2025",
+   "mod": false,
+   "cat": "Médicaments et soins",
+   "k": [
+    "doxycycline"
+   ],
+   "x": []
+  },
+  "m-solute-de-rehydratation-orale": {
+   "t": "Soluté de réhydratation orale",
+   "w": "Soluté de réhydratation orale",
+   "rev": 236939781,
+   "date": "10/06/2026",
+   "mod": false,
+   "cat": "Médicaments et soins",
+   "k": [
+    "soluté de réhydratation orale",
+    "sels de réhydratation orale",
+    "solution de réhydratation",
+    "SRO"
+   ],
+   "x": []
+  },
+  "m-povidone-iodee": {
+   "t": "Povidone iodée",
+   "w": "Povidone iodée",
+   "rev": 239879717,
+   "date": "28/09/2026",
+   "mod": false,
+   "cat": "Médicaments et soins",
+   "k": [
+    "povidone iodée",
+    "bétadine"
+   ],
+   "x": []
+  },
+  "m-antiseptique": {
+   "t": "Antiseptique",
+   "w": "Antiseptique",
+   "rev": 240698532,
+   "date": "25/10/2026",
+   "mod": false,
+   "cat": "Médicaments et soins",
+   "k": [
+    "antiseptique"
+   ],
+   "x": []
+  },
+  "m-asticotherapie": {
+   "t": "Asticothérapie",
+   "w": "Asticothérapie",
+   "rev": 240083566,
+   "date": "05/10/2026",
+   "mod": false,
+   "cat": "Médicaments et soins",
+   "k": [
+    "asticothérapie",
+    "asticot"
+   ],
+   "x": []
+  },
+  "m-aspirine": {
+   "t": "Aspirine",
+   "w": "Acide acétylsalicylique",
+   "rev": 240961095,
+   "date": "02/11/2026",
+   "mod": false,
+   "cat": "Médicaments et soins",
+   "k": [
+    "aspirine",
+    "acide acétylsalicylique"
+   ],
+   "x": []
+  },
+  "m-loperamide": {
+   "t": "Lopéramide",
+   "w": "Lopéramide",
+   "rev": 238866600,
+   "date": "23/08/2026",
+   "mod": false,
+   "cat": "Médicaments et soins",
+   "k": [
+    "lopéramide",
+    "Imodium"
+   ],
+   "x": []
+  },
+  "m-diosmectite": {
+   "t": "Diosmectite",
+   "w": "Diosmectite",
+   "rev": 238311315,
+   "date": "02/08/2026",
+   "mod": false,
+   "cat": "Médicaments et soins",
+   "k": [
+    "diosmectite",
+    "Smecta"
+   ],
+   "x": []
+  },
+  "m-cetirizine": {
+   "t": "Cétirizine",
+   "w": "Cétirizine",
+   "rev": 239968810,
+   "date": "01/10/2026",
+   "mod": false,
+   "cat": "Médicaments et soins",
+   "k": [
+    "cétirizine",
+    "antihistaminique",
+    "antihistaminiques"
+   ],
+   "x": []
+  },
+  "m-omeprazole": {
+   "t": "Oméprazole",
+   "w": "Oméprazole",
+   "rev": 239538980,
+   "date": "16/09/2026",
+   "mod": false,
+   "cat": "Médicaments et soins",
+   "k": [
+    "oméprazole"
+   ],
+   "x": []
+  },
+  "m-phloroglucinol": {
+   "t": "Phloroglucinol",
+   "w": "Phloroglucinol",
+   "rev": 239791204,
+   "date": "25/09/2026",
+   "mod": false,
+   "cat": "Médicaments et soins",
+   "k": [
+    "phloroglucinol",
+    "Spasfon"
+   ],
+   "x": []
+  },
+  "m-salbutamol": {
+   "t": "Salbutamol",
+   "w": "Salbutamol",
+   "rev": 239190151,
+   "date": "03/09/2026",
+   "mod": false,
+   "cat": "Médicaments et soins",
+   "k": [
+    "salbutamol",
+    "Ventoline"
+   ],
+   "x": []
+  },
+  "m-adrenaline": {
+   "t": "Adrénaline",
+   "w": "Adrénaline",
+   "rev": 236473463,
+   "date": "24/05/2026",
+   "mod": false,
+   "cat": "Médicaments et soins",
+   "k": [
+    "adrénaline",
+    "épinéphrine",
+    "stylo d'adrénaline",
+    "auto-injecteur"
+   ],
+   "x": []
+  },
+  "m-prednisolone": {
+   "t": "Prednisolone",
+   "w": "Prednisolone",
+   "rev": 239248587,
+   "date": "05/09/2026",
+   "mod": false,
+   "cat": "Médicaments et soins",
+   "k": [
+    "prednisolone",
+    "corticoïde",
+    "corticoïdes"
+   ],
+   "x": []
+  },
+  "m-insuline": {
+   "t": "Insuline",
+   "w": "Insuline",
+   "rev": 240199835,
+   "date": "08/10/2026",
+   "mod": false,
+   "cat": "Médicaments et soins",
+   "k": [
+    "insuline"
+   ],
+   "x": []
+  },
+  "m-metformine": {
+   "t": "Metformine",
+   "w": "Metformine",
+   "rev": 239806020,
+   "date": "25/09/2026",
+   "mod": false,
+   "cat": "Médicaments et soins",
+   "k": [
+    "metformine"
+   ],
+   "x": []
+  },
+  "m-levothyroxine": {
+   "t": "Lévothyroxine",
+   "w": "Lévothyroxine",
+   "rev": 239239347,
+   "date": "05/09/2026",
+   "mod": false,
+   "cat": "Médicaments et soins",
+   "k": [
+    "lévothyroxine"
+   ],
+   "x": []
+  },
+  "m-anticoagulants-avk": {
+   "t": "Anticoagulants (AVK)",
+   "w": "Antagoniste de la vitamine K",
+   "rev": 235554483,
+   "date": "25/04/2026",
+   "mod": false,
+   "cat": "Médicaments et soins",
+   "k": [
+    "antivitamine K",
+    "AVK"
+   ],
+   "x": []
+  },
+  "m-charbon-actif": {
+   "t": "Charbon actif",
+   "w": "Charbon actif",
+   "rev": 240481062,
+   "date": "18/10/2026",
+   "mod": false,
+   "cat": "Médicaments et soins",
+   "k": [
+    "charbon actif",
+    "charbon activé",
+    "charbon végétal"
+   ],
+   "x": []
+  },
+  "m-chlorhexidine": {
+   "t": "Chlorhexidine",
+   "w": "Chlorhexidine",
+   "rev": 240870074,
+   "date": "30/10/2026",
+   "mod": false,
+   "cat": "Médicaments et soins",
+   "k": [
+    "chlorhexidine"
+   ],
+   "x": []
+  },
+  "m-serum-physiologique": {
+   "t": "Sérum physiologique",
+   "w": "Solution physiologique",
+   "rev": 239237433,
+   "date": "05/09/2026",
+   "mod": false,
+   "cat": "Médicaments et soins",
+   "k": [
+    "sérum physiologique",
+    "solution physiologique"
+   ],
+   "x": []
+  },
+  "m-accouchement": {
+   "t": "Accouchement",
+   "w": "Accouchement",
+   "rev": 240971700,
+   "date": "03/11/2026",
+   "mod": false,
+   "cat": "Situations particulières",
+   "k": [
+    "accouchement",
+    "accoucher"
+   ],
+   "x": []
+  },
+  "m-carie-dentaire": {
+   "t": "Carie dentaire",
+   "w": "Carie dentaire",
+   "rev": 240284859,
+   "date": "11/10/2026",
+   "mod": false,
+   "cat": "Situations particulières",
+   "k": [
+    "carie",
+    "carie dentaire",
+    "mal de dents",
+    "rage de dents"
+   ],
+   "x": []
+  },
+  "m-malnutrition": {
+   "t": "Malnutrition",
+   "w": "Malnutrition",
+   "rev": 238400049,
+   "date": "06/08/2026",
+   "mod": false,
+   "cat": "Nutrition et santé mentale",
+   "k": [
+    "malnutrition",
+    "dénutrition",
+    "sous-nutrition"
+   ],
+   "x": []
+  },
+  "m-scorbut": {
+   "t": "Scorbut",
+   "w": "Scorbut",
+   "rev": 239534672,
+   "date": "16/09/2026",
+   "mod": false,
+   "cat": "Nutrition et santé mentale",
+   "k": [
+    "scorbut"
+   ],
+   "x": []
+  },
+  "m-syndrome-de-renutrition-inappropriee": {
+   "t": "Syndrome de renutrition inappropriée",
+   "w": "Syndrome de renutrition inappropriée",
+   "rev": 238599535,
+   "date": "13/08/2026",
+   "mod": false,
+   "cat": "Nutrition et santé mentale",
+   "k": [
+    "syndrome de renutrition",
+    "renutrition"
+   ],
+   "x": []
+  },
+  "m-trouble-de-stress-post-traumatique": {
+   "t": "Trouble de stress post-traumatique",
+   "w": "Trouble de stress post-traumatique",
+   "rev": 240303717,
+   "date": "12/10/2026",
+   "mod": false,
+   "cat": "Nutrition et santé mentale",
+   "k": [
+    "stress post-traumatique",
+    "ESPT",
+    "TSPT"
+   ],
+   "x": []
+  },
+  "m-attaque-de-panique": {
+   "t": "Attaque de panique",
+   "w": "Attaque de panique",
+   "rev": 240823121,
+   "date": "29/10/2026",
+   "mod": false,
+   "cat": "Nutrition et santé mentale",
+   "k": [
+    "attaque de panique",
+    "crise de panique",
+    "crise d'angoisse"
+   ],
+   "x": []
+  },
+  "m-syndrome-d-irradiation-aigue": {
+   "t": "Syndrome d'irradiation aiguë",
+   "w": "Syndrome d'irradiation aiguë",
+   "rev": 240122375,
+   "date": "06/10/2026",
+   "mod": false,
+   "cat": "Risques nucléaires et chimiques",
+   "k": [
+    "syndrome d'irradiation",
+    "irradiation aiguë",
+    "mal des rayons",
+    "irradiation"
+   ],
+   "x": []
+  },
+  "m-iodure-de-potassium": {
+   "t": "Iodure de potassium",
+   "w": "Iodure de potassium",
+   "rev": 240542903,
+   "date": "20/10/2026",
+   "mod": false,
+   "cat": "Risques nucléaires et chimiques",
+   "k": [
+    "iodure de potassium",
+    "comprimé d'iode",
+    "comprimés d'iode",
+    "iode stable"
+   ],
+   "x": []
+  },
+  "m-gaz-moutarde": {
+   "t": "Gaz moutarde",
+   "w": "Gaz moutarde",
+   "rev": 240277474,
+   "date": "11/10/2026",
+   "mod": false,
+   "cat": "Risques nucléaires et chimiques",
+   "k": [
+    "ypérite",
+    "gaz moutarde"
+   ],
+   "x": []
+  },
+  "m-agent-innervant": {
+   "t": "Agent innervant",
+   "w": "Agent innervant",
+   "rev": 235554030,
+   "date": "25/04/2026",
+   "mod": false,
+   "cat": "Risques nucléaires et chimiques",
+   "k": [
+    "agent innervant",
+    "agents innervants",
+    "gaz innervant",
+    "sarin",
+    "tabun",
+    "soman",
+    "VX"
+   ],
+   "x": []
+  },
+  "m-phytotherapie": {
+   "t": "Phytothérapie",
+   "w": "Phytothérapie",
+   "rev": 240924742,
+   "date": "01/11/2026",
+   "mod": false,
+   "cat": "Médecines douces et remèdes traditionnels",
+   "k": [
+    "phytothérapie",
+    "plantes médicinales",
+    "plante médicinale"
+   ],
+   "x": []
+  },
+  "m-homeopathie": {
+   "t": "Homéopathie",
+   "w": "Homéopathie",
+   "rev": 239534148,
+   "date": "15/09/2026",
+   "mod": false,
+   "cat": "Médecines douces et remèdes traditionnels",
+   "k": [
+    "homéopathie",
+    "homéopathique",
+    "homéopathiques"
+   ],
+   "x": []
+  },
+  "m-aromatherapie": {
+   "t": "Aromathérapie",
+   "w": "Aromathérapie",
+   "rev": 240844508,
+   "date": "30/10/2026",
+   "mod": false,
+   "cat": "Médecines douces et remèdes traditionnels",
+   "k": [
+    "aromathérapie",
+    "huile essentielle",
+    "huiles essentielles"
+   ],
+   "x": []
+  },
+  "m-camomille": {
+   "t": "Camomille",
+   "w": "Matricaria chamomilla",
+   "rev": 240455184,
+   "date": "17/10/2026",
+   "mod": false,
+   "cat": "Médecines douces et remèdes traditionnels",
+   "k": [
+    "camomille"
+   ],
+   "x": []
+  },
+  "m-thym": {
+   "t": "Thym",
+   "w": "Thymus vulgaris",
+   "rev": 239794644,
+   "date": "25/09/2026",
+   "mod": false,
+   "cat": "Médecines douces et remèdes traditionnels",
+   "k": [
+    "thym"
+   ],
+   "x": []
+  },
+  "m-sauge-officinale": {
+   "t": "Sauge officinale",
+   "w": "Sauge officinale",
+   "rev": 239913995,
+   "date": "29/09/2026",
+   "mod": false,
+   "cat": "Médecines douces et remèdes traditionnels",
+   "k": [
+    "sauge"
+   ],
+   "x": []
+  },
+  "m-menthe-poivree": {
+   "t": "Menthe poivrée",
+   "w": "Menthe poivrée",
+   "rev": 240387951,
+   "date": "15/10/2026",
+   "mod": false,
+   "cat": "Médecines douces et remèdes traditionnels",
+   "k": [
+    "menthe poivrée"
+   ],
+   "x": []
+  },
+  "m-souci-officinal": {
+   "t": "Souci officinal",
+   "w": "Souci officinal",
+   "rev": 239524040,
+   "date": "15/09/2026",
+   "mod": false,
+   "cat": "Médecines douces et remèdes traditionnels",
+   "k": [
+    "souci officinal",
+    "calendula"
+   ],
+   "x": []
+  },
+  "m-lavande-vraie": {
+   "t": "Lavande vraie",
+   "w": "Lavandula angustifolia",
+   "rev": 235186024,
+   "date": "15/04/2026",
+   "mod": false,
+   "cat": "Médecines douces et remèdes traditionnels",
+   "k": [
+    "lavande"
+   ],
+   "x": []
+  },
+  "m-millepertuis-perfore": {
+   "t": "Millepertuis perforé",
+   "w": "Millepertuis perforé",
+   "rev": 240750248,
+   "date": "26/10/2026",
+   "mod": false,
+   "cat": "Médecines douces et remèdes traditionnels",
+   "k": [
+    "millepertuis"
+   ],
+   "x": []
+  },
+  "m-saule-blanc": {
+   "t": "Saule blanc",
+   "w": "Salix alba",
+   "rev": 237886590,
+   "date": "17/07/2026",
+   "mod": false,
+   "cat": "Médecines douces et remèdes traditionnels",
+   "k": [
+    "saule blanc",
+    "écorce de saule"
+   ],
+   "x": []
+  },
+  "m-valeriane-officinale": {
+   "t": "Valériane officinale",
+   "w": "Valériane officinale",
+   "rev": 240723944,
+   "date": "26/10/2026",
+   "mod": false,
+   "cat": "Médecines douces et remèdes traditionnels",
+   "k": [
+    "valériane"
+   ],
+   "x": []
+  },
+  "m-arnica": {
+   "t": "Arnica",
+   "w": "Arnica des montagnes",
+   "rev": 240792770,
+   "date": "28/10/2026",
+   "mod": false,
+   "cat": "Médecines douces et remèdes traditionnels",
+   "k": [
+    "arnica"
+   ],
+   "x": []
+  },
+  "m-melisse-officinale": {
+   "t": "Mélisse officinale",
+   "w": "Mélisse officinale",
+   "rev": 240337198,
+   "date": "13/10/2026",
+   "mod": false,
+   "cat": "Médecines douces et remèdes traditionnels",
+   "k": [
+    "mélisse"
+   ],
+   "x": []
+  },
+  "m-gingembre": {
+   "t": "Gingembre",
+   "w": "Gingembre",
+   "rev": 240135605,
+   "date": "06/10/2026",
+   "mod": false,
+   "cat": "Médecines douces et remèdes traditionnels",
+   "k": [
+    "gingembre"
+   ],
+   "x": []
+  },
+  "m-ortie": {
+   "t": "Ortie",
+   "w": "Grande ortie",
+   "rev": 240255661,
+   "date": "10/10/2026",
+   "mod": false,
+   "cat": "Plantes sauvages comestibles",
+   "k": [
+    "ortie",
+    "orties"
+   ],
+   "x": []
+  },
+  "m-pissenlit": {
+   "t": "Pissenlit",
+   "w": "Pissenlit",
+   "rev": 239563881,
+   "date": "17/09/2026",
+   "mod": false,
+   "cat": "Plantes sauvages comestibles",
+   "k": [
+    "pissenlit"
+   ],
+   "x": []
+  },
+  "m-ail-des-ours": {
+   "t": "Ail des ours",
+   "w": "Allium ursinum",
+   "rev": 240376708,
+   "date": "14/10/2026",
+   "mod": false,
+   "cat": "Plantes sauvages comestibles",
+   "k": [
+    "ail des ours"
+   ],
+   "x": []
+  },
+  "m-chataignier": {
+   "t": "Châtaignier",
+   "w": "Castanea sativa",
+   "rev": 240818142,
+   "date": "29/10/2026",
+   "mod": false,
+   "cat": "Plantes sauvages comestibles",
+   "k": [
+    "châtaignier",
+    "châtaigne",
+    "châtaignes"
+   ],
+   "x": [
+    "chêne châtaignier"
+   ]
+  },
+  "m-noisetier": {
+   "t": "Noisetier",
+   "w": "Noisetier",
+   "rev": 237678528,
+   "date": "09/07/2026",
+   "mod": false,
+   "cat": "Plantes sauvages comestibles",
+   "k": [
+    "noisetier",
+    "noisette",
+    "noisettes"
+   ],
+   "x": []
+  },
+  "m-noyer-commun": {
+   "t": "Noyer commun",
+   "w": "Noyer commun",
+   "rev": 240146590,
+   "date": "07/10/2026",
+   "mod": false,
+   "cat": "Plantes sauvages comestibles",
+   "k": [
+    "noyer commun",
+    "écorce de noyer",
+    "brou de noix"
+   ],
+   "x": []
+  },
+  "m-sureau-noir": {
+   "t": "Sureau noir",
+   "w": "Sambucus nigra",
+   "rev": 241016024,
+   "date": "04/11/2026",
+   "mod": false,
+   "cat": "Plantes sauvages comestibles",
+   "k": [
+    "sureau"
+   ],
+   "x": []
+  },
+  "m-ronce-commune": {
+   "t": "Ronce commune",
+   "w": "Ronce commune",
+   "rev": 240405894,
+   "date": "15/10/2026",
+   "mod": false,
+   "cat": "Plantes sauvages comestibles",
+   "k": [
+    "ronce",
+    "ronces",
+    "mûre sauvage",
+    "mûres sauvages"
+   ],
+   "x": []
+  },
+  "m-eglantier": {
+   "t": "Églantier",
+   "w": "Rosa canina",
+   "rev": 240940887,
+   "date": "02/11/2026",
+   "mod": false,
+   "cat": "Plantes sauvages comestibles",
+   "k": [
+    "églantier",
+    "cynorrhodon",
+    "cynorrhodons"
+   ],
+   "x": []
+  },
+  "m-plantain": {
+   "t": "Plantain",
+   "w": "Grand Plantain",
+   "rev": 229271554,
+   "date": "26/09/2025",
+   "mod": false,
+   "cat": "Plantes sauvages comestibles",
+   "k": [
+    "plantain"
+   ],
+   "x": [
+    "bananier plantain",
+    "bananiers plantains"
+   ]
+  },
+  "m-mauve": {
+   "t": "Mauve",
+   "w": "Grande Mauve",
+   "rev": 240251037,
+   "date": "10/10/2026",
+   "mod": false,
+   "cat": "Plantes sauvages comestibles",
+   "k": [
+    "mauve sylvestre"
+   ],
+   "x": []
+  },
+  "m-pourpier": {
+   "t": "Pourpier",
+   "w": "Portulaca oleracea",
+   "rev": 240921723,
+   "date": "01/11/2026",
+   "mod": false,
+   "cat": "Plantes sauvages comestibles",
+   "k": [
+    "pourpier"
+   ],
+   "x": []
+  },
+  "m-chenopode-blanc": {
+   "t": "Chénopode blanc",
+   "w": "Chenopodium album",
+   "rev": 239248371,
+   "date": "05/09/2026",
+   "mod": false,
+   "cat": "Plantes sauvages comestibles",
+   "k": [
+    "chénopode"
+   ],
+   "x": []
+  },
+  "m-massette": {
+   "t": "Massette",
+   "w": "Typha latifolia",
+   "rev": 240712380,
+   "date": "25/10/2026",
+   "mod": false,
+   "cat": "Plantes sauvages comestibles",
+   "k": [
+    "massette",
+    "massettes",
+    "typha",
+    "quenouille",
+    "quenouilles"
+   ],
+   "x": []
+  },
+  "m-colchique-d-automne": {
+   "t": "Colchique d'automne",
+   "w": "Colchique d'automne",
+   "rev": 240403926,
+   "date": "15/10/2026",
+   "mod": false,
+   "cat": "Plantes toxiques",
+   "k": [
+    "colchique"
+   ],
+   "x": []
+  },
+  "m-digitale-pourpre": {
+   "t": "Digitale pourpre",
+   "w": "Digitalis purpurea",
+   "rev": 234629251,
+   "date": "30/03/2026",
+   "mod": false,
+   "cat": "Plantes toxiques",
+   "k": [
+    "digitale"
+   ],
+   "x": []
+  },
+  "m-muguet": {
+   "t": "Muguet",
+   "w": "Muguet de mai",
+   "rev": 240325522,
+   "date": "13/10/2026",
+   "mod": false,
+   "cat": "Plantes toxiques",
+   "k": [
+    "muguet"
+   ],
+   "x": []
+  },
+  "m-belladone": {
+   "t": "Belladone",
+   "w": "Belladone",
+   "rev": 240378745,
+   "date": "14/10/2026",
+   "mod": false,
+   "cat": "Plantes toxiques",
+   "k": [
+    "belladone"
+   ],
+   "x": []
+  },
+  "m-datura": {
+   "t": "Datura",
+   "w": "Datura stramonium",
+   "rev": 241026403,
+   "date": "04/11/2026",
+   "mod": false,
+   "cat": "Plantes toxiques",
+   "k": [
+    "datura"
+   ],
+   "x": []
+  },
+  "m-aconit-napel": {
+   "t": "Aconit napel",
+   "w": "Aconit napel",
+   "rev": 236943680,
+   "date": "10/06/2026",
+   "mod": false,
+   "cat": "Plantes toxiques",
+   "k": [
+    "aconit"
+   ],
+   "x": []
+  },
+  "m-if-commun": {
+   "t": "If commun",
+   "w": "If commun",
+   "rev": 240788301,
+   "date": "28/10/2026",
+   "mod": true,
+   "cat": "Plantes toxiques",
+   "k": [
+    "if commun"
+   ],
+   "x": []
+  },
+  "m-laurier-rose": {
+   "t": "Laurier-rose",
+   "w": "Laurier-rose",
+   "rev": 240431771,
+   "date": "16/10/2026",
+   "mod": false,
+   "cat": "Plantes toxiques",
+   "k": [
+    "laurier-rose"
+   ],
+   "x": []
+  },
+  "m-oenanthe-safranee": {
+   "t": "Œnanthe safranée",
+   "w": "Œnanthe safranée",
+   "rev": 239971441,
+   "date": "01/10/2026",
+   "mod": false,
+   "cat": "Plantes toxiques",
+   "k": [
+    "œnanthe"
+   ],
+   "x": []
+  },
+  "m-cigue-aquatique": {
+   "t": "Ciguë aquatique",
+   "w": "Ciguë aquatique",
+   "rev": 234644553,
+   "date": "30/03/2026",
+   "mod": false,
+   "cat": "Plantes toxiques",
+   "k": [
+    "ciguë aquatique",
+    "cicutaire"
+   ],
+   "x": []
+  },
+  "m-petite-cigue": {
+   "t": "Petite ciguë",
+   "w": "Petite ciguë",
+   "rev": 235648188,
+   "date": "28/04/2026",
+   "mod": false,
+   "cat": "Plantes toxiques",
+   "k": [
+    "petite ciguë"
+   ],
+   "x": []
+  },
+  "m-berce-du-caucase": {
+   "t": "Berce du Caucase",
+   "w": "Berce du Caucase",
+   "rev": 240139626,
+   "date": "06/10/2026",
+   "mod": false,
+   "cat": "Plantes toxiques",
+   "k": [
+    "berce du Caucase"
+   ],
+   "x": []
+  },
+  "m-veratre-blanc": {
+   "t": "Vératre blanc",
+   "w": "Veratrum album",
+   "rev": 238989338,
+   "date": "27/08/2026",
+   "mod": false,
+   "cat": "Plantes toxiques",
+   "k": [
+    "vératre"
+   ],
+   "x": []
+  },
+  "m-arum-tachete": {
+   "t": "Arum tacheté",
+   "w": "Arum maculatum",
+   "rev": 240378339,
+   "date": "14/10/2026",
+   "mod": false,
+   "cat": "Plantes toxiques",
+   "k": [
+    "arum",
+    "gouet"
+   ],
+   "x": []
+  },
+  "m-cepe-de-bordeaux": {
+   "t": "Cèpe de Bordeaux",
+   "w": "Boletus edulis",
+   "rev": 240828085,
+   "date": "29/10/2026",
+   "mod": false,
+   "cat": "Champignons",
+   "k": [
+    "cèpe",
+    "cèpes"
+   ],
+   "x": []
+  },
+  "m-girolle": {
+   "t": "Girolle",
+   "w": "Cantharellus cibarius",
+   "rev": 239769183,
+   "date": "24/09/2026",
+   "mod": false,
+   "cat": "Champignons",
+   "k": [
+    "girolle",
+    "girolles",
+    "chanterelle"
+   ],
+   "x": []
+  },
+  "m-trompette-de-la-mort": {
+   "t": "Trompette de la mort",
+   "w": "Trompette de la mort",
+   "rev": 240323590,
+   "date": "13/10/2026",
+   "mod": false,
+   "cat": "Champignons",
+   "k": [
+    "trompette de la mort",
+    "trompettes de la mort"
+   ],
+   "x": []
+  },
+  "m-pied-de-mouton": {
+   "t": "Pied-de-mouton",
+   "w": "Pied-de-mouton",
+   "rev": 241011822,
+   "date": "04/11/2026",
+   "mod": false,
+   "cat": "Champignons",
+   "k": [
+    "pied-de-mouton"
+   ],
+   "x": []
+  },
+  "m-coulemelle": {
+   "t": "Coulemelle",
+   "w": "Macrolepiota procera",
+   "rev": 240773730,
+   "date": "27/10/2026",
+   "mod": false,
+   "cat": "Champignons",
+   "k": [
+    "coulemelle",
+    "lépiote élevée"
+   ],
+   "x": []
+  },
+  "m-rose-des-pres": {
+   "t": "Rosé des prés",
+   "w": "Agaricus campestris",
+   "rev": 241055756,
+   "date": "05/11/2026",
+   "mod": false,
+   "cat": "Champignons",
+   "k": [
+    "rosé des prés",
+    "agaric champêtre"
+   ],
+   "x": []
+  },
+  "m-morille": {
+   "t": "Morille",
+   "w": "Morchella esculenta",
+   "rev": 234187216,
+   "date": "18/03/2026",
+   "mod": false,
+   "cat": "Champignons",
+   "k": [
+    "morille",
+    "morilles"
+   ],
+   "x": []
+  },
+  "m-amanite-printaniere": {
+   "t": "Amanite printanière",
+   "w": "Amanite printanière",
+   "rev": 234029890,
+   "date": "12/03/2026",
+   "mod": false,
+   "cat": "Champignons",
+   "k": [
+    "amanite printanière"
+   ],
+   "x": []
+  },
+  "m-amanite-vireuse": {
+   "t": "Amanite vireuse",
+   "w": "Amanite vireuse",
+   "rev": 240659393,
+   "date": "24/10/2026",
+   "mod": false,
+   "cat": "Champignons",
+   "k": [
+    "amanite vireuse"
+   ],
+   "x": []
+  },
+  "m-amanite-tue-mouches": {
+   "t": "Amanite tue-mouches",
+   "w": "Amanite tue-mouches",
+   "rev": 240953731,
+   "date": "02/11/2026",
+   "mod": true,
+   "cat": "Champignons",
+   "k": [
+    "amanite tue-mouches",
+    "fausse oronge"
+   ],
+   "x": []
+  },
+  "m-amanite-panthere": {
+   "t": "Amanite panthère",
+   "w": "Amanite panthère",
+   "rev": 230310249,
+   "date": "02/11/2025",
+   "mod": false,
+   "cat": "Champignons",
+   "k": [
+    "amanite panthère"
+   ],
+   "x": []
+  },
+  "m-lepiote-brun-rose": {
+   "t": "Lépiote brun-rose",
+   "w": "Lepiota brunneoincarnata",
+   "rev": 186658204,
+   "date": "27/09/2021",
+   "mod": false,
+   "cat": "Champignons",
+   "k": [
+    "lépiote brun-rose",
+    "petite lépiote",
+    "petites lépiotes"
+   ],
+   "x": []
+  },
+  "m-galere-marginee": {
+   "t": "Galère marginée",
+   "w": "Galerina marginata",
+   "rev": 227327782,
+   "date": "16/07/2025",
+   "mod": false,
+   "cat": "Champignons",
+   "k": [
+    "galère marginée",
+    "galerina"
+   ],
+   "x": []
+  },
+  "m-cortinaire-couleur-de-rocou": {
+   "t": "Cortinaire couleur de rocou",
+   "w": "Cortinaire couleur de rocou",
+   "rev": 239997511,
+   "date": "02/10/2026",
+   "mod": false,
+   "cat": "Champignons",
+   "k": [
+    "cortinaire",
+    "cortinaires"
+   ],
+   "x": []
+  },
+  "m-gyromitre": {
+   "t": "Gyromitre",
+   "w": "Gyromitra esculenta",
+   "rev": 238460150,
+   "date": "08/08/2026",
+   "mod": false,
+   "cat": "Champignons",
+   "k": [
+    "gyromitre",
+    "fausse morille",
+    "fausses morilles"
+   ],
+   "x": []
+  },
+  "m-entolome-livide": {
+   "t": "Entolome livide",
+   "w": "Entolome livide",
+   "rev": 239327237,
+   "date": "08/09/2026",
+   "mod": false,
+   "cat": "Champignons",
+   "k": [
+    "entolome"
+   ],
+   "x": []
+  },
+  "m-sanglier": {
+   "t": "Sanglier",
+   "w": "Sanglier",
+   "rev": 241046808,
+   "date": "05/11/2026",
+   "mod": false,
+   "cat": "Animaux de France",
+   "k": [
+    "sanglier",
+    "sangliers"
+   ],
+   "x": []
+  },
+  "m-chevreuil": {
+   "t": "Chevreuil",
+   "w": "Chevreuil d'Europe",
+   "rev": 240520984,
+   "date": "19/10/2026",
+   "mod": false,
+   "cat": "Animaux de France",
+   "k": [
+    "chevreuil",
+    "chevreuils"
+   ],
+   "x": []
+  },
+  "m-lapin-de-garenne": {
+   "t": "Lapin de garenne",
+   "w": "Oryctolagus cuniculus",
+   "rev": 240435364,
+   "date": "16/10/2026",
+   "mod": false,
+   "cat": "Animaux de France",
+   "k": [
+    "lapin de garenne"
+   ],
+   "x": []
+  },
+  "m-couleuvre-a-collier": {
+   "t": "Couleuvre à collier",
+   "w": "Natrix helvetica",
+   "rev": 238077135,
+   "date": "24/07/2026",
+   "mod": false,
+   "cat": "Animaux de France",
+   "k": [
+    "couleuvre",
+    "couleuvres"
+   ],
+   "x": []
+  },
+  "m-frelon-asiatique": {
+   "t": "Frelon asiatique",
+   "w": "Vespa velutina",
+   "rev": 239995263,
+   "date": "02/10/2026",
+   "mod": false,
+   "cat": "Animaux de France",
+   "k": [
+    "frelon asiatique",
+    "frelons asiatiques"
+   ],
+   "x": []
+  },
+  "m-processionnaire-du-pin": {
+   "t": "Processionnaire du pin",
+   "w": "Processionnaire du pin",
+   "rev": 240931972,
+   "date": "02/11/2026",
+   "mod": false,
+   "cat": "Animaux de France",
+   "k": [
+    "processionnaire",
+    "processionnaires",
+    "chenille processionnaire"
+   ],
+   "x": []
+  },
+  "m-moustique-tigre": {
+   "t": "Moustique tigre",
+   "w": "Aedes albopictus",
+   "rev": 240423571,
+   "date": "16/10/2026",
+   "mod": false,
+   "cat": "Animaux de France",
+   "k": [
+    "moustique tigre",
+    "moustiques tigres"
+   ],
+   "x": []
+  },
+  "m-pistage-des-animaux": {
+   "t": "Pistage des animaux",
+   "w": "Pistage",
+   "rev": 211995743,
+   "date": "30/01/2024",
+   "mod": false,
+   "cat": "Animaux de France",
+   "k": [
+    "pistage",
+    "empreintes d'animaux"
+   ],
+   "x": [
+    "contre-pistage"
+   ]
+  },
+  "m-permaculture": {
+   "t": "Permaculture",
+   "w": "Permaculture",
+   "rev": 240731639,
+   "date": "26/10/2026",
+   "mod": false,
+   "cat": "Permaculture et potager",
+   "k": [
+    "permaculture"
+   ],
+   "x": []
+  },
+  "m-jardin-potager": {
+   "t": "Jardin potager",
+   "w": "Jardin potager",
+   "rev": 240095691,
+   "date": "05/10/2026",
+   "mod": false,
+   "cat": "Permaculture et potager",
+   "k": [
+    "potager",
+    "potagers"
+   ],
+   "x": []
+  },
+  "m-compost": {
+   "t": "Compost",
+   "w": "Compostage (biologie)",
+   "rev": 241016601,
+   "date": "04/11/2026",
+   "mod": false,
+   "cat": "Permaculture et potager",
+   "k": [
+    "compost",
+    "compostage"
+   ],
+   "x": []
+  },
+  "m-paillis": {
+   "t": "Paillis",
+   "w": "Paillis",
+   "rev": 239749592,
+   "date": "23/09/2026",
+   "mod": false,
+   "cat": "Permaculture et potager",
+   "k": [
+    "paillis",
+    "paillage"
+   ],
+   "x": []
+  },
+  "m-culture-sur-butte": {
+   "t": "Culture sur butte",
+   "w": "Culture sur butte",
+   "rev": 231992352,
+   "date": "31/12/2025",
+   "mod": false,
+   "cat": "Permaculture et potager",
+   "k": [
+    "culture sur butte",
+    "butte de culture"
+   ],
+   "x": []
+  },
+  "m-culture-associee": {
+   "t": "Culture associée",
+   "w": "Culture associée",
+   "rev": 240518152,
+   "date": "19/10/2026",
+   "mod": false,
+   "cat": "Permaculture et potager",
+   "k": [
+    "culture associée",
+    "cultures associées",
+    "association de cultures",
+    "plantes compagnes"
+   ],
+   "x": []
+  },
+  "m-rotation-des-cultures": {
+   "t": "Rotation des cultures",
+   "w": "Rotation culturale",
+   "rev": 231696503,
+   "date": "22/12/2025",
+   "mod": false,
+   "cat": "Permaculture et potager",
+   "k": [
+    "rotation des cultures",
+    "rotation culturale"
+   ],
+   "x": []
+  },
+  "m-engrais-vert": {
+   "t": "Engrais vert",
+   "w": "Engrais vert",
+   "rev": 231039200,
+   "date": "29/11/2025",
+   "mod": false,
+   "cat": "Permaculture et potager",
+   "k": [
+    "engrais vert",
+    "engrais verts"
+   ],
+   "x": []
+  },
+  "m-purin-vegetal": {
+   "t": "Purin végétal",
+   "w": "Purin",
+   "rev": 240612856,
+   "date": "22/10/2026",
+   "mod": false,
+   "cat": "Permaculture et potager",
+   "k": [
+    "purin d'ortie",
+    "purin"
+   ],
+   "x": []
+  },
+  "m-semence-paysanne": {
+   "t": "Semence paysanne",
+   "w": "Semence paysanne",
+   "rev": 240482523,
+   "date": "18/10/2026",
+   "mod": false,
+   "cat": "Permaculture et potager",
+   "k": [
+    "semences paysannes",
+    "semence paysanne"
+   ],
+   "x": []
+  },
+  "m-recuperation-de-l-eau-de-pluie": {
+   "t": "Récupération de l'eau de pluie",
+   "w": "Collecte des eaux pluviales",
+   "rev": 240967643,
+   "date": "03/11/2026",
+   "mod": false,
+   "cat": "Permaculture et potager",
+   "k": [
+    "récupérateur d'eau",
+    "récupération de l'eau de pluie"
+   ],
+   "x": []
+  },
+  "m-toilettes-seches": {
+   "t": "Toilettes sèches",
+   "w": "Toilettes sèches",
+   "rev": 239952230,
+   "date": "30/09/2026",
+   "mod": false,
+   "cat": "Permaculture et potager",
+   "k": [
+    "toilettes sèches"
+   ],
+   "x": []
+  },
+  "m-pomme-de-terre": {
+   "t": "Pomme de terre",
+   "w": "Pomme de terre",
+   "rev": 241024953,
+   "date": "04/11/2026",
+   "mod": false,
+   "cat": "Permaculture et potager",
+   "k": [
+    "pomme de terre",
+    "pommes de terre"
+   ],
+   "x": []
+  },
+  "m-haricot": {
+   "t": "Haricot",
+   "w": "Haricot",
+   "rev": 240769377,
+   "date": "27/10/2026",
+   "mod": false,
+   "cat": "Permaculture et potager",
+   "k": [
+    "haricot commun",
+    "haricots secs"
+   ],
+   "x": []
+  },
+  "m-courge": {
+   "t": "Courge",
+   "w": "Courge",
+   "rev": 233624714,
+   "date": "25/02/2026",
+   "mod": false,
+   "cat": "Permaculture et potager",
+   "k": [
+    "courge",
+    "courges"
+   ],
+   "x": []
+  },
+  "m-poule": {
+   "t": "Poule",
+   "w": "Gallus gallus domesticus",
+   "rev": 240808516,
+   "date": "28/10/2026",
+   "mod": false,
+   "cat": "Permaculture et potager",
+   "k": [
+    "poule",
+    "poules",
+    "poulailler"
+   ],
+   "x": []
+  },
+  "m-conservation-des-aliments": {
+   "t": "Conservation des aliments",
+   "w": "Conservation des aliments",
+   "rev": 240125439,
+   "date": "06/10/2026",
+   "mod": false,
+   "cat": "Conservation des aliments",
+   "k": [
+    "conservation des aliments"
+   ],
+   "x": []
+  },
+  "m-conserves-appertisation": {
+   "t": "Conserves (appertisation)",
+   "w": "Conserve",
+   "rev": 240133613,
+   "date": "06/10/2026",
+   "mod": false,
+   "cat": "Conservation des aliments",
+   "k": [
+    "appertisation",
+    "bocal",
+    "bocaux"
+   ],
+   "x": []
+  },
+  "m-pasteurisation": {
+   "t": "Pasteurisation",
+   "w": "Pasteurisation",
+   "rev": 239796040,
+   "date": "25/09/2026",
+   "mod": false,
+   "cat": "Conservation des aliments",
+   "k": [
+    "pasteurisation",
+    "pasteurisé"
+   ],
+   "x": []
+  },
+  "m-lactofermentation": {
+   "t": "Lactofermentation",
+   "w": "Fermentation lactique",
+   "rev": 238482683,
+   "date": "09/08/2026",
+   "mod": false,
+   "cat": "Conservation des aliments",
+   "k": [
+    "lactofermentation",
+    "fermentation lactique"
+   ],
+   "x": []
+  },
+  "m-salaison": {
+   "t": "Salaison",
+   "w": "Salaison",
+   "rev": 227804780,
+   "date": "02/08/2025",
+   "mod": false,
+   "cat": "Conservation des aliments",
+   "k": [
+    "salaison"
+   ],
+   "x": []
+  },
+  "m-fumage": {
+   "t": "Fumage",
+   "w": "Fumage",
+   "rev": 230266641,
+   "date": "01/11/2025",
+   "mod": false,
+   "cat": "Conservation des aliments",
+   "k": [
+    "fumage"
+   ],
+   "x": []
+  },
+  "m-saumure": {
+   "t": "Saumure",
+   "w": "Saumure",
+   "rev": 240200757,
+   "date": "08/10/2026",
+   "mod": false,
+   "cat": "Conservation des aliments",
+   "k": [
+    "saumure"
+   ],
+   "x": []
+  },
+  "m-confiture": {
+   "t": "Confiture",
+   "w": "Confiture",
+   "rev": 239402461,
+   "date": "11/09/2026",
+   "mod": false,
+   "cat": "Conservation des aliments",
+   "k": [
+    "confiture",
+    "confitures"
+   ],
+   "x": []
+  },
+  "m-date-limite-de-consommation": {
+   "t": "Date limite de consommation",
+   "w": "Date limite de consommation",
+   "rev": 240123986,
+   "date": "06/10/2026",
+   "mod": false,
+   "cat": "Conservation des aliments",
+   "k": [
+    "date limite de consommation",
+    "DLC",
+    "DDM"
+   ],
+   "x": []
+  },
+  "m-nuage": {
+   "t": "Nuage",
+   "w": "Nuage",
+   "rev": 240431884,
+   "date": "16/10/2026",
+   "mod": false,
+   "cat": "Météo et ciel",
+   "k": [],
+   "x": []
+  },
+  "m-cumulonimbus": {
+   "t": "Cumulonimbus",
+   "w": "Cumulonimbus",
+   "rev": 238140309,
+   "date": "27/07/2026",
+   "mod": false,
+   "cat": "Météo et ciel",
+   "k": [
+    "cumulonimbus"
+   ],
+   "x": []
+  },
+  "m-orage": {
+   "t": "Orage",
+   "w": "Orage",
+   "rev": 237756650,
+   "date": "12/07/2026",
+   "mod": false,
+   "cat": "Météo et ciel",
+   "k": [],
+   "x": []
+  },
+  "m-brouillard": {
+   "t": "Brouillard",
+   "w": "Brouillard",
+   "rev": 236715019,
+   "date": "02/06/2026",
+   "mod": false,
+   "cat": "Météo et ciel",
+   "k": [],
+   "x": []
+  },
+  "m-vent": {
+   "t": "Vent",
+   "w": "Vent",
+   "rev": 240206208,
+   "date": "09/10/2026",
+   "mod": false,
+   "cat": "Météo et ciel",
+   "k": [],
+   "x": []
+  },
+  "m-front-meteorologique": {
+   "t": "Front météorologique",
+   "w": "Front (météorologie)",
+   "rev": 239408777,
+   "date": "11/09/2026",
+   "mod": false,
+   "cat": "Météo et ciel",
+   "k": [
+    "front froid",
+    "front chaud"
+   ],
+   "x": []
+  },
+  "m-depression": {
+   "t": "Dépression",
+   "w": "Dépression (météorologie)",
+   "rev": 230912138,
+   "date": "24/11/2025",
+   "mod": false,
+   "cat": "Météo et ciel",
+   "k": [],
+   "x": []
+  },
+  "m-anticyclone": {
+   "t": "Anticyclone",
+   "w": "Anticyclone",
+   "rev": 240260780,
+   "date": "11/10/2026",
+   "mod": false,
+   "cat": "Météo et ciel",
+   "k": [
+    "anticyclone"
+   ],
+   "x": []
+  },
+  "m-pression-atmospherique": {
+   "t": "Pression atmosphérique",
+   "w": "Pression atmosphérique",
+   "rev": 235941666,
+   "date": "06/05/2026",
+   "mod": false,
+   "cat": "Météo et ciel",
+   "k": [
+    "pression atmosphérique"
+   ],
+   "x": []
+  },
+  "m-canicule": {
+   "t": "Canicule",
+   "w": "Canicule",
+   "rev": 241033526,
+   "date": "05/11/2026",
+   "mod": false,
+   "cat": "Météo et ciel",
+   "k": [
+    "canicule"
+   ],
+   "x": []
+  },
+  "m-etoile-polaire": {
+   "t": "Étoile polaire",
+   "w": "Étoile polaire",
+   "rev": 240240352,
+   "date": "10/10/2026",
+   "mod": false,
+   "cat": "Météo et ciel",
+   "k": [
+    "étoile polaire"
+   ],
+   "x": []
+  },
+  "m-phases-de-la-lune": {
+   "t": "Phases de la Lune",
+   "w": "Phase de la Lune",
+   "rev": 238710692,
+   "date": "17/08/2026",
+   "mod": false,
+   "cat": "Météo et ciel",
+   "k": [
+    "phases de la lune"
+   ],
+   "x": []
+  }
+ }
+}

@@ -1,0 +1,33 @@
+> Le conseil le plus souvent donné, et l'un des meilleurs, pour vos rapports avec la population locale : acceptez ses usages, respectez-les et adaptez-vous. Autrement dit : « À Rome, fais comme les Romains. » C'est un excellent conseil, mais sa mise en pratique demande de tenir compte de plusieurs choses.
+
+### CONTACT AVEC LA POPULATION LOCALE
+
+Réfléchissez sérieusement à la façon d'aborder la population locale. Ont-ils un mode de vie traditionnel ? Sont-ils agriculteurs, pêcheurs, amicaux ou ennemis ? En situation de survie, la « communication interculturelle » peut varier du tout au tout d'une région et d'un peuple à l'autre. Il peut s'agir de rencontrer des gens au mode de vie très traditionnel, ou au contraire relativement moderne. Une culture se définit par des règles de comportement que ses membres jugent correctes et acceptables, et qui ne correspondent pas forcément à votre idée de ce qui est correct. Quels qu'ils soient, attendez-vous à ce que ces gens aient des lois, des valeurs sociales et économiques, des convictions politiques et religieuses parfois radicalement différentes des vôtres. Avant de partir, étudiez ces différents aspects culturels. Cette préparation vous aidera à établir le contact, ou à l'éviter, si vous devez avoir affaire à la population.
+
+Les gens seront amicaux, hostiles, ou choisiront de vous ignorer. Leur attitude peut aussi être inconnue. S'ils sont réputés amicaux, essayez de le rester à leurs yeux par votre courtoisie et votre respect de leur religion, de leurs opinions politiques, de leurs coutumes, de leurs habitudes et de tous les autres aspects de leur culture. S'ils sont réputés hostiles, ou si vous ne savez rien d'eux, faites tout pour éviter le contact et ne laissez aucune trace de votre passage. Une connaissance de base de leurs habitudes quotidiennes sera indispensable pour y parvenir. Si, après une observation attentive, vous concluez qu'une population inconnue est amicale, vous pouvez prendre contact avec elle si vous avez absolument besoin d'aide.
+
+En général, vous avez peu à craindre et beaucoup à gagner d'un contact prudent et respectueux avec les habitants d'un pays ami ou neutre. Si vous vous familiarisez avec les coutumes locales, faites preuve de politesse élémentaire et surtout respectez leurs usages, vous devriez éviter les ennuis et peut-être obtenir l'aide dont vous avez besoin. Pour prendre contact, attendez qu'une seule personne soit à proximité et, si possible, laissez-la faire le premier pas. La plupart des gens sont prêts à aider quelqu'un qui semble dans le besoin. Cependant, le climat politique local, des consignes ou la propagande peuvent changer l'attitude de gens d'ordinaire amicaux. À l'inverse, dans les pays hostiles, beaucoup de gens, surtout dans les régions isolées, peuvent en vouloir à leurs dirigeants et se montrer plus amicaux envers vous.
+
+La clé d'un contact réussi est d'être amical, courtois et patient. Montrer sa peur, exhiber une arme ou faire des gestes brusques ou menaçants peut effrayer un habitant et provoquer une réaction hostile. Quand vous tentez un contact, souriez le plus possible. Beaucoup d'habitants sont timides et semblent inabordables, ou vous ignoreront. Approchez-vous lentement et ne brusquez pas les choses.
+
+### SE COMPORTER EN SITUATION DE SURVIE
+
+Utilisez discrètement le sel, le tabac, les pièces d'argent et objets du même genre pour faire du troc. Le papier-monnaie est connu partout dans le monde. Ne payez pas trop : cela peut créer de la gêne, voire du danger. Traitez toujours les gens avec respect. Ne les brusquez pas et ne vous moquez pas d'eux.
+
+Les gestes et le mime pour exprimer vos besoins ou vos questions peuvent être très efficaces. Beaucoup de gens ont l'habitude de communiquer ainsi, sans paroles. Essayez d'apprendre quelques mots et expressions de la langue parlée dans la région où vous risquez de vous trouver. Essayer de parler la langue de quelqu'un est l'une des meilleures façons de montrer du respect pour sa culture. L'anglais étant très répandu, certains habitants en comprendront peut-être quelques mots.
+
+Certains lieux peuvent être tabous : lieux religieux ou sacrés, zones malsaines ou dangereuses. Dans certaines régions, il est interdit de tuer certains animaux. Apprenez les règles et respectez-les. Observez et apprenez le plus possible. Cela renforcera vos relations et vous apportera des connaissances et des savoir-faire qui pourront s'avérer précieux plus tard. Demandez conseil sur les dangers locaux, et demandez aux gens amicaux où se trouvent les gens hostiles. N'oubliez jamais que les gens affirment souvent que d'autres sont hostiles simplement parce qu'ils ne comprennent pas les cultures différentes et les peuples lointains. Ceux en qui ils ont généralement confiance sont leurs voisins immédiats, un peu comme chez nous.
+
+Souvent, les habitants, comme nous, souffrent de maladies contagieuses. Si possible, construisez un abri séparé et évitez les contacts physiques sans en donner l'impression. Préparez vous-même votre nourriture et vos boissons, si vous pouvez le faire sans vexer personne. Souvent, les habitants acceptent une « coutume personnelle ou religieuse » comme explication à un comportement à l'écart.
+
+Le troc est courant dans les sociétés traditionnelles. Les pièces de monnaie sont en général appréciées, pour leur valeur d'échange ou comme bijoux et babioles. Dans les régions isolées, allumettes, tabac, sel, lames de rasoir, récipients vides ou tissu peuvent valoir plus que n'importe quelle monnaie.
+
+Soyez très prudent avant de toucher quelqu'un. Pour beaucoup, le toucher est tabou et peut être dangereux. Évitez tout contact sexuel.
+
+Chez certains peuples, l'hospitalité est une valeur si forte qu'ils peuvent réduire sérieusement leurs propres réserves pour nourrir un étranger. Acceptez ce qu'on vous offre et partagez-le équitablement avec toutes les personnes présentes. Mangez comme eux et, surtout, essayez de manger tout ce qu'on vous offre.
+
+Si vous faites une promesse, tenez-la. Respectez les biens d'autrui, les coutumes et les usages locaux, même s'ils vous semblent étranges. Payez d'une manière ou d'une autre la nourriture et les fournitures. Respectez l'intimité des gens. N'entrez pas dans une maison sans y être invité.
+
+### CHANGEMENTS D'ALLÉGEANCE POLITIQUE
+
+Dans le monde actuel, où la politique internationale évolue vite, les attitudes et les engagements politiques au sein d'un pays peuvent changer rapidement. La population de nombreux pays, surtout des pays politiquement hostiles, ne doit pas être considérée comme amicale simplement parce qu'elle ne montre pas d'hostilité ouverte. Sauf information contraire, évitez tout contact avec ces populations.

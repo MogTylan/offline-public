@@ -1,0 +1,43 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'fr.offline.manuelsurvie'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'fr.offline'
+        minSdk 26
+        targetSdk 35
+        versionCode 146
+        versionName '2.56'
+    }
+
+    signingConfigs {
+        release {
+            storeFile rootProject.file('signing/release.jks')
+            storePassword System.getenv('OFFLINE_STORE_PASSWORD')
+            keyAlias 'manuel'
+            keyPassword System.getenv('OFFLINE_KEY_PASSWORD')
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            signingConfig signingConfigs.release
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    implementation 'androidx.core:core:1.13.1'
+    // Stock : lecture des codes-barres sur une photo, sans les services Google.
+    implementation 'com.google.zxing:core:3.5.3'
+}

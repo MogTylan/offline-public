@@ -1,0 +1,653 @@
+{
+  "Plantes sauvages comestibles": [
+    {
+      "w": "Grande ortie",
+      "n": "Ortie",
+      "k": [
+        "ortie",
+        "orties"
+      ]
+    },
+    {
+      "w": "Pissenlit",
+      "k": [
+        "pissenlit"
+      ]
+    },
+    {
+      "w": "Allium ursinum",
+      "n": "Ail des ours",
+      "k": [
+        "ail des ours"
+      ]
+    },
+    {
+      "w": "Castanea sativa",
+      "n": "Châtaignier",
+      "k": [
+        "châtaignier",
+        "châtaigne",
+        "châtaignes"
+      ],
+      "x": [
+        "chêne châtaignier"
+      ]
+    },
+    {
+      "w": "Noisetier",
+      "k": [
+        "noisetier",
+        "noisette",
+        "noisettes"
+      ]
+    },
+    {
+      "w": "Noyer commun",
+      "k": [
+        "noyer commun",
+        "écorce de noyer",
+        "brou de noix"
+      ]
+    },
+    {
+      "w": "Sambucus nigra",
+      "n": "Sureau noir",
+      "k": [
+        "sureau"
+      ]
+    },
+    {
+      "w": "Ronce commune",
+      "k": [
+        "ronce",
+        "ronces",
+        "mûre sauvage",
+        "mûres sauvages"
+      ]
+    },
+    {
+      "w": "Rosa canina",
+      "n": "Églantier",
+      "k": [
+        "églantier",
+        "cynorrhodon",
+        "cynorrhodons"
+      ]
+    },
+    {
+      "w": "Grand Plantain",
+      "n": "Plantain",
+      "k": [
+        "plantain"
+      ],
+      "x": [
+        "bananier plantain",
+        "bananiers plantains"
+      ]
+    },
+    {
+      "w": "Grande Mauve",
+      "n": "Mauve",
+      "k": [
+        "mauve sylvestre"
+      ]
+    },
+    {
+      "w": "Portulaca oleracea",
+      "n": "Pourpier",
+      "k": [
+        "pourpier"
+      ]
+    },
+    {
+      "w": "Chenopodium album",
+      "n": "Chénopode blanc",
+      "k": [
+        "chénopode"
+      ]
+    },
+    {
+      "w": "Typha latifolia",
+      "n": "Massette",
+      "k": [
+        "massette",
+        "massettes",
+        "typha",
+        "quenouille",
+        "quenouilles"
+      ]
+    }
+  ],
+  "Plantes toxiques": [
+    {
+      "w": "Colchique d'automne",
+      "k": [
+        "colchique"
+      ]
+    },
+    {
+      "w": "Digitalis purpurea",
+      "n": "Digitale pourpre",
+      "k": [
+        "digitale"
+      ]
+    },
+    {
+      "w": "Muguet de mai",
+      "n": "Muguet",
+      "k": [
+        "muguet"
+      ]
+    },
+    {
+      "w": "Belladone",
+      "k": [
+        "belladone"
+      ]
+    },
+    {
+      "w": "Datura stramonium",
+      "n": "Datura",
+      "k": [
+        "datura"
+      ]
+    },
+    {
+      "w": "Aconit napel",
+      "k": [
+        "aconit"
+      ]
+    },
+    {
+      "w": "If commun",
+      "k": [
+        "if commun"
+      ]
+    },
+    {
+      "w": "Laurier-rose",
+      "k": [
+        "laurier-rose"
+      ]
+    },
+    {
+      "w": "Œnanthe safranée",
+      "k": [
+        "œnanthe"
+      ]
+    },
+    {
+      "w": "Ciguë aquatique",
+      "k": [
+        "ciguë aquatique",
+        "cicutaire"
+      ]
+    },
+    {
+      "w": "Petite ciguë",
+      "k": [
+        "petite ciguë"
+      ]
+    },
+    {
+      "w": "Berce du Caucase",
+      "k": [
+        "berce du Caucase"
+      ]
+    },
+    {
+      "w": "Veratrum album",
+      "n": "Vératre blanc",
+      "k": [
+        "vératre"
+      ]
+    },
+    {
+      "w": "Arum maculatum",
+      "n": "Arum tacheté",
+      "k": [
+        "arum",
+        "gouet"
+      ]
+    }
+  ],
+  "Champignons": [
+    {
+      "w": "Boletus edulis",
+      "n": "Cèpe de Bordeaux",
+      "k": [
+        "cèpe",
+        "cèpes"
+      ]
+    },
+    {
+      "w": "Cantharellus cibarius",
+      "n": "Girolle",
+      "k": [
+        "girolle",
+        "girolles",
+        "chanterelle"
+      ]
+    },
+    {
+      "w": "Trompette de la mort",
+      "k": [
+        "trompette de la mort",
+        "trompettes de la mort"
+      ]
+    },
+    {
+      "w": "Pied-de-mouton",
+      "k": [
+        "pied-de-mouton"
+      ]
+    },
+    {
+      "w": "Macrolepiota procera",
+      "n": "Coulemelle",
+      "k": [
+        "coulemelle",
+        "lépiote élevée"
+      ]
+    },
+    {
+      "w": "Agaricus campestris",
+      "n": "Rosé des prés",
+      "k": [
+        "rosé des prés",
+        "agaric champêtre"
+      ]
+    },
+    {
+      "w": "Morchella esculenta",
+      "n": "Morille",
+      "k": [
+        "morille",
+        "morilles"
+      ]
+    },
+    {
+      "w": "Amanite printanière",
+      "k": [
+        "amanite printanière"
+      ]
+    },
+    {
+      "w": "Amanite vireuse",
+      "k": [
+        "amanite vireuse"
+      ]
+    },
+    {
+      "w": "Amanite tue-mouches",
+      "k": [
+        "amanite tue-mouches",
+        "fausse oronge"
+      ]
+    },
+    {
+      "w": "Amanite panthère",
+      "k": [
+        "amanite panthère"
+      ]
+    },
+    {
+      "w": "Lepiota brunneoincarnata",
+      "n": "Lépiote brun-rose",
+      "k": [
+        "lépiote brun-rose",
+        "petite lépiote",
+        "petites lépiotes"
+      ]
+    },
+    {
+      "w": "Galerina marginata",
+      "n": "Galère marginée",
+      "k": [
+        "galère marginée",
+        "galerina"
+      ]
+    },
+    {
+      "w": "Cortinaire couleur de rocou",
+      "k": [
+        "cortinaire",
+        "cortinaires"
+      ]
+    },
+    {
+      "w": "Gyromitra esculenta",
+      "n": "Gyromitre",
+      "k": [
+        "gyromitre",
+        "fausse morille",
+        "fausses morilles"
+      ]
+    },
+    {
+      "w": "Entolome livide",
+      "k": [
+        "entolome"
+      ]
+    }
+  ],
+  "Animaux de France": [
+    {
+      "w": "Sanglier",
+      "k": [
+        "sanglier",
+        "sangliers"
+      ]
+    },
+    {
+      "w": "Chevreuil d'Europe",
+      "n": "Chevreuil",
+      "k": [
+        "chevreuil",
+        "chevreuils"
+      ]
+    },
+    {
+      "w": "Oryctolagus cuniculus",
+      "n": "Lapin de garenne",
+      "k": [
+        "lapin de garenne"
+      ]
+    },
+    {
+      "w": "Natrix helvetica",
+      "n": "Couleuvre à collier",
+      "k": [
+        "couleuvre",
+        "couleuvres"
+      ]
+    },
+    {
+      "w": "Vespa velutina",
+      "n": "Frelon asiatique",
+      "k": [
+        "frelon asiatique",
+        "frelons asiatiques"
+      ]
+    },
+    {
+      "w": "Processionnaire du pin",
+      "k": [
+        "processionnaire",
+        "processionnaires",
+        "chenille processionnaire"
+      ]
+    },
+    {
+      "w": "Aedes albopictus",
+      "n": "Moustique tigre",
+      "k": [
+        "moustique tigre",
+        "moustiques tigres"
+      ]
+    },
+    {
+      "w": "Pistage",
+      "n": "Pistage des animaux",
+      "k": [
+        "pistage",
+        "empreintes d'animaux"
+      ],
+      "x": [
+        "contre-pistage"
+      ]
+    }
+  ],
+  "Permaculture et potager": [
+    {
+      "w": "Permaculture",
+      "k": [
+        "permaculture"
+      ]
+    },
+    {
+      "w": "Jardin potager",
+      "k": [
+        "potager",
+        "potagers"
+      ]
+    },
+    {
+      "w": "Compost",
+      "k": [
+        "compost",
+        "compostage"
+      ]
+    },
+    {
+      "w": "Paillis",
+      "k": [
+        "paillis",
+        "paillage"
+      ]
+    },
+    {
+      "w": "Culture sur butte",
+      "k": [
+        "culture sur butte",
+        "butte de culture"
+      ]
+    },
+    {
+      "w": "Culture associée",
+      "k": [
+        "culture associée",
+        "cultures associées",
+        "association de cultures",
+        "plantes compagnes"
+      ]
+    },
+    {
+      "w": "Rotation culturale",
+      "n": "Rotation des cultures",
+      "k": [
+        "rotation des cultures",
+        "rotation culturale"
+      ]
+    },
+    {
+      "w": "Engrais vert",
+      "k": [
+        "engrais vert",
+        "engrais verts"
+      ]
+    },
+    {
+      "w": "Purin",
+      "n": "Purin végétal",
+      "k": [
+        "purin d'ortie",
+        "purin"
+      ]
+    },
+    {
+      "w": "Semence paysanne",
+      "k": [
+        "semences paysannes",
+        "semence paysanne"
+      ]
+    },
+    {
+      "w": "Collecte des eaux pluviales",
+      "n": "Récupération de l'eau de pluie",
+      "k": [
+        "récupérateur d'eau",
+        "récupération de l'eau de pluie"
+      ]
+    },
+    {
+      "w": "Toilettes sèches",
+      "k": [
+        "toilettes sèches"
+      ]
+    },
+    {
+      "w": "Pomme de terre",
+      "k": [
+        "pomme de terre",
+        "pommes de terre"
+      ]
+    },
+    {
+      "w": "Haricot",
+      "k": [
+        "haricot commun",
+        "haricots secs"
+      ]
+    },
+    {
+      "w": "Courge",
+      "k": [
+        "courge",
+        "courges"
+      ]
+    },
+    {
+      "w": "Gallus gallus domesticus",
+      "n": "Poule",
+      "k": [
+        "poule",
+        "poules",
+        "poulailler"
+      ]
+    }
+  ],
+  "Conservation des aliments": [
+    {
+      "w": "Conservation des aliments",
+      "k": [
+        "conservation des aliments"
+      ]
+    },
+    {
+      "w": "Conserve",
+      "n": "Conserves (appertisation)",
+      "k": [
+        "appertisation",
+        "bocal",
+        "bocaux"
+      ]
+    },
+    {
+      "w": "Pasteurisation",
+      "k": [
+        "pasteurisation",
+        "pasteurisé"
+      ]
+    },
+    {
+      "w": "Fermentation lactique",
+      "n": "Lactofermentation",
+      "k": [
+        "lactofermentation",
+        "fermentation lactique"
+      ]
+    },
+    {
+      "w": "Salaison",
+      "k": [
+        "salaison"
+      ]
+    },
+    {
+      "w": "Fumage",
+      "k": [
+        "fumage"
+      ]
+    },
+    {
+      "w": "Saumure",
+      "k": [
+        "saumure"
+      ]
+    },
+    {
+      "w": "Confiture",
+      "k": [
+        "confiture",
+        "confitures"
+      ]
+    },
+    {
+      "w": "Date limite de consommation",
+      "k": [
+        "date limite de consommation",
+        "DLC",
+        "DDM"
+      ]
+    }
+  ],
+  "Météo et ciel": [
+    {
+      "w": "Nuage",
+      "k": []
+    },
+    {
+      "w": "Cumulonimbus",
+      "k": [
+        "cumulonimbus"
+      ]
+    },
+    {
+      "w": "Orage",
+      "k": []
+    },
+    {
+      "w": "Brouillard",
+      "k": []
+    },
+    {
+      "w": "Vent",
+      "k": []
+    },
+    {
+      "w": "Front (météorologie)",
+      "n": "Front météorologique",
+      "k": [
+        "front froid",
+        "front chaud"
+      ]
+    },
+    {
+      "w": "Dépression (météorologie)",
+      "n": "Dépression",
+      "k": []
+    },
+    {
+      "w": "Anticyclone",
+      "k": [
+        "anticyclone"
+      ]
+    },
+    {
+      "w": "Pression atmosphérique",
+      "k": [
+        "pression atmosphérique"
+      ]
+    },
+    {
+      "w": "Canicule",
+      "k": [
+        "canicule"
+      ]
+    },
+    {
+      "w": "Étoile polaire",
+      "k": [
+        "étoile polaire"
+      ]
+    },
+    {
+      "w": "Phase de la Lune",
+      "n": "Phases de la Lune",
+      "k": [
+        "phases de la lune"
+      ]
+    }
+  ]
+}

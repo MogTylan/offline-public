@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Offline</title>
+<link rel="stylesheet" href="style.css">
+<!-- Thème posé avant le premier affichage (app.js le tient ensuite à jour) : évite un flash clair en mode sombre. -->
+<script>try { var S = function (k) { return JSON.parse(localStorage.getItem(k)); }, t = S('theme'), o = { montagne: 1, foret: 1, desert: 1, ocean: 1, violet: 1, graphite: 1, soleil: 2, lisible: 2, economie: 3 }[t]; if (o) { localStorage.setItem('theme', JSON.stringify(o === 3 ? 'dark' : 'light')); if (o === 1) localStorage.setItem('couleur', JSON.stringify(t)); if (o === 2) localStorage.setItem('lisib', JSON.stringify(t)); t = S('theme'); } var d = document.documentElement; d.dataset.theme = t || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'); if (S('couleur') && d.dataset.theme !== 'night') d.dataset.couleur = S('couleur'); if (S('lisib')) d.dataset.lisib = S('lisib'); if (S('font') === 'system') d.dataset.font = 'system'; } catch (e) {}</script>
+</head>
+<body class="home">
+<!-- Écran de démarrage : s'efface seul (animation CSS), même si le script ne se charge pas. -->
+<div id="splash" aria-hidden="true"><b aria-label="Offline"><svg class="onoff" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5v9M6.2 5.8a8.5 8.5 0 1 0 11.6 0"/></svg><span>ffline</span></b><small id="splash-v"></small></div>
+
+<!-- Barres du haut (refonte, lot 4) : titre ou retour, une action, bouton d'état. La navigation est en bas. -->
+<header class="bar home-bar">
+  <h1 aria-label="Offline"><svg class="onoff" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5v9M6.2 5.8a8.5 8.5 0 1 0 11.6 0"/></svg><span>ffline</span></h1>
+  <a class="icon" href="#/reglages" aria-label="Réglages"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M10.2 4.8V2.4h3.6v2.4a7.4 7.4 0 0 1 2 .8l1.7-1.7 2.6 2.6-1.7 1.7a7.4 7.4 0 0 1 .8 2h2.4v3.6h-2.4a7.4 7.4 0 0 1-.8 2l1.7 1.7-2.6 2.6-1.7-1.7a7.4 7.4 0 0 1-2 .8v2.4h-3.6v-2.4a7.4 7.4 0 0 1-2-.8l-1.7 1.7-2.6-2.6 1.7-1.7a7.4 7.4 0 0 1-.8-2H2.4v-3.6h2.4a7.4 7.4 0 0 1 .8-2L3.9 6.5l2.6-2.6 1.7 1.7a7.4 7.4 0 0 1 2-.8z" stroke-linejoin="round"/></svg></a>
+  <span class="bar-clock" id="clock"></span>
+  <button class="state ok" aria-label="État : position, réseau, synchronisation. Ouvre le panneau d’état"><i class="dot" aria-hidden="true"></i><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-6.2-6.5-11.2a6.5 6.5 0 0 1 13 0C18.5 14.8 12 21 12 21z"/><circle cx="12" cy="9.8" r="2.4"/></svg><span class="state-t">GPS</span></button>
+</header>
+<header class="bar read-bar">
+  <button id="back" class="icon" aria-label="Retour"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <!-- Nom de l'app partout (2.0.16) : après le retour ; un appui ramène à l'accueil. -->
+  <a class="bar-logo" href="#/" aria-label="Offline, accueil"><svg class="onoff" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5v9M6.2 5.8a8.5 8.5 0 1 0 11.6 0"/></svg><span>ffline</span></a>
+  <span class="bar-gap"></span>
+  <button id="fav" class="icon" aria-label="Favori" aria-pressed="false" hidden><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z"/></svg></button>
+  <button id="help" class="icon" aria-label="Aide" hidden><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6v.6M12 17.2v.1"/></svg></button>
+  <button id="more" class="icon" aria-label="Plus d’options" aria-haspopup="dialog" hidden><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5.5v.1M12 12v.1M12 18.5v.1" stroke-width="3"/></svg></button>
+  <span class="bar-clock" data-clock></span>
+  <button class="state ok" aria-label="État : position, réseau, synchronisation. Ouvre le panneau d’état"><i class="dot" aria-hidden="true"></i><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-6.2-6.5-11.2a6.5 6.5 0 0 1 13 0C18.5 14.8 12 21 12 21z"/><circle cx="12" cy="9.8" r="2.4"/></svg><span class="state-t">GPS</span></button>
+</header>
+
+<main class="home-view">
+  <!-- Accueil (refonte, lot 5) : recherche en tête, puis alertes, pastilles, raccourcis, agenda et tâches, favoris. -->
+  <div class="search"><input id="q" type="search" placeholder="Rechercher" aria-label="Rechercher une fiche, un outil ou un lieu" autocomplete="off" spellcheck="false"></div>
+  <div id="results" hidden></div>
+  <div id="paneDots" class="pane-dots"><i role="button" aria-label="Tableau de bord"></i><i role="button" aria-label="Accueil"></i><i role="button" aria-label="Favoris"></i></div>
+  <div id="panes" class="panes">
+  <section id="hud" class="pane" aria-label="Tableau de bord"></section>
+  <div id="homeBody" class="pane">
+    <div id="ann"></div>
+    <div id="alerts" class="vrow" hidden></div>
+    <div id="stats" class="stats" hidden></div>
+    <nav id="toc" class="toc" aria-label="Raccourcis"></nav>
+  </div>
+  <section id="homeFavs" class="pane" aria-label="Favoris">
+    <div id="dash"></div>
+    <div id="favs"></div>
+  </section>
+  </div>
+</main>
+
+<!-- Annonces pour les lecteurs d'écran (ui.js, announce) : invisible à l'écran. -->
+<div id="annonce" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+
+<main class="read-view">
+  <h1 id="title"></h1>
+  <article id="content"></article>
+  <button id="reset" class="reset" hidden>Tout décocher</button>
+  <nav id="pager"></nav>
+</main>
+
+<!-- Navigation principale (refonte, lot 4) : quatre destinations et SOS, sur tous les écrans. -->
+<nav class="bottomnav" aria-label="Navigation principale">
+  <a class="nav-i sos" href="#/urgence" data-nav="urgence" aria-label="Urgence : appels, position, gestes"><span class="nav-ic"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l8.5 15h-17z"/><path d="M12 10v4M12 16.6v.1"/></svg></span><span class="nav-l">SOS</span></a>
+  <a class="nav-i" href="#/bibliotheque" data-nav="bibliotheque"><span class="nav-ic"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5C4 4.7 4.7 4 5.5 4H11v16H5.5c-.8 0-1.5-.7-1.5-1.5zM13 4h5.5c.8 0 1.5.7 1.5 1.5v13c0 .8-.7 1.5-1.5 1.5H13z"/></svg></span><span class="nav-l">Bibliothèque</span></a>
+  <a class="nav-i" href="#/" data-nav="accueil"><span class="nav-ic"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7M6 10v10h4.5v-5.5h3V20H18V10"/></svg></span><span class="nav-l">Accueil</span></a>
+  <a class="nav-i" href="#/map" data-nav="carte"><span class="nav-ic"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 6.5l5-2 7 2.5 5-2v13l-5 2-7-2.5-5 2zM8.5 4.5v13M15.5 7v13"/></svg></span><span class="nav-l">Carte</span></a>
+  <a class="nav-i" href="#/outils" data-nav="outils"><span class="nav-ic"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 6.5a4 4 0 0 0-5.2 5.2L4 17l3 3 5.3-5.3a4 4 0 0 0 5.2-5.2l-2.4 2.4-2.6-.4-.4-2.6z"/></svg></span><span class="nav-l">Outils</span></a>
+</nav>
+
+<script src="content.js"></script>
+<script>if (window.VERSION) document.getElementById('splash-v').textContent = 'v' + window.VERSION;</script>
+<script src="md.js"></script>
+<script src="ui.js"></script>
+<script src="departements.js"></script>
+<script src="donnees.js"></script>
+<script src="carte/contours.js"></script>
+<script src="carte/catalogue.js"></script>
+<script src="carte.js"></script>
+<script src="trad.js"></script>
+<script src="stock.js"></script>
+<script src="documents.js"></script>
+<script src="dico.js"></script>
+<script src="voix.js"></script>
+<script src="hud.js"></script>
+<script src="pfms.js"></script>
+<script src="ciel.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+Offline s'installe à côté de l'ancienne version : dans l'ancienne, Réglages › Sauvegarde › Sauvegarde automatique, choisissez un dossier ; dans la nouvelle, importez le fichier de ce dossier, puis désinstallez l'ancienne
+Sauvegarde : choix des parties à importer, export et import corrigés
+Recherche : un mot ou une phrase traduits dans toutes les langues installées
+Carte : réseaux de l'énergie (lignes, postes, gaz, hydrocarbures, centrales)
+Moteurs de traduction et de lecture de photo téléchargés

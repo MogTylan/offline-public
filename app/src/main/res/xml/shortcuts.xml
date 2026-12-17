@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Raccourci « Urgence » (appui long sur l'icône d'Offline) : ouvre directement la page #/urgence. -->
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="urgence"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/raccourci_urgence"
+        android:shortcutLongLabel="@string/raccourci_urgence">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="fr.offline"
+            android:targetClass="fr.offline.manuelsurvie.MainActivity">
+            <extra android:name="hash" android:value="#/urgence" />
+        </intent>
+    </shortcut>
+</shortcuts>

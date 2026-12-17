@@ -1,0 +1,37 @@
+# Recette F-Droid d'Offline, à proposer à https://gitlab.com/fdroid/fdroiddata (metadata/fr.offline.yml).
+# Le code vient du dépôt public MogTylan/offline-public, où tools/publish-release.mjs copie le code de chaque version
+# publiée et pose l'étiquette v<version>.
+Categories:
+  - Reading
+  - Navigation
+  - Science & Education
+License: GPL-3.0-or-later
+AuthorName: Technomade
+SourceCode: https://github.com/MogTylan/offline-public
+IssueTracker: https://github.com/MogTylan/offline-public/issues
+Changelog: https://github.com/MogTylan/offline-public/releases
+
+AutoName: Offline
+
+RepoType: git
+Repo: https://github.com/MogTylan/offline-public.git
+
+Builds:
+  - versionName: '2.56'
+    versionCode: 146
+    commit: v2.56
+    subdir: app
+    sudo:
+      - apt-get update
+      - apt-get install -y nodejs
+    gradle:
+      - yes
+    prebuild:
+      - sed -i -e 's/FDROID = false/FDROID = true/' src/main/java/fr/offline/manuelsurvie/Distribution.java
+      - sed -i -e '/signingConfig signingConfigs.release/d' build.gradle
+      - cd .. && node tools/build-content.mjs
+
+AutoUpdateMode: Version
+UpdateCheckMode: Tags ^v[0-9.]+$
+CurrentVersion: '2.56'
+CurrentVersionCode: 146

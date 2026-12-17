@@ -1,0 +1,859 @@
+{
+  "Urgences et premiers secours": [
+    {
+      "w": "État de choc circulatoire",
+      "k": [
+        "état de choc",
+        "choc circulatoire",
+        "choc hémorragique",
+        "choc hypovolémique"
+      ]
+    },
+    {
+      "w": "Choc anaphylactique",
+      "k": [
+        "choc anaphylactique",
+        "anaphylaxie",
+        "réaction anaphylactique",
+        "œdème de Quincke"
+      ]
+    },
+    {
+      "w": "Hémorragie",
+      "k": [
+        "hémorragie",
+        "hémorragie interne"
+      ]
+    },
+    {
+      "w": "Plaie",
+      "k": [
+        "plaie"
+      ]
+    },
+    {
+      "w": "Brûlure",
+      "k": [
+        "brûlure"
+      ],
+      "x": [
+        "brûlures aux yeux",
+        "détecter une brûlure",
+        "brûlure, rougeur",
+        "brûlure, voire",
+        "ni brûlure"
+      ]
+    },
+    {
+      "w": "Fracture osseuse",
+      "n": "Fracture",
+      "k": [
+        "fracture",
+        "fracture ouverte"
+      ]
+    },
+    {
+      "w": "Luxation",
+      "k": [
+        "luxation"
+      ]
+    },
+    {
+      "w": "Entorse (médecine)",
+      "k": [
+        "entorse",
+        "foulure"
+      ]
+    },
+    {
+      "w": "Traumatisme crânien",
+      "k": [
+        "traumatisme crânien",
+        "traumatismes crâniens"
+      ]
+    },
+    {
+      "w": "Commotion cérébrale",
+      "k": [
+        "commotion cérébrale",
+        "commotion"
+      ]
+    },
+    {
+      "w": "Noyade",
+      "k": [
+        "noyade",
+        "noyé"
+      ]
+    },
+    {
+      "w": "Électrisation (santé)",
+      "k": [
+        "électrisation",
+        "électrocution",
+        "électrocuté"
+      ]
+    },
+    {
+      "w": "Syncope (médecine)",
+      "k": [
+        "syncope",
+        "évanouissement"
+      ]
+    },
+    {
+      "w": "Accident vasculaire cérébral",
+      "k": [
+        "accident vasculaire cérébral",
+        "AVC"
+      ]
+    },
+    {
+      "w": "Infarctus du myocarde",
+      "k": [
+        "infarctus",
+        "crise cardiaque"
+      ]
+    },
+    {
+      "w": "Épilepsie",
+      "k": [
+        "épilepsie",
+        "épileptique"
+      ]
+    },
+    {
+      "w": "Hypoglycémie",
+      "k": [
+        "hypoglycémie",
+        "diabète",
+        "diabétique"
+      ]
+    },
+    {
+      "w": "Asthme",
+      "k": [
+        "asthme",
+        "asthmatique"
+      ]
+    }
+  ],
+  "Froid, chaleur et altitude": [
+    {
+      "w": "Hypothermie",
+      "k": [
+        "hypothermie"
+      ]
+    },
+    {
+      "w": "Gelure",
+      "k": [
+        "gelure"
+      ]
+    },
+    {
+      "w": "Engelure",
+      "k": [
+        "engelure"
+      ]
+    },
+    {
+      "w": "Hyperthermie",
+      "k": [
+        "hyperthermie",
+        "coup de chaleur",
+        "coups de chaleur"
+      ]
+    },
+    {
+      "w": "Déshydratation (médecine)",
+      "k": [
+        "déshydratation",
+        "déshydraté"
+      ]
+    },
+    {
+      "w": "Coup de soleil",
+      "k": [
+        "coup de soleil",
+        "coups de soleil"
+      ]
+    },
+    {
+      "w": "Ophtalmie des neiges",
+      "k": [
+        "ophtalmie des neiges",
+        "cécité des neiges",
+        "aveuglement des neiges"
+      ]
+    },
+    {
+      "w": "Mal aigu des montagnes",
+      "k": [
+        "mal aigu des montagnes",
+        "mal des montagnes",
+        "mal de l'altitude"
+      ]
+    },
+    {
+      "w": "Œdème pulmonaire de haute altitude",
+      "k": [
+        "œdème pulmonaire de haute altitude"
+      ]
+    },
+    {
+      "w": "Intoxication au monoxyde de carbone",
+      "k": [
+        "monoxyde de carbone",
+        "intoxication au monoxyde"
+      ]
+    },
+    {
+      "w": "Pied de tranchée",
+      "k": [
+        "pied de tranchée",
+        "pieds de tranchée",
+        "pied d'immersion",
+        "pieds d'immersion"
+      ]
+    },
+    {
+      "w": "Foudroiement",
+      "k": [
+        "foudroiement",
+        "foudre",
+        "foudroyé"
+      ]
+    }
+  ],
+  "Animaux, piqûres et morsures": [
+    {
+      "w": "Envenimation",
+      "k": [
+        "envenimation"
+      ]
+    },
+    {
+      "w": "Morsure de serpent",
+      "k": [
+        "morsure de serpent",
+        "morsures de serpent",
+        "morsures de serpents",
+        "morsure de vipère",
+        "morsures de vipère"
+      ]
+    },
+    {
+      "w": "Vipère aspic",
+      "k": [
+        "vipère aspic",
+        "aspic"
+      ]
+    },
+    {
+      "w": "Vipère péliade",
+      "k": [
+        "vipère péliade",
+        "péliade"
+      ]
+    },
+    {
+      "w": "Piqûre d'insecte",
+      "k": [
+        "piqûre d'insecte",
+        "piqûres d'insectes",
+        "piqûre de guêpe",
+        "piqûres de guêpe",
+        "piqûre d'abeille",
+        "piqûres d'abeille",
+        "piqûre de frelon"
+      ]
+    },
+    {
+      "w": "Scorpion",
+      "k": [
+        "scorpion"
+      ]
+    },
+    {
+      "w": "Veuve noire",
+      "k": [
+        "veuve noire",
+        "veuves noires"
+      ]
+    },
+    {
+      "w": "Tique",
+      "k": [
+        "tique"
+      ]
+    },
+    {
+      "w": "Maladie de Lyme",
+      "k": [
+        "maladie de Lyme",
+        "borréliose"
+      ]
+    },
+    {
+      "w": "Rage (maladie)",
+      "n": "Rage",
+      "k": [
+        "rage"
+      ]
+    },
+    {
+      "w": "Tétanos",
+      "k": [
+        "tétanos"
+      ]
+    },
+    {
+      "w": "Leptospirose",
+      "k": [
+        "leptospirose"
+      ]
+    },
+    {
+      "w": "Méduse (animal)",
+      "k": [
+        "méduse"
+      ]
+    },
+    {
+      "w": "Grande vive",
+      "k": [
+        "grande vive"
+      ]
+    },
+    {
+      "w": "Ciguatera",
+      "k": [
+        "ciguatera",
+        "ciguatéra"
+      ]
+    }
+  ],
+  "Eau, aliments et infections": [
+    {
+      "w": "Diarrhée",
+      "k": [
+        "diarrhée"
+      ]
+    },
+    {
+      "w": "Gastro-entérite",
+      "k": [
+        "gastro-entérite"
+      ]
+    },
+    {
+      "w": "Choléra",
+      "k": [
+        "choléra"
+      ]
+    },
+    {
+      "w": "Fièvre typhoïde",
+      "k": [
+        "fièvre typhoïde",
+        "typhoïde"
+      ]
+    },
+    {
+      "w": "Dysenterie",
+      "k": [
+        "dysenterie"
+      ]
+    },
+    {
+      "w": "Giardiose",
+      "n": "Giardiase",
+      "k": [
+        "giardiase",
+        "giardiose",
+        "giardia",
+        "lamblia"
+      ]
+    },
+    {
+      "w": "Cryptosporidiose",
+      "k": [
+        "cryptosporidiose",
+        "cryptosporidium"
+      ]
+    },
+    {
+      "w": "Hépatite A",
+      "k": [
+        "hépatite A"
+      ]
+    },
+    {
+      "w": "Paludisme",
+      "k": [
+        "paludisme",
+        "malaria"
+      ]
+    },
+    {
+      "w": "Dengue",
+      "k": [
+        "dengue"
+      ]
+    },
+    {
+      "w": "Sepsis",
+      "k": [
+        "sepsis",
+        "septicémie"
+      ]
+    },
+    {
+      "w": "Gangrène",
+      "k": [
+        "gangrène"
+      ]
+    },
+    {
+      "w": "Érysipèle",
+      "k": [
+        "érysipèle"
+      ]
+    },
+    {
+      "w": "Abcès",
+      "k": [
+        "abcès"
+      ]
+    },
+    {
+      "w": "Méningite",
+      "k": [
+        "méningite"
+      ]
+    },
+    {
+      "w": "Grippe",
+      "k": [
+        "grippe"
+      ]
+    },
+    {
+      "w": "Intoxication alimentaire",
+      "k": [
+        "intoxication alimentaire",
+        "toxi-infection alimentaire"
+      ]
+    },
+    {
+      "w": "Botulisme",
+      "k": [
+        "botulisme"
+      ]
+    },
+    {
+      "w": "Amanite phalloïde",
+      "k": [
+        "amanite phalloïde"
+      ]
+    },
+    {
+      "w": "Mycétisme",
+      "n": "Intoxication par les champignons",
+      "k": [
+        "champignon toxique",
+        "champignons toxiques",
+        "champignon vénéneux",
+        "champignons vénéneux",
+        "intoxication par les champignons"
+      ]
+    },
+    {
+      "w": "Ciguë tachetée",
+      "n": "Grande ciguë",
+      "k": [
+        "grande ciguë",
+        "ciguë tachetée"
+      ]
+    }
+  ],
+  "Médicaments et soins": [
+    {
+      "w": "Paracétamol",
+      "k": [
+        "paracétamol"
+      ]
+    },
+    {
+      "w": "Ibuprofène",
+      "k": [
+        "ibuprofène"
+      ]
+    },
+    {
+      "w": "Antibiotique",
+      "k": [
+        "antibiotique"
+      ]
+    },
+    {
+      "w": "Amoxicilline",
+      "k": [
+        "amoxicilline"
+      ]
+    },
+    {
+      "w": "Doxycycline",
+      "k": [
+        "doxycycline"
+      ]
+    },
+    {
+      "w": "Soluté de réhydratation orale",
+      "k": [
+        "soluté de réhydratation orale",
+        "sels de réhydratation orale",
+        "solution de réhydratation",
+        "SRO"
+      ]
+    },
+    {
+      "w": "Povidone iodée",
+      "k": [
+        "povidone iodée",
+        "bétadine"
+      ]
+    },
+    {
+      "w": "Antiseptique",
+      "k": [
+        "antiseptique"
+      ]
+    },
+    {
+      "w": "Asticothérapie",
+      "k": [
+        "asticothérapie",
+        "asticot"
+      ]
+    },
+    {
+      "w": "Acide acétylsalicylique",
+      "n": "Aspirine",
+      "k": [
+        "aspirine",
+        "acide acétylsalicylique"
+      ]
+    },
+    {
+      "w": "Lopéramide",
+      "k": [
+        "lopéramide",
+        "Imodium"
+      ]
+    },
+    {
+      "w": "Diosmectite",
+      "k": [
+        "diosmectite",
+        "Smecta"
+      ]
+    },
+    {
+      "w": "Cétirizine",
+      "k": [
+        "cétirizine",
+        "antihistaminique",
+        "antihistaminiques"
+      ]
+    },
+    {
+      "w": "Oméprazole",
+      "k": [
+        "oméprazole"
+      ]
+    },
+    {
+      "w": "Phloroglucinol",
+      "k": [
+        "phloroglucinol",
+        "Spasfon"
+      ]
+    },
+    {
+      "w": "Salbutamol",
+      "k": [
+        "salbutamol",
+        "Ventoline"
+      ]
+    },
+    {
+      "w": "Adrénaline",
+      "k": [
+        "adrénaline",
+        "épinéphrine",
+        "stylo d'adrénaline",
+        "auto-injecteur"
+      ]
+    },
+    {
+      "w": "Prednisolone",
+      "k": [
+        "prednisolone",
+        "corticoïde",
+        "corticoïdes"
+      ]
+    },
+    {
+      "w": "Insuline",
+      "k": [
+        "insuline"
+      ]
+    },
+    {
+      "w": "Metformine",
+      "k": [
+        "metformine"
+      ]
+    },
+    {
+      "w": "Lévothyroxine",
+      "k": [
+        "lévothyroxine"
+      ]
+    },
+    {
+      "w": "Antagoniste de la vitamine K",
+      "n": "Anticoagulants (AVK)",
+      "k": [
+        "antivitamine K",
+        "AVK"
+      ]
+    },
+    {
+      "w": "Charbon actif",
+      "k": [
+        "charbon actif",
+        "charbon activé",
+        "charbon végétal"
+      ]
+    },
+    {
+      "w": "Chlorhexidine",
+      "k": [
+        "chlorhexidine"
+      ]
+    },
+    {
+      "w": "Solution physiologique",
+      "n": "Sérum physiologique",
+      "k": [
+        "sérum physiologique",
+        "solution physiologique"
+      ]
+    }
+  ],
+  "Situations particulières": [
+    {
+      "w": "Accouchement",
+      "k": [
+        "accouchement",
+        "accoucher"
+      ]
+    },
+    {
+      "w": "Carie dentaire",
+      "k": [
+        "carie",
+        "carie dentaire",
+        "mal de dents",
+        "rage de dents"
+      ]
+    }
+  ],
+  "Nutrition et santé mentale": [
+    {
+      "w": "Malnutrition",
+      "k": [
+        "malnutrition",
+        "dénutrition",
+        "sous-nutrition"
+      ]
+    },
+    {
+      "w": "Scorbut",
+      "k": [
+        "scorbut"
+      ]
+    },
+    {
+      "w": "Syndrome de renutrition inappropriée",
+      "k": [
+        "syndrome de renutrition",
+        "renutrition"
+      ]
+    },
+    {
+      "w": "Trouble de stress post-traumatique",
+      "k": [
+        "stress post-traumatique",
+        "ESPT",
+        "TSPT"
+      ]
+    },
+    {
+      "w": "Attaque de panique",
+      "k": [
+        "attaque de panique",
+        "crise de panique",
+        "crise d'angoisse"
+      ]
+    }
+  ],
+  "Risques nucléaires et chimiques": [
+    {
+      "w": "Syndrome d'irradiation aiguë",
+      "k": [
+        "syndrome d'irradiation",
+        "irradiation aiguë",
+        "mal des rayons",
+        "irradiation"
+      ]
+    },
+    {
+      "w": "Iodure de potassium",
+      "k": [
+        "iodure de potassium",
+        "comprimé d'iode",
+        "comprimés d'iode",
+        "iode stable"
+      ]
+    },
+    {
+      "w": "Ypérite",
+      "n": "Gaz moutarde",
+      "k": [
+        "ypérite",
+        "gaz moutarde"
+      ]
+    },
+    {
+      "w": "Agent innervant",
+      "k": [
+        "agent innervant",
+        "agents innervants",
+        "gaz innervant",
+        "sarin",
+        "tabun",
+        "soman",
+        "VX"
+      ]
+    }
+  ],
+  "Médecines douces et remèdes traditionnels": [
+    {
+      "w": "Phytothérapie",
+      "k": [
+        "phytothérapie",
+        "plantes médicinales",
+        "plante médicinale"
+      ]
+    },
+    {
+      "w": "Homéopathie",
+      "k": [
+        "homéopathie",
+        "homéopathique",
+        "homéopathiques"
+      ]
+    },
+    {
+      "w": "Aromathérapie",
+      "k": [
+        "aromathérapie",
+        "huile essentielle",
+        "huiles essentielles"
+      ]
+    },
+    {
+      "w": "Matricaria chamomilla",
+      "n": "Camomille",
+      "k": [
+        "camomille"
+      ]
+    },
+    {
+      "w": "Thymus vulgaris",
+      "n": "Thym",
+      "k": [
+        "thym"
+      ]
+    },
+    {
+      "w": "Sauge officinale",
+      "k": [
+        "sauge"
+      ]
+    },
+    {
+      "w": "Menthe poivrée",
+      "k": [
+        "menthe poivrée"
+      ]
+    },
+    {
+      "w": "Souci officinal",
+      "k": [
+        "souci officinal",
+        "calendula"
+      ]
+    },
+    {
+      "w": "Lavandula angustifolia",
+      "n": "Lavande vraie",
+      "k": [
+        "lavande"
+      ]
+    },
+    {
+      "w": "Millepertuis perforé",
+      "k": [
+        "millepertuis"
+      ]
+    },
+    {
+      "w": "Salix alba",
+      "n": "Saule blanc",
+      "k": [
+        "saule blanc",
+        "écorce de saule"
+      ]
+    },
+    {
+      "w": "Valériane officinale",
+      "k": [
+        "valériane"
+      ]
+    },
+    {
+      "w": "Arnica des montagnes",
+      "n": "Arnica",
+      "k": [
+        "arnica"
+      ]
+    },
+    {
+      "w": "Mélisse officinale",
+      "k": [
+        "mélisse"
+      ]
+    },
+    {
+      "w": "Gingembre",
+      "k": [
+        "gingembre"
+      ]
+    }
+  ]
+}

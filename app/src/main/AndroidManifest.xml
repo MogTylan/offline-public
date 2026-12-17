@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Internet sert seulement : aux mises à jour, aux prévisions météo et aux taux de change (automatiquement la première fois, puis à la demande), à installer les applications externes, à rechercher une adresse et à nommer un produit du stock d'après son code-barres (Open Food Facts). La WebView bloque tout accès réseau. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <!-- Vibration en fin de minuteur d'ébullition. -->
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <!-- Sonomètre et Veille sonore : niveau du micro mesuré, rien n'est enregistré. -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <!-- Podomètre (compteur de pas du téléphone). -->
+    <uses-permission android:name="android.permission.ACTIVITY_RECOGNITION" />
+    <uses-feature android:name="android.hardware.telephony" android:required="false" />
+    <uses-feature android:name="android.hardware.sensor.stepcounter" android:required="false" />
+    <uses-feature android:name="android.hardware.camera.flash" android:required="false" />
+    <!-- Vue du ciel : image de l'appareil photo sous les astres, rien n'est enregistré. -->
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-feature android:name="android.hardware.camera" android:required="false" />
+    <uses-feature android:name="android.hardware.camera.autofocus" android:required="false" />
+    <!-- La position sert à la boussole et à la carte ; seule la météo l'envoie, arrondie au kilomètre, à Open-Meteo. -->
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <!-- Rafraîchir les données d'aide du GPS (A-GPS) depuis « Tout actualiser ». -->
+    <uses-permission android:name="android.permission.ACCESS_LOCATION_EXTRA_COMMANDS" />
+    <uses-feature android:name="android.hardware.location.gps" android:required="false" />
+    <uses-feature android:name="android.hardware.sensor.compass" android:required="false" />
+
+    <!-- Applis de carte que l'on peut ouvrir (CoMaps, Organic Maps). -->
+    <queries>
+        <package android:name="app.comaps.fdroid" />
+        <package android:name="app.comaps" />
+        <package android:name="app.comaps.google" />
+        <package android:name="app.organicmaps" />
+        <package android:name="app.organicmaps.web" />
+        <package android:name="org.fdroid.fdroid" />
+        <package android:name="com.cube.gdpc.fa" />
+        <!-- Applications conseillées (APPS dans app.js) : sans cette liste, Android 11 et plus les cache à Offline. -->
+        <package android:name="com.foobnix.pro.pdf.reader" />
+        <package android:name="org.localsend.localsend_app" />
+        <package android:name="com.geeksville.mesh" />
+        <package android:name="org.briarproject.briar.android" />
+        <package android:name="com.bitchat.droid" />
+        <package android:name="com.labs.merlinbirdid.app" />
+        <package android:name="org.inaturalist.seek" />
+        <package android:name="com.t11.skyviewfree" />
+        <package android:name="com.t11.skyview" />
+        <!-- Applications radio FM des fabricants. -->
+        <package android:name="com.sec.android.app.fm" />
+        <package android:name="com.samsung.android.app.fm" />
+        <package android:name="com.android.fmradio" />
+        <package android:name="com.caf.fmradio" />
+        <package android:name="com.miui.fm" />
+        <package android:name="com.miui.fmradio" />
+        <package android:name="com.motorola.fmplayer" />
+        <package android:name="com.huawei.android.FMRadio" />
+        <package android:name="com.mediatek.FMRadio" />
+        <package android:name="com.oppo.fmradio" />
+        <package android:name="com.coloros.fmradio" />
+        <package android:name="com.lge.fmradio" />
+        <package android:name="com.sonyericsson.fmradio" />
+        <package android:name="com.sonymobile.fmradio" />
+        <package android:name="com.asus.fmradio" />
+        <package android:name="com.zte.fmradio" />
+        <!-- Composeur téléphonique et navigateur. -->
+        <intent>
+            <action android:name="android.intent.action.DIAL" />
+            <data android:scheme="tel" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW" />
+            <data android:scheme="https" />
+        </intent>
+        <!-- Ouvrir la fiche Google Play d'une application absente de F-Droid. -->
+        <intent>
+            <action android:name="android.intent.action.VIEW" />
+            <data android:scheme="market" />
+        </intent>
+    </queries>
+    <!-- Relancer les relevés du baromètre après un redémarrage du téléphone. -->
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <!-- Enregistrement d'une trace écran éteint (service de premier plan, type « position »). -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <!-- Rappels du calendrier à l'heure exacte. -->
+    <uses-permission android:name="android.permission.USE_EXACT_ALARM" />
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" android:maxSdkVersion="32" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_LOCATION" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:enableOnBackInvokedCallback="true"
+        android:theme="@style/AppTheme">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden|uiMode">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <!-- Position envoyée par une autre application (geo:) : la carte s'ouvre dessus. -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="geo" />
+            </intent-filter>
+            <meta-data android:name="android.app.shortcuts" android:resource="@xml/shortcuts" />
+        </activity>
+
+        <!-- Navigateur interne : pages officielles des alertes. -->
+        <activity
+            android:name=".Navigateur"
+            android:exported="false"
+            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden|uiMode" />
+        <receiver android:name=".UpdateReceiver" android:exported="false" />
+        <receiver android:name=".ReminderReceiver" android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+            </intent-filter>
+        </receiver>
+        <receiver android:name=".UpdatedReceiver" android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+            </intent-filter>
+        </receiver>
+        <service
+            android:name=".TrackService"
+            android:exported="false"
+            android:foregroundServiceType="location" />
+        <service
+            android:name=".FollowService"
+            android:exported="false"
+            android:foregroundServiceType="location" />
+        <provider
+            android:name=".GpxProvider"
+            android:authorities="${applicationId}.gpx"
+            android:exported="false"
+            android:grantUriPermissions="true" />
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.provider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+        <service
+            android:name=".Barometer"
+            android:exported="false"
+            android:permission="android.permission.BIND_JOB_SERVICE" />
+        <!-- Veille de l'Observatoire, toutes les heures : notification si un domaine monte en jaune, orange ou rouge. -->
+        <service
+            android:name=".ObsWatch"
+            android:exported="false"
+            android:permission="android.permission.BIND_JOB_SERVICE" />
+        <!-- Veille météo, toutes les heures : notification de pluie proche ou de phénomène dangereux (2.0.6). -->
+        <service
+            android:name=".MeteoWatch"
+            android:exported="false"
+            android:permission="android.permission.BIND_JOB_SERVICE" />
+        <!-- Annonces d'Offline : fichier public relu toutes les 15 minutes, notification des nouvelles (2.0.42). -->
+        <service
+            android:name=".Annonces"
+            android:exported="false"
+            android:permission="android.permission.BIND_JOB_SERVICE" />
+        <!-- Podomètre : relevé du compteur de pas toutes les heures, pour l'historique par jour. -->
+        <service
+            android:name=".StepLog"
+            android:exported="false"
+            android:permission="android.permission.BIND_JOB_SERVICE" />
+    </application>
+</manifest>

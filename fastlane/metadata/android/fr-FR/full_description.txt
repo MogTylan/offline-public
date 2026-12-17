@@ -1,0 +1,26 @@
+<p>Offline rassemble, sur le téléphone, ce qui sert quand le réseau, l'électricité ou les secours font défaut. Le contenu se lit sans internet ; le réseau ne sert qu'à télécharger cartes, langues et données, et à les tenir à jour.</p>
+
+<p><b>Bibliothèque</b></p>
+<ul>
+<li>Trois encyclopédies : Survie, Santé et Autonomie, avec recherche dans tout le contenu</li>
+<li>Médicaments, termes médicaux, dictionnaire français et dictionnaires bilingues (anglais, espagnol, allemand, italien)</li>
+<li>Traduction hors ligne (moteur de Firefox) et lecture de texte sur photo</li>
+</ul>
+
+<p><b>Carte</b></p>
+<ul>
+<li>Cartes de l'IGN par département : plan, courbes de niveau, vue du ciel, recherche d'adresses</li>
+<li>Lieux utiles autour de soi (eau, secours, abris, ravitaillement) d'après OpenStreetMap</li>
+<li>Réseaux de l'énergie : lignes électriques, gaz, centrales</li>
+<li>Traces, points, « Aller » vers un lieu</li>
+</ul>
+
+<p><b>Outils</b></p>
+<ul>
+<li>Météo et baromètre, vigilances, boussole, podomètre, ciel étoilé</li>
+<li>Plan familial de mise en sûreté, kit d'urgence et stock de provisions avec dates limites</li>
+<li>Signaux (lampe, sifflet, morse), carnet, rappels</li>
+<li>Veille nationale : électricité, carburants, eau, alertes</li>
+</ul>
+
+<p>Offline est distribué sous licence GNU GPL 3.0. Les articles des encyclopédies viennent de Wikipédia (CC BY-SA 4.0), les cartes de l'IGN (Licence Ouverte).</p>

@@ -1,0 +1,56 @@
+{
+  "Brûlure": [
+    {
+      "find": "Appliquer une chaleur externe (exemple : radiateur) sur les régions atteintes peut permettre une rémission en quelques jours.",
+      "replace": "Les régions atteintes se réchauffent dans de l'eau entre 37 et 39 °C ; la chaleur sèche (radiateur, feu) est à proscrire, car elle aggrave les lésions et peut provoquer des brûlures.",
+      "sources": "[ENASIS, procédure « Les gelures »](https://enasis.fr/pluginfile.php/217262/mod_folder/content/0/PR%20-%20Les%20gelures.pdf) ; [Wilderness Medical Society via AAFP](https://www.aafp.org/pubs/afp/issues/2020/0401/p440.html)"
+    }
+  ],
+  "Gelure": [
+    {
+      "find": "Le réchauffement de la partie en cause se fait idéalement dans de l'eau chaude à 40-42 °C, avec un peu d'antiseptiques, par séances d'une demi-heure.",
+      "replace": "Le réchauffement de la partie en cause se fait idéalement dans de l'eau entre 37 et 39 °C, sans dépasser 39 °C, pendant 20 à 30 minutes, avec un peu d'antiseptiques.",
+      "sources": "[ENASIS, procédure « Les gelures »](https://enasis.fr/pluginfile.php/217262/mod_folder/content/0/PR%20-%20Les%20gelures.pdf) ; [Wilderness Medical Society via AAFP](https://www.aafp.org/pubs/afp/issues/2020/0401/p440.html)"
+    }
+  ],
+  "Hémorragie": [
+    {
+      "find": "le traitement est une compression sur la plaie (pansement compressif) ou sur un point de compression, puis une prise en charge médicale.",
+      "replace": "le traitement est une compression sur la plaie (pansement compressif) ou, sur un membre, un garrot si la compression est inefficace ou impossible, puis une prise en charge médicale.",
+      "sources": "[Forum Croix-Rouge, compression à distance abandonnée](https://forums.futura-sciences.com/secourisme-special-croix-rouge/585993-compression-a-distance-definitivement-abandonnee.html) ; [ENASIS, fiche hémorragie](https://preproduction.enasis.fr/pluginfile.php/192709/mod_resource/content/0/PR%20-%20Hemorragie..pdf)"
+    },
+    {
+      "find": "ou si cela n’est pas possible et dans le cas d’un membre, en amont pour comprimer l’artère (point de compression, garrot) ; maintenir l’appui direct ou la compression à distance jusqu’au relais",
+      "replace": "ou si cela n’est pas possible ou inefficace et dans le cas d’un membre, poser un garrot ; maintenir l’appui direct jusqu’au relais",
+      "sources": "[Forum Croix-Rouge, compression à distance abandonnée](https://forums.futura-sciences.com/secourisme-special-croix-rouge/585993-compression-a-distance-definitivement-abandonnee.html) ; [ENASIS, fiche hémorragie](https://preproduction.enasis.fr/pluginfile.php/192709/mod_resource/content/0/PR%20-%20Hemorragie..pdf)"
+    }
+  ],
+  "Hyperthermie": [
+    {
+      "find": "Le bain glacé est déconseillé car il induit une vasoconstriction cutanée qui empêche les transferts de chaleur vers l'extérieur.",
+      "replace": "Chez l'adulte en hyperthermie d'effort, la méthode recommandée est l'immersion immédiate du corps jusqu'au cou dans de l'eau entre 1 et 26 °C, jusqu'à ce que la température centrale passe sous 39 °C.",
+      "sources": "[ILCOR, CoSTR « Cooling techniques for heat stroke and exertional hyperthermia »](https://costr.ilcor.org/document/first-aid-cooling-techniques-for-heat-stroke-and-exertional-hyperthermia) ; [Méta-analyse 2020](https://pubmed.ncbi.nlm.nih.gov/31981710/)"
+    }
+  ],
+  "Intoxication par les champignons": [
+    {
+      "find": "Dans les heures qui suivent l'ingestion, le lavage gastrique et la prescription d'émétiques, puis la prescription de charbon activé et l'aspiration duodénale sont recommandées ou proposées.",
+      "replace": "Il ne faut pas faire vomir la personne : on appelle le 15 ou un centre antipoison. À l'hôpital, dans les heures qui suivent l'ingestion, le lavage gastrique, puis la prescription de charbon activé et l'aspiration duodénale sont recommandés ou proposés.",
+      "sources": "[ANSES](https://www.anses.fr/fr/content/cueillette-des-champignons-vigilance-face-aux-risques-dintoxications) ; [CAP de Lille](https://www.cap.chu-lille.fr/wp-content/uploads/sites/18/2021/05/CAP-baies.pdf) ; [Allo Docteurs, centre antipoison](https://www.allodocteurs.fr/se-soigner/phytotherapie/que-faire-en-cas-d-ingestion-d-une-plante-toxique_17780.html)"
+    }
+  ],
+  "Amanite tue-mouches": [
+    {
+      "find": "C'est dans la préfecture de Nagano que son utilisation comme champignon comestible est connue. Il y est surtout salé et mariné.",
+      "replace": "C'est dans la préfecture de Nagano que son utilisation comme champignon comestible est connue. Il y est surtout salé et mariné. Ces usages locaux n'en font pas un comestible : l'ébullition ne le détoxifie que partiellement, et on ne consomme que des champignons parfaitement identifiés comme comestibles.",
+      "sources": "Même article, partie « Toxicité » (détoxification « au moins partielle ») ; [ANSES, cueillette des champignons](https://www.anses.fr/fr/content/cueillette-des-champignons-vigilance-face-aux-risques-dintoxications)"
+    }
+  ],
+  "If commun": [
+    {
+      "find": "Ce fruit est mucilagineux, goûteux et sucré. Il est directement consommable, ou par exemple utilisé dans une salade de fruit, dans de nombreux dessert, en confiture…",
+      "replace": "Ce fruit est mucilagineux et sucré, mais la graine mortelle qu'il entoure peut être avalée ou mâchée par erreur : on ne le mange pas, et jamais un enfant.",
+      "sources": "Même article, partie « Toxicité » (graine et toutes les parties sauf l'arille très toxiques, empoisonnements mortels) ; principe de prudence de l'[ANSES, cueillette des champignons](https://www.anses.fr/fr/content/cueillette-des-champignons-vigilance-face-aux-risques-dintoxications)"
+    }
+  ]
+}
