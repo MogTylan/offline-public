@@ -1,7 +1,7 @@
 {
-  "versionCode": 144,
-  "versionName": "2.55\n\nUne langue s'installe d'un coup : dictionnaire et traduction ensemble\nItalien dans la Traduction\nOutils sans doublon avec la Bibliothèque et les Réglages\nLe Stock repasse en test : il reviendra dans une prochaine version, vos produits sont gardés",
-  "version": "2.55",
-  "notes": "Une langue s'installe d'un coup : dictionnaire et traduction ensemble\nItalien dans la Traduction\nOutils sans doublon avec la Bibliothèque et les Réglages\nLe Stock repasse en test : il reviendra dans une prochaine version, vos produits sont gardés",
-  "apk": "https://github.com/MogTylan/offline-public/releases/download/v2.55/offline-2.55.apk"
+  "versionCode": 146,
+  "versionName": "2.56\n\nOffline s'installe à côté de l'ancienne version : dans l'ancienne, Réglages › Sauvegarde › Sauvegarde automatique, choisissez un dossier ; dans la nouvelle, importez le fichier de ce dossier, puis désinstallez l'ancienne\nSauvegarde : choix des parties à importer, export et import corrigés\nRecherche : un mot ou une phrase traduits dans toutes les langues installées\nCarte : réseaux de l'énergie (lignes, postes, gaz, hydrocarbures, centrales)\nMoteurs de traduction et de lecture de photo téléchargés à part : application plus légère\nCode source public, licence GPL 3",
+  "version": "2.56",
+  "notes": "Offline s'installe à côté de l'ancienne version : dans l'ancienne, Réglages › Sauvegarde › Sauvegarde automatique, choisissez un dossier ; dans la nouvelle, importez le fichier de ce dossier, puis désinstallez l'ancienne\nSauvegarde : choix des parties à importer, export et import corrigés\nRecherche : un mot ou une phrase traduits dans toutes les langues installées\nCarte : réseaux de l'énergie (lignes, postes, gaz, hydrocarbures, centrales)\nMoteurs de traduction et de lecture de photo téléchargés à part : application plus légère\nCode source public, licence GPL 3",
+  "apk": "https://github.com/MogTylan/offline-public/releases/download/v2.56/offline-2.56.apk"
 }
