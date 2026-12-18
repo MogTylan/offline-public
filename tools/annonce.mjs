@@ -1,5 +1,5 @@
 // Annonces d'Offline (2.0.42) : ajoute, liste ou retire une annonce dans annonces.json du dépôt public
-// MogTylan/offline-public. Les téléphones relisent ce fichier toutes les 15 minutes (Annonces.java) et
+// technomade-pro/offline-public. Les téléphones relisent ce fichier toutes les 15 minutes (Annonces.java) et
 // notifient une fois chaque annonce nouvelle et en cours. GitHub peut mettre 5 minutes à servir la nouvelle version.
 //
 //   node tools/annonce.mjs "Titre" "Texte" [--fin 2026-12-20] [--debut 2026-12-18T08:00] [--deps 83,06] [--lien "#/observatoire"] [--min 130]
@@ -7,7 +7,7 @@
 //   node tools/annonce.mjs --retirer <id>
 import { execFileSync } from 'node:child_process';
 
-const REPO = 'MogTylan/offline-public', PATH = 'annonces.json';
+const REPO = 'technomade-pro/offline-public', PATH = 'annonces.json';
 const gh = (...a) => execFileSync('gh', a, { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] });
 const args = process.argv.slice(2);
 const opt = k => { const i = args.indexOf(k); if (i < 0) return null; const v = args[i + 1]; args.splice(i, 2); return v; };

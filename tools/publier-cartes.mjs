@@ -1,6 +1,6 @@
 // Publie les cartes fabriquées par tools/build-departements.mjs et met à jour le catalogue de l'app.
 // Usage : node tools/publier-cartes.mjs <dossier> <codes… | tous> [--catalogue-seul]
-// Les fichiers vont sur la release « cartes-2 » de MogTylan/offline-public (adresse fixée dans Cartes.java), en
+// Les fichiers vont sur la release « cartes-2 » de technomade-pro/offline-public (adresse fixée dans Cartes.java), en
 // remplaçant ceux du même nom : une carte déjà installée change de taille, et la Synchronisation la remplace.
 // Puis app/src/main/assets/www/carte/catalogue.js reçoit les départements publiés et leurs poids.
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
@@ -8,7 +8,7 @@ import { execFileSync } from 'node:child_process';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-const REPO = 'MogTylan/offline-public', SERIE = 'cartes-2';
+const REPO = 'technomade-pro/offline-public', SERIE = 'cartes-2';
 const CALQUES = ['plan', 'courbes', 'photo', 'lieux', 'adresses'];
 const CATALOGUE = fileURLToPath(new URL('../app/src/main/assets/www/carte/catalogue.js', import.meta.url));
 const args = process.argv.slice(2), seul = args.includes('--catalogue-seul');

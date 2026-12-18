@@ -1,5 +1,5 @@
 # Recette F-Droid d'Offline, à proposer à https://gitlab.com/fdroid/fdroiddata (metadata/fr.offline.yml).
-# Le code vient du dépôt public MogTylan/offline-public, où tools/publish-release.mjs copie le code de chaque version
+# Le code vient du dépôt public technomade-pro/offline-public, où tools/publish-release.mjs copie le code de chaque version
 # publiée et pose l'étiquette v<version>.
 Categories:
   - Reading
@@ -7,14 +7,14 @@ Categories:
   - Science & Education
 License: GPL-3.0-or-later
 AuthorName: Technomade
-SourceCode: https://github.com/MogTylan/offline-public
-IssueTracker: https://github.com/MogTylan/offline-public/issues
-Changelog: https://github.com/MogTylan/offline-public/releases
+SourceCode: https://github.com/technomade-pro/offline-public
+IssueTracker: https://github.com/technomade-pro/offline-public/issues
+Changelog: https://github.com/technomade-pro/offline-public/releases
 
 AutoName: Offline
 
 RepoType: git
-Repo: https://github.com/MogTylan/offline-public.git
+Repo: https://github.com/technomade-pro/offline-public.git
 
 Builds:
   - versionName: '2.56'

@@ -1,0 +1,28 @@
+<p><b>Note: the app is currently available in French only.</b></p>
+
+<p>Offline gathers on your phone what you need when the network, electricity or emergency services are unavailable. All content can be read without internet; the network is only used to download maps, languages and data, and to keep them up to date.</p>
+
+<p><b>Library</b></p>
+<ul>
+<li>Three encyclopedias: Survival, Health and Self-sufficiency, with full-text search</li>
+<li>Medicines, medical terms, French dictionary and bilingual dictionaries (English, Spanish, German, Italian)</li>
+<li>Offline translation (Firefox engine) and text recognition from photos</li>
+</ul>
+
+<p><b>Map</b></p>
+<ul>
+<li>IGN maps by French département: road map, contour lines, aerial view, address search</li>
+<li>Useful places around you (water, emergency services, shelters, supplies) from OpenStreetMap</li>
+<li>Energy networks: power lines, gas, power plants</li>
+<li>Tracks, waypoints, "Go to" a place</li>
+</ul>
+
+<p><b>Tools</b></p>
+<ul>
+<li>Weather and barometer, weather warnings, compass, pedometer, night sky</li>
+<li>Family safety plan, emergency kit and food stock with expiry dates</li>
+<li>Signals (flashlight, whistle, Morse code), notebook, reminders</li>
+<li>National watch: electricity, fuel, water, alerts</li>
+</ul>
+
+<p>Offline is released under the GNU GPL 3.0 license. Encyclopedia articles come from Wikipedia (CC BY-SA 4.0), maps from IGN (Licence Ouverte).</p>

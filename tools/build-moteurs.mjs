@@ -24,5 +24,5 @@ for (const [nom, fichier] of [['moteur-trad', 'moteur.wasm'], ['moteur-ocr', 'te
   const f = join(out, `${nom}.otiles`);
   writeFileSync(f, Buffer.concat([tete, index, gz]));
   console.log(`${nom} : ${(gz.length / 1e6).toFixed(2)} Mo`);
-  if (publier) execFileSync('gh', ['release', 'upload', 'cartes-2', f, '--clobber', '-R', 'MogTylan/offline-public'], { stdio: 'inherit' });
+  if (publier) execFileSync('gh', ['release', 'upload', 'cartes-2', f, '--clobber', '-R', 'technomade-pro/offline-public'], { stdio: 'inherit' });
 }

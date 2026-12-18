@@ -1,0 +1,6 @@
+Nouveau look : gris carbone et or par défaut, huit couleurs au choix dans Réglages
+Icônes pleines dans des ronds, plus grandes
+Accueil : jauges de la batterie, du soleil et de la synchronisation ; tableau de bord en tuiles
+Barre du haut : bouton clair / sombre
+Barre du bas : page active en pastille, SOS et Accueil de même taille
+Accès directs proposés par ordre alphabétique

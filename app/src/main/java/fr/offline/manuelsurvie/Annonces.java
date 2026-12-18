@@ -35,7 +35,7 @@ import java.util.Set;
 public class Annonces extends JobService {
     private static final int JOB_ID = 46;
     private static final String CHANNEL = "annonces";
-    static final String URL_ANNONCES = "https://raw.githubusercontent.com/MogTylan/offline-public/main/annonces.json";
+    static final String URL_ANNONCES = "https://raw.githubusercontent.com/technomade-pro/offline-public/main/annonces.json";
 
     private static SharedPreferences prefs(Context c) { return c.getSharedPreferences("annonces", Context.MODE_PRIVATE); }
 

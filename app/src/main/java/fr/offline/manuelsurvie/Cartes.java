@@ -34,7 +34,7 @@ import java.util.zip.GZIPInputStream;
 // Cartes hors ligne : un fichier par département et par calque (« 38-plan.otiles »), dans files/cartes/.
 // Format décrit dans tools/build-cartes.mjs. Un téléchargement interrompu reprend où il s'était arrêté.
 final class Cartes {
-    private static final String BASE = "https://github.com/MogTylan/offline-public/releases/download/cartes-2/";
+    private static final String BASE = "https://github.com/technomade-pro/offline-public/releases/download/cartes-2/";
     private final MainActivity activity;
     private final WebView web;
     private final File dir;

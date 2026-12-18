@@ -22,11 +22,11 @@ import java.net.HttpURLConnection;
 import java.net.URL;
 
 // Vérifie au démarrage s'il existe une version plus récente sur le dépôt public
-// MogTylan/offline-public, puis la télécharge et la fait installer par Android.
+// technomade-pro/offline-public, puis la télécharge et la fait installer par Android.
 // Sans réseau, rien ne se passe. Le contenu de l'app reste entièrement hors ligne.
 final class Updater {
     static final String VERSION_URL =
-            "https://raw.githubusercontent.com/MogTylan/offline-public/main/version.json";
+            "https://raw.githubusercontent.com/technomade-pro/offline-public/main/version.json";
 
     private final Activity activity;
     private final Handler main = new Handler(Looper.getMainLooper());

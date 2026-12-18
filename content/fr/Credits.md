@@ -73,6 +73,10 @@ Les étoiles, les tracés et les noms des constellations de l'outil Ciel viennen
 
 La police Atkinson Hyperlegible Next est © 2020-2024 The Atkinson Hyperlegible Next Project Authors (Braille Institute of America), distribuée sous licence SIL Open Font License 1.1 (texte joint dans l'application, `fonts/OFL.txt`).
 
+## Icônes
+
+Les icônes proviennent de [Remix Icon](https://remixicon.com/) 4.5.0, © Remix Design, sous licence Apache 2.0. Celles de la lampe torche, du niveau à bulle, du morse, du kit d'urgence et de la météo sont dessinées pour Offline dans le même style.
+
 ## Avertissement
 
 Ce manuel est un document d'information. Il ne remplace ni une formation aux premiers secours, ni l'avis d'un médecin, ni les consignes des autorités. En cas d'urgence, appelez le **112**.

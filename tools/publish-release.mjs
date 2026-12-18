@@ -1,4 +1,4 @@
-// Publie l'APK d'un build GitHub Actions sur le dépôt public MogTylan/offline-public, avec le code de cette version
+// Publie l'APK d'un build GitHub Actions sur le dépôt public technomade-pro/offline-public, avec le code de cette version
 // (F-Droid), puis met à jour version.json, que l'app lit au démarrage.
 // node tools/publish-release.mjs <id du run GitHub Actions> [--sans-doc]
 import { execFileSync } from 'node:child_process';
@@ -7,7 +7,7 @@ import { join, dirname } from 'node:path';
 import { tmpdir } from 'node:os';
 import { fileURLToPath } from 'node:url';
 
-const REPO = 'MogTylan/offline-public';
+const REPO = 'technomade-pro/offline-public';
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const run = process.argv[2];
 if (!run) throw new Error('Usage : node tools/publish-release.mjs <id du run> [--sans-doc]');
@@ -67,7 +67,7 @@ try { gh('api', `repos/${REPO}/contents/README.md`); } catch {
   put('README.md', '# Offline\n\nVersions publiées de l\'app Android Offline. L\'app lit `version.json` au démarrage pour proposer les mises à jour.\n', 'README');
 }
 
-// Copie au nom fixe : https://github.com/MogTylan/offline-public/releases/latest/download/offline.apk
+// Copie au nom fixe : https://github.com/technomade-pro/offline-public/releases/latest/download/offline.apk
 // donne toujours la dernière version, pour partager l'app avec un seul lien.
 const fixed = join(dir, 'offline.apk');
 copyFileSync(apk, fixed);

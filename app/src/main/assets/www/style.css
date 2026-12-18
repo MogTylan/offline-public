@@ -1867,22 +1867,25 @@ body.mapfull .mfab-voile { top: var(--map-top); }
 .vit-big span { margin-left: 6px; font-size: 22px; color: var(--on-surface-var); }
 .vit .coords { text-align: left; }
 
-/* Couleur (2.50, avant 2.0.41 mêlée au thème) : indépendante du thème clair ou sombre, sans effet en Nuit rouge
-   (data-couleur absent). --brand garde la teinte profonde (splash, démarrage) ; en sombre, --primary passe à une
-   version claire de la même teinte, lisible sur le noir. Rouge SOS et couleurs d'alerte identiques partout. */
-:root[data-couleur="montagne"] { --primary: #2f4f7f; --primary-cont: #dde6f3; --on-primary: #fff; --on-primary-cont: #14243d; --brand: #2f4f7f; }
-:root[data-couleur="foret"] { --primary: #3f5a2a; --primary-cont: #e2ead6; --on-primary: #fff; --on-primary-cont: #1c2a12; --brand: #3f5a2a; }
-:root[data-couleur="desert"] { --primary: #7f5320; --primary-cont: #f3e6d2; --on-primary: #fff; --on-primary-cont: #3a2408; --brand: #7f5320; }
-:root[data-couleur="ocean"] { --primary: #0f5c63; --primary-cont: #d4ebec; --on-primary: #fff; --on-primary-cont: #06292c; --brand: #0f5c63; }
-:root[data-couleur="violet"] { --primary: #5b3a8c; --primary-cont: #ebe2f5; --on-primary: #fff; --on-primary-cont: #261540; --brand: #5b3a8c; }
-:root[data-couleur="graphite"] { --primary: #3d3d3d; --primary-cont: #e4e4e4; --on-primary: #fff; --on-primary-cont: #1a1a1a; --brand: #3d3d3d; }
-:root[data-theme="dark"][data-couleur] { --on-primary: #000; }
-:root[data-theme="dark"][data-couleur="montagne"] { --primary: #8fb0e6; --primary-cont: #14243d; --on-primary-cont: #cfdcf3; }
-:root[data-theme="dark"][data-couleur="foret"] { --primary: #9cc27a; --primary-cont: #1c2a12; --on-primary-cont: #d3e6c0; }
-:root[data-theme="dark"][data-couleur="desert"] { --primary: #e0a860; --primary-cont: #3a2408; --on-primary-cont: #f3d9b5; }
-:root[data-theme="dark"][data-couleur="ocean"] { --primary: #5cc4cc; --primary-cont: #06292c; --on-primary-cont: #bfe8ea; }
-:root[data-theme="dark"][data-couleur="violet"] { --primary: #b89be6; --primary-cont: #261540; --on-primary-cont: #ddd0f3; }
-:root[data-theme="dark"][data-couleur="graphite"] { --primary: #c8c8c8; --primary-cont: #262626; --on-primary-cont: #e6e6e6; }
+/* Couleur (2.58, refonte carbone) : huit accents. --acc est la teinte vive, posée sur le carbone (logo, page active, ronds
+   des icônes, jauges) ; --primary sert au texte et aux boutons : la teinte vive en sombre, une version foncée lisible sur blanc
+   en clair (le carbone pour l'or et l'argent, sans marron). Sans effet en Nuit rouge (data-couleur absent). Rouge SOS inchangé. */
+:root, :root[data-couleur="desert"] { --acc: #f5b400; --primary: #2b2e33; --primary-cont: #fdeec7; --on-primary: #fff; --on-primary-cont: #2b2e33; }
+:root[data-couleur="orange"] { --acc: #ff8a1f; --primary: #b5420f; --primary-cont: #f5e6e0; --on-primary: #fff; --on-primary-cont: #642408; }
+:root[data-couleur="corail"] { --acc: #ff6b6b; --primary: #b8433f; --primary-cont: #f6e7e6; --on-primary: #fff; --on-primary-cont: #652523; }
+:root[data-couleur="violet"] { --acc: #b18cff; --primary: #6a46b8; --primary-cont: #ece7f6; --on-primary: #fff; --on-primary-cont: #3a2665; }
+:root[data-couleur="montagne"] { --acc: #4da3ff; --primary: #1d5fa8; --primary-cont: #e2eaf4; --on-primary: #fff; --on-primary-cont: #10345c; }
+:root[data-couleur="ocean"] { --acc: #2ec4c4; --primary: #0b6b6d; --primary-cont: #dfecec; --on-primary: #fff; --on-primary-cont: #063b3c; }
+:root[data-couleur="foret"] { --acc: #3ecf8e; --primary: #1b7a4c; --primary-cont: #e1eee8; --on-primary: #fff; --on-primary-cont: #0f432a; }
+:root[data-couleur="graphite"] { --acc: #c9ced6; --primary: #2b2e33; --primary-cont: #f3f4f6; --on-primary: #fff; --on-primary-cont: #2b2e33; }
+:root[data-theme="dark"], :root[data-theme="dark"][data-couleur="desert"] { --primary: #f5b400; --primary-cont: #574b27; --on-primary: #1e2023; --on-primary-cont: #f9d266; }
+:root[data-theme="dark"][data-couleur="orange"] { --primary: #ff8a1f; --primary-cont: #59412e; --on-primary: #1e2023; --on-primary-cont: #ffb979; }
+:root[data-theme="dark"][data-couleur="corail"] { --primary: #ff6b6b; --primary-cont: #593b3f; --on-primary: #1e2023; --on-primary-cont: #ffa6a6; }
+:root[data-theme="dark"][data-couleur="violet"] { --primary: #b18cff; --primary-cont: #48425f; --on-primary: #1e2023; --on-primary-cont: #d0baff; }
+:root[data-theme="dark"][data-couleur="montagne"] { --primary: #4da3ff; --primary-cont: #32475f; --on-primary: #1e2023; --on-primary-cont: #94c8ff; }
+:root[data-theme="dark"][data-couleur="ocean"] { --primary: #2ec4c4; --primary-cont: #2b4e52; --on-primary: #1e2023; --on-primary-cont: #82dcdc; }
+:root[data-theme="dark"][data-couleur="foret"] { --primary: #3ecf8e; --primary-cont: #2e5146; --on-primary: #1e2023; --on-primary-cont: #8be2bb; }
+:root[data-theme="dark"][data-couleur="graphite"] { --primary: #c9ced6; --primary-cont: #4d5056; --on-primary: #1e2023; --on-primary-cont: #dfe2e6; }
 /* Lisibilité (2.50) : Plein soleil, contraste maximal (texte et bordures noirs en clair, blancs en sombre) ;
    Grande, en plus : contenu agrandi d'un quart, texte plus gras, bordures épaisses, liens soulignés. La couleur reste. */
 :root[data-theme="light"][data-lisib] { --on-surface: #000; --on-surface-var: #222; --outline: #000; --outline-var: #555; }
@@ -1947,14 +1950,6 @@ body.mapfull .mfab-voile { top: var(--map-top); }
 .stat.bat-ok .ic { color: var(--t3); }
 .stat.bat-mid .ic { color: var(--t5); }
 .stat[href="#/actualiser"]:not(.warn) .ic { color: var(--primary); }
-/* Accueil mis en avant dans la barre du bas (2.0.43, demande de Jim) : pastille pleine à la couleur du thème, bordée,
-   icône et mot dedans ; distincte du SOS (blanc et rouge). */
-.bottomnav { grid-template-columns: repeat(2, minmax(0, 1fr)) 76px repeat(2, minmax(0, 1fr)); }
-.nav-i[data-nav="accueil"] { align-self: center; justify-self: center; padding: 0 9px; min-height: 52px; margin: 0; border-radius: 14px; gap: 1px; background: var(--primary);
-  color: var(--on-primary) !important; border: 2px solid var(--bg); font-size: 12px; font-weight: 700; }
-.nav-i[data-nav="accueil"] .nav-ic, :root .nav-i[data-nav="accueil"].on .nav-ic, :root[data-theme="light"] .nav-i[data-nav="accueil"].on .nav-ic {
-  width: auto; height: 26px; background: none; color: inherit; }
-.nav-i[data-nav="accueil"] .nav-ic .ic { width: 22px; height: 22px; }
 
 /* ----- Écran de synchronisation au démarrage (2.44, animé en 2.45) : sous le splash, à la couleur du thème -----
    Titre au centre avec le O allumé (halo), qui remonte ; journal ; à la fin le O est appuyé et s'éteint. */
@@ -2095,3 +2090,146 @@ body.mapfull .mfab-voile { top: var(--map-top); }
 .stock-f .search { position: static; margin: 0; padding: 0; }
 .viseur.focus::after { content: ''; position: fixed; left: var(--fx); top: var(--fy); width: 64px; height: 64px; margin: -32px 0 0 -32px; border: 2px solid #fff; border-radius: 50%; pointer-events: none; animation: viseur-focus .8s ease-out forwards; }
 @keyframes viseur-focus { from { transform: scale(1.4); opacity: 1; } to { transform: scale(1); opacity: 0; } }
+
+/* ----- Barre du bas (2.56) : Accueil comme les autres ; la page active a sa pastille pleine et son libellé en gras.
+   Le SOS reste le seul bouton coloré en permanence ; sur la page Urgence, il prend un contour. ----- */
+.bottomnav { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.nav-i.sos { justify-self: center; align-self: center; box-sizing: border-box; width: 68px; min-height: 52px; margin: 0; padding: 0 4px;
+  border-radius: 14px; gap: 1px; font-size: 12px; font-weight: 700; letter-spacing: 0; }
+.nav-i.sos .nav-ic { width: auto; height: 26px; }
+.nav-i.on { color: var(--on-surface); font-weight: 700; }
+.nav-i.on:not(.sos) .nav-ic { background: var(--primary); color: var(--on-primary); }
+.nav-i.sos.on { outline: 3px solid var(--on-surface); outline-offset: 2px; }
+:root[data-theme="light"] .nav-i.on:not(.sos) .nav-ic { background: #fff; color: var(--brand); }
+@media (orientation: landscape) and (max-height: 560px) { .nav-i.sos { width: auto; min-width: 68px; min-height: 40px; } }
+
+/* Cibles tactiles (2.56) : zone sensible agrandie, dessin inchangé. */
+.pane-dots i { position: relative; }
+.pane-dots i::after { content: ''; position: absolute; left: 50%; top: 50%; width: 32px; height: var(--target); transform: translate(-50%, -50%); }
+.pane-dots { gap: 18px; }
+#content .crow .btn { position: relative; }
+#content .crow .btn::after { content: ''; position: absolute; left: 0; right: 0; top: 50%; height: var(--target); transform: translateY(-50%); }
+.kit-per { overflow: visible; }
+.kit-per input { top: 50%; bottom: auto; height: var(--target); transform: translateY(-50%); }
+.todo-row input { min-width: 0; flex-basis: 0; }
+.todo-row input[type="date"] { flex-grow: 1.8; }
+.todo-row input[type="time"] { flex: 0 0 7.5em; }
+/* Viseur par la caméra d'Android (Viseur.java), placée sous la page : la page devient transparente, sauf le viseur. */
+html.viseur-natif, html.viseur-natif body { background: transparent !important; }
+html.viseur-natif body > *:not(.viseur) { visibility: hidden; }
+.viseur.natif { background: transparent; }
+/* Compte à rebours de la photo automatique, dans le déclencheur ; anneau tournant pendant la lecture. */
+.viseur-declic { color: #fff; font-size: 30px; font-weight: 600; line-height: 1; }
+.viseur-declic.lit { border-color: rgba(255,255,255,.35); border-top-color: #fff; animation: viseur-lit .8s linear infinite; }
+@keyframes viseur-lit { to { transform: rotate(360deg); } }
+
+/* ===== Refonte carbone (2.58) : gris carbone au lieu du noir et des barres colorées, accent vif (--acc) sur le carbone,
+   icônes Remix pleines dans des ronds, jauges sur l'accueil. La Nuit rouge garde ses couleurs. ===== */
+:root { --bar: #2b2e33; --icbg: #2b2e33; --brand: #2b2e33; --g-tr: #444950; --g-tx: #f2f2f2; --g-l: #b8b8bd; }
+:root[data-theme="light"] { --bg: #f4f4f5; --surface: #ffffff; --surface-2: #e9e9eb; }
+:root[data-theme="dark"] { --bg: #1e2023; --surface: #2a2d32; --surface-2: #363a40; --outline-var: #3a3e45; --outline: #6b7079;
+  --bar: #25282c; --icbg: #3a3e45; --brand: #25282c; }
+:root[data-theme="night"] { --bar: var(--surface); --icbg: var(--surface-2); --acc: var(--primary); --brand: #ff5040;
+  --g-tr: var(--outline-var); --g-tx: var(--on-surface); --g-l: var(--on-surface-var); }
+/* Icônes Remix : dessin plein, couleur du texte. */
+.ic.rx path { fill: currentColor; stroke: none !important; }
+/* Barres du haut et du bas en carbone, icônes et libellés en blanc ; le logo garde son ⏻ à l'accent. */
+:root:not([data-theme="night"]) .bar, :root:not([data-theme="night"]) .bottomnav { background: var(--bar); border-color: var(--bar); color: #fff; }
+:root:not([data-theme="night"]) .bar h1, :root:not([data-theme="night"]) .bar .icon, :root:not([data-theme="night"]) .bar > a,
+:root:not([data-theme="night"]) .bar-clock, :root:not([data-theme="night"]) .read-bar .bar-clock { color: #fff; }
+:root:not([data-theme="night"]) .bar .icon:active { background: rgba(255, 255, 255, .16); }
+.bar h1 .onoff, .bar-logo .onoff, #splash .onoff { color: var(--acc); }
+:root:not([data-theme="night"]) .nav-i { color: rgba(255, 255, 255, .85); }
+:root:not([data-theme="night"]) .nav-i.on { color: #fff; }
+:root:not([data-theme="night"]) .nav-i.on:not(.sos) .nav-ic { background: var(--acc); color: #1e2023; }
+#fav.on { color: var(--acc); }
+/* Bouton de thème (2.58) : soleil pour passer en clair, lune pour passer en sombre. */
+.theme-t .t-moon { display: none; }
+:root[data-theme="light"] .theme-t .t-sun { display: none; }
+:root[data-theme="light"] .theme-t .t-moon { display: inline; }
+:root[data-theme="night"] .theme-t { display: none; }
+/* Raccourcis et outils : icône à l'accent dans un rond carbone. */
+.tile svg.ic.rx, .home-view .tiles .tile svg.ic.rx, #content .tiles .tile svg.ic.rx { width: 26px; height: 26px; padding: 13px; box-sizing: content-box;
+  border-radius: 50%; background: var(--icbg); color: var(--acc); }
+#content .tools-grid .tile svg.ic.rx { width: 24px; height: 24px; padding: 12px; }
+.tile.edit svg.ic.rx, .home-view .tiles .tile.edit svg.ic.rx { background: none; color: var(--on-surface-var); }
+/* Veille nationale : carré carbone, icône à la couleur du niveau. */
+.vic i, :root .vic i { background: var(--icbg); border-color: transparent; }
+.vic i .ic.rx { color: var(--lv); }
+:root[data-theme="dark"] .vic i .ic.rx { color: var(--lv-text); }
+.vsheet-h .ic.rx { color: var(--lv-text); }
+.hud-t .ic.rx { color: var(--on-primary-cont); }
+/* Jauges de l'accueil : batterie, soleil, synchro, dans un bandeau carbone. */
+.gauges { display: flex; justify-content: space-around; align-items: flex-end; gap: 4px; margin: 0 0 16px; padding: 10px 8px 8px; border-radius: 20px; background: var(--bar); }
+.gauges[hidden] { display: none; }
+.gauge { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; align-items: center; gap: 3px; color: var(--g-l); font-size: 12px; text-decoration: none; }
+.gauge svg { width: 66px; height: 66px; overflow: visible; }
+.gauge svg.g-wide { width: 105px; }
+.gauge text { fill: var(--g-tx); font-family: var(--font-ui); font-size: 17px; font-weight: 600; text-anchor: middle; font-variant-numeric: tabular-nums; }
+.gauge svg.g-wide text { font-size: 16px; }
+.gauge text.g-small { font-size: 14px; }
+.g-track { fill: none; stroke: var(--g-tr); stroke-width: 8; }
+.g-val { fill: none; stroke: var(--acc); stroke-width: 8; stroke-linecap: round; transition: stroke-dashoffset .6s var(--ease); }
+path.g-track, path.g-val { stroke-width: 7; }
+.g-on { fill: var(--acc); }
+.g-off { fill: var(--g-tr); }
+.g-dash { fill: none; stroke: var(--g-tr); stroke-width: 3; stroke-dasharray: 4 5; }
+.g-arc { fill: none; stroke: var(--acc); stroke-width: 4; stroke-linecap: round; }
+.g-hz { stroke: var(--g-tr); stroke-width: 2; }
+.g-sun, .g-halo { fill: var(--acc); }
+.g-halo { opacity: .25; }
+.gauge.nuit .g-sun { fill: var(--bar); stroke: var(--acc); stroke-width: 2; }
+.gauge.nuit .g-halo { opacity: 0; }
+.gauge.low .g-val { stroke: var(--danger); }
+.gauge.warn .g-val { stroke: var(--alert); }
+.gauge.warn .g-on { fill: var(--alert); }
+.gauge-l { display: inline-flex; align-items: center; gap: 5px; white-space: nowrap; }
+.gauge-l .ic { width: 14px; height: 14px; color: var(--acc); }
+@media (prefers-reduced-motion: reduce) { .g-val { transition: none; } }
+/* Icônes agrandies (2.58, demande de Jim) : même rond, dessin plus grand. */
+.tile svg.ic.rx, .home-view .tiles .tile svg.ic.rx, #content .tiles .tile svg.ic.rx { width: 32px; height: 32px; padding: 12px; }
+#content .tools-grid .tile svg.ic.rx { width: 30px; height: 30px; padding: 11px; }
+.vic i .ic.rx { width: 32px; height: 32px; }
+.nav-ic .ic.rx, .nav-i.sos .nav-ic .ic.rx { width: 26px; height: 26px; }
+.bar .icon .ic.rx { width: 27px; height: 27px; }
+.gauge-l .ic { width: 16px; height: 16px; }
+/* Accueil (2.58) : pas de défilement quand tout tient ; Tableau de bord en tuiles carbone comme les jauges. */
+.home-view { padding-bottom: var(--nav-pad); }
+.home-view .pane > :last-child, .home-view #toc, .home-view #toc .tiles { margin-bottom: 0; }
+:root:not([data-theme="night"]) .hud-t, :root:not([data-theme="night"]) .hud-t.warn { background: var(--bar); color: #fff; }
+:root:not([data-theme="night"]) .hud-t .hud-l, :root:not([data-theme="night"]) .hud-t .hud-s { color: rgba(255, 255, 255, .72); opacity: 1; }
+:root:not([data-theme="night"]) .hud-t .hud-v { color: #fff; }
+:root:not([data-theme="night"]) .hud-t .ic, :root:not([data-theme="night"]) .hud-t .ic.rx { color: var(--acc); stroke: none; }
+:root:not([data-theme="night"]) .hud-t.warn .hud-s { color: #ff9e8f; }
+.toc .chap .star.on { color: var(--primary); }
+/* Pastille d'état sur fond gris, comme la maquette (2.58). */
+:root:not([data-theme="night"]) .bar .state { border: 0; background: #363a40; color: #f2f2f2; }
+:root:not([data-theme="night"]) .bar .state .ic { color: #f2f2f2; }
+/* Noms des icônes un peu plus grands (2.58). */
+.home-view .tiles .tile, #content .tools-grid .tile, #content .tiles .tile { font-size: 13px; }
+/* Écran de démarrage sans halo de lumière (2.58). */
+.boot-halo { display: none !important; }
+.home-view .tiles .tile { font-size: 12px; aspect-ratio: auto; min-height: 0; justify-content: flex-start; padding: 4px 2px; }
+.home-view .tiles .tile span { overflow-wrap: normal; hyphens: manual; }
+.boot-pw::before, #boot.off .boot-pw::after { display: none !important; }
+/* Veille de l'accueil (2.58) : couleurs vives des vigilances sur le rond carbone, noms en couleur de texte (plus de marron-or en clair). */
+:root:not([data-theme="night"]) .vrow .vic { color: var(--on-surface); }
+:root:not([data-theme="night"]) .vrow .lvl-0 .ic.rx { color: #3ecf6e; }
+:root:not([data-theme="night"]) .vrow .lvl-1 .ic.rx { color: #ffd21f; }
+:root:not([data-theme="night"]) .vrow .lvl-2 .ic.rx { color: #ff9a2e; }
+:root:not([data-theme="night"]) .vrow .lvl-3 .ic.rx { color: #ff5c52; }
+:root:not([data-theme="night"]) .vrow .lvl-i .ic.rx { color: #6cb6f5; }
+:root:not([data-theme="night"]) .vrow .lvl-na .ic.rx { color: #a8a8ad; }
+/* Démarrage (2.58) : le ⏻ reste allumé (accent) jusqu'à l'appui final, puis s'éteint en gris. */
+/* Le ⏻ garde sa lueur (allumé) jusqu'à l'appui final ; seul le grand halo est retiré. */
+.boot-hd .onoff { color: var(--acc); stroke: var(--acc); filter: drop-shadow(0 0 3px var(--acc)) drop-shadow(0 0 6px color-mix(in srgb, var(--acc) 40%, transparent)); }
+#boot.off .boot-hd .onoff { color: #6b6f76; stroke: #6b6f76; opacity: 1; filter: none; transition: color .5s, stroke .5s, filter .5s; }
+/* Jauges (2.58) : les trois à la même hauteur, un peu plus grandes ; l'heure du soleil au milieu de l'arc, même taille que les autres valeurs. */
+.gauge svg { width: 76px; height: 76px; }
+.gauge svg.g-wide { width: 121px; }
+.gauge svg.g-wide text { font-size: 17.5px; }
+/* Accueil (2.58) : moins d'espace entre la recherche et les points des pages, et sous la Veille. */
+.home-view .search { margin-bottom: 6px; }
+.home-view .vrow { margin-bottom: 16px; }
+.home-view .tiles { row-gap: 2px; }
+.home-view .tiles .tile { gap: 3px; padding: 2px; }

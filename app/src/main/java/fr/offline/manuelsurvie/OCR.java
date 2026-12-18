@@ -50,6 +50,9 @@ final class OCR {
         this.web = web;
     }
 
+    // Photo du viseur natif (Viseur) : dernière image, pour barcode().
+    static void garder(Bitmap b) { last = b; }
+
     @JavascriptInterface
     public void photo() {
         activity.runOnUiThread(this::openCamera);
@@ -78,6 +81,19 @@ final class OCR {
     public String lireCode(String b64) {
         Bitmap b = bitmap(b64);
         return b == null ? "" : decode(b, 2);
+    }
+
+    // Texte imprimé en points (date limite, lot) dans une image (base64 JPEG), une ligne par ligne ; "" sinon.
+    @JavascriptInterface
+    public String matrice(String b64) {
+        Bitmap b = bitmap(b64);
+        if (b == null) return "";
+        int w = 900, h = Math.max(1, Math.round(b.getHeight() * 900f / b.getWidth()));
+        Bitmap r = Bitmap.createScaledBitmap(b, w, h, true);
+        int[] px = new int[w * h];
+        r.getPixels(px, 0, w, 0, 0, w, h);
+        for (int i = 0; i < px.length; i++) { int c = px[i]; px[i] = ((c >> 16 & 255) * 299 + (c >> 8 & 255) * 587 + (c & 255) * 114) / 1000; }
+        return Matrice.lire(px, w, h);
     }
 
     // Photo prise dans le viseur (base64 JPEG) : devient la dernière image, pour barcode().

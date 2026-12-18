@@ -104,7 +104,7 @@ const escapeHtml =s => s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '
 // Le thème est toujours posé sur <html data-theme> : choix de l'utilisateur, sinon réglage du système (suivi en direct).
 // style.css n'a ainsi qu'un seul bloc de couleurs sombres.
 const darkQuery = matchMedia('(prefers-color-scheme: dark)');
-// Trois réglages indépendants (2.50) : thème (clair, sombre, nuit rouge ; absent = automatique), couleur (absente = orange,
+// Trois réglages indépendants (2.50) : thème (clair, sombre, nuit rouge ; absent = automatique), couleur (absente = or, depuis la 2.58 ;
 // sans effet en nuit rouge) et lisibilité (absente = normale). Les anciens thèmes de couleur de la 2.0.41 sont convertis
 // au premier lancement par le script de index.html.
 function applyTheme() {
@@ -124,7 +124,7 @@ function barresSysteme() {
   if (!window.Systeme) return;
   const light = document.documentElement.dataset.theme === 'light', css = getComputedStyle(document.documentElement);
   const fond = matchMedia('(orientation: landscape)').matches && !document.body?.classList.contains('mbarres');
-  const clair = fond && light, couleur = css.getPropertyValue(fond ? '--bg' : light ? '--brand' : '--surface').trim();
+  const clair = fond && light, couleur = css.getPropertyValue(fond ? '--bg' : '--bar').trim();
   if (barresVues === clair + couleur) return;
   barresVues = clair + couleur;
   try { Systeme.barres(clair, couleur); } catch { }
@@ -137,13 +137,14 @@ function toggleTheme() {
 }
 // Choix explicite : 'light', 'dark', 'night' (nuit rouge, lot 7) ou 'auto' (suit le réglage du téléphone, jamais la nuit rouge).
 const THEMES = [['light', 'Clair'], ['dark', 'Sombre'], ['auto', 'Automatique'], ['night', 'Nuit rouge']];
-// [clé, nom, teinte en clair, teinte en sombre] : les teintes colorent la pastille de chaque bouton.
-const COULEURS = [['orange', 'Orange', '#b5420f', '#ff8a1f'], ['montagne', 'Bleu montagne', '#2f4f7f', '#8fb0e6'], ['foret', 'Vert forêt', '#3f5a2a', '#9cc27a'],
-  ['desert', 'Sable désert', '#7f5320', '#e0a860'], ['ocean', 'Bleu océan', '#0f5c63', '#5cc4cc'], ['violet', 'Violet', '#5b3a8c', '#b89be6'], ['graphite', 'Graphite', '#3d3d3d', '#c8c8c8']];
+// [clé, nom, teinte de la pastille en clair, en sombre] : la teinte vive de chaque accent (2.58). Les clés d'avant restent
+// (desert devient l'or, graphite l'argent) pour garder le choix déjà fait.
+const COULEURS = [['desert', 'Or', '#f5b400', '#f5b400'], ['orange', 'Orange', '#ff8a1f', '#ff8a1f'], ['corail', 'Corail', '#ff6b6b', '#ff6b6b'], ['violet', 'Violet', '#b18cff', '#b18cff'],
+  ['montagne', 'Bleu', '#4da3ff', '#4da3ff'], ['ocean', 'Turquoise', '#2ec4c4', '#2ec4c4'], ['foret', 'Vert', '#3ecf8e', '#3ecf8e'], ['graphite', 'Argent', '#c9ced6', '#c9ced6']];
 const LISIBS = [['normale', 'Normale'], ['soleil', 'Plein soleil'], ['lisible', 'Grande']];
 // Les trois groupes de boutons, dans Réglages et dans le panneau d'état ; themeWire les rend actifs.
 function themeChips(h) {
-  const t = store.get('theme', null) || 'auto', c = store.get('couleur', null) || 'orange', l = store.get('lisib', null) || 'normale';
+  const t = store.get('theme', null) || 'auto', c = store.get('couleur', null) || 'desert', l = store.get('lisib', null) || 'normale';
   return `${h('Thème')}${chipGroup('Thème', THEMES.map(([k, n]) => chip(n, { on: t === k, data: { th: k } })))}
     ${h('Couleur')}${chipGroup('Couleur', COULEURS.map(([k, n]) => chip(n, { on: c === k, data: { co: k } })), 'chips coul-g')}
     ${h('Lisibilité')}${chipGroup('Lisibilité', LISIBS.map(([k, n]) => chip(n, { on: l === k, data: { li: k } })))}`;
@@ -164,7 +165,7 @@ function themeWire(root) {
     pastilles();
   });
   groupe('th', setTheme);
-  groupe('co', k => { if (k === 'orange') localStorage.removeItem('couleur'); else store.set('couleur', k); applyTheme(); });
+  groupe('co', k => { if (k === 'desert') localStorage.removeItem('couleur'); else store.set('couleur', k); applyTheme(); });
   groupe('li', k => { if (k === 'normale') localStorage.removeItem('lisib'); else store.set('lisib', k); applyTheme(); });
   pastilles();
 }
@@ -334,8 +335,8 @@ function toolEntries() {
   return [
     ...TOOL_ALL.filter(toolVu).map(([h, k, l]) => [h, k, l, TOOL_WORDS[h]]),
     ...TOOL_LIST.filter(toolVu).filter(([h, , l]) => !TOOL_ALL.some(x => x[2] === l) && h !== '#/carte').map(([h, k, l]) => [h, k, l, TOOL_WORDS[h] || '']),
-    ['#/carte', 'pin', 'Lieux', TOOL_WORDS['#/carte']], ['#/actualiser?go=1', 'tools', 'Synchronisation', TOOL_WORDS['#/actualiser']],
-    ['#/sauvegarde', 'tools', 'Sauvegarde', TOOL_WORDS['#/sauvegarde']],
+    ['#/carte', 'pin', 'Lieux', TOOL_WORDS['#/carte']], ['#/actualiser?go=1', 'backup', 'Synchronisation', TOOL_WORDS['#/actualiser']],
+    ['#/sauvegarde', 'backup', 'Sauvegarde', TOOL_WORDS['#/sauvegarde']],
     // Rangés dans la Bibliothèque, toujours trouvés par la recherche.
     ['#/dictionnaire', 'book', 'Dictionnaire', TOOL_WORDS['#/dictionnaire']], ['#/medicaments', 'pill', 'Médicaments', TOOL_WORDS['#/medicaments']],
     ['#/urgence', 'risk', 'Urgence', TOOL_WORDS['#/urgence']], ['#/partager', 'apps', 'Partager l\x27application', TOOL_WORDS['#/partager']],
@@ -734,7 +735,8 @@ addEventListener('resize', () => homeHint());
 // ---------- Choix des accès directs ----------
 function renderHomeEdit() {
   const chosen = homeTiles().map(s => s[0]);
-  const rest = shortcuts().filter(s => !chosen.includes(s[0]));
+  // Accès choisis : dans l'ordre de l'accueil ; les autres par ordre alphabétique.
+  const rest = shortcuts().filter(s => !chosen.includes(s[0])).sort((a, b) => a[2].localeCompare(b[2], 'fr', { sensitivity: 'base' }));
   const full = chosen.length >= HOME_MAX;
   const row = ([h, k, l], on, i, n) => `<div class="pick${on ? ' on' : ''}">
     <label><input type="checkbox" data-h="${h}"${on ? ' checked' : full ? ' disabled' : ''}>${icon(k)}<span>${l}</span></label>
@@ -1160,6 +1162,31 @@ function tick() {
 }
 // Durée écoulée, courte : « à l'instant », « il y a 12 min », « il y a 3 h », « il y a 3 j ».
 const ago = ms => ms < 60e3 ? 'à l’instant' : ms < 3600e3 ? `il y a ${Math.floor(ms / 60e3)} min` : ms < 864e5 ? `il y a ${Math.floor(ms / 3600e3)} h` : `il y a ${Math.floor(ms / 864e5)} j`;
+// Jauges de l'accueil (2.58). Anneau : batterie ; demi-arc : course du soleil ; deux flèches en cercle : fraîcheur des données,
+// pleines juste après une synchronisation, vides au bout de 7 jours.
+const gaugeBox = (href, cls, svg, ic, label, value) =>
+  `<a class="gauge${cls ? ' ' + cls : ''}" href="${href}" aria-label="${label} : ${value}">${svg}<span class="gauge-l">${icon(ic)}${label}</span></a>`;
+function gaugeRing(f, value, label, ic, cls, href) {
+  const C = 213.6;
+  return gaugeBox(href, cls, `<svg viewBox="0 0 84 84" aria-hidden="true"><circle class="g-track" cx="42" cy="42" r="34"/>`
+    + `<circle class="g-val" cx="42" cy="42" r="34" transform="rotate(-90 42 42)" stroke-dasharray="${C}" stroke-dashoffset="${(C * (1 - Math.min(1, f))).toFixed(1)}"/>`
+    + `<text x="42" y="48">${value}</text></svg>`, ic, label, value);
+}
+function gaugeSun(f, value, label, nuit) {
+  f = Math.min(1, Math.max(0, f));
+  const a = Math.PI * (1 - f), x = (70 + 56 * Math.cos(a)).toFixed(1), y = (66 - 56 * Math.sin(a)).toFixed(1), L = Math.PI * 56;
+  return gaugeBox('#/soleil', nuit ? 'nuit' : '', `<svg class="g-wide" viewBox="0 -14 140 88" aria-hidden="true">`
+    + `<path class="g-dash" d="M14 66 A56 56 0 0 1 126 66"/><path class="g-arc" d="M14 66 A56 56 0 0 1 126 66" stroke-dasharray="${L.toFixed(1)}" stroke-dashoffset="${(L * (1 - f)).toFixed(1)}"/>`
+    + `<line class="g-hz" x1="4" y1="66" x2="136" y2="66"/><circle class="g-halo" cx="${x}" cy="${y}" r="14"/><circle class="g-sun" cx="${x}" cy="${y}" r="9"/>`
+    + `<text x="70" y="59">${value}</text></svg>`, nuit ? 'sunrise' : 'sunset', label, value);
+}
+function gaugeSync(f, value, cls) {
+  const L = 73.3, f1 = Math.min(f * 2, 1), f2 = Math.max(f * 2 - 1, 0);
+  const arc = (d, k) => `<path class="g-track" d="${d}"/><path class="g-val" d="${d}" stroke-dasharray="${L}" stroke-dashoffset="${(L * (1 - k)).toFixed(1)}"/>`;
+  return gaugeBox('#/actualiser', cls, `<svg viewBox="0 0 84 84" aria-hidden="true">${arc('M13.8 31.7 A30 30 0 0 1 70.2 31.7', f1)}`
+    + `<polygon class="${f1 >= 1 ? 'g-on' : 'g-off'}" points="72.3,38.6 76.5,29.4 64.6,33.8"/>${arc('M70.2 52.3 A30 30 0 0 1 13.8 52.3', f2)}`
+    + `<polygon class="${f2 >= 1 ? 'g-on' : 'g-off'}" points="11.7,45.4 7.5,54.6 19.4,50.2"/><text class="g-small" x="42" y="48">${value}</text></svg>`, 'sync', 'Synchro', value);
+}
 // Pastilles de l'accueil : quelques chiffres lus d'un coup d'œil, sans réseau. Une pastille sans donnée n'apparaît pas ;
 // trace, rappel, pression et données anciennes n'apparaissent que lorsqu'ils disent quelque chose.
 function homeStats(now) {
@@ -1176,18 +1203,24 @@ function homeStats(now) {
   if (mc) pill('#/meteo', mc.warn ? 'warn' : '', `${icon(mc.ic)} ${mc.txt}`);
   // Soleil : coucher du jour, ou lever suivant une fois la nuit tombée.
   const pos = lastFix || (w ? { lat: w.lat, lon: w.lon } : null);
+  // Jauges (2.58) : batterie, course du soleil, fraîcheur des données, dans un bandeau au-dessus des pastilles.
+  const gauges = [];
   if (pos) {
-    const today = sunTimes(now, pos.lat, pos.lon).sun;
-    if (Array.isArray(today)) {
+    const day = d => { const x = sunTimes(d, pos.lat, pos.lon).sun; return Array.isArray(x) ? x.map(v => v.getTime()) : null; };
+    const today = day(now);
+    if (today) {
       const [rise, set] = today;
-      if (t < rise.getTime()) pill('#/soleil', '', `${icon('sunrise')} ${fmtTime(rise)}`);
-      else if (t < set.getTime()) pill('#/soleil', '', `${icon('sunset')} ${fmtTime(set)}`);
-      else { const next = sunTimes(new Date(t + 864e5), pos.lat, pos.lon).sun; if (Array.isArray(next)) pill('#/soleil', '', `${icon('sunrise')} ${fmtTime(next[0])}`); }
+      if (t >= rise && t < set) gauges.push(gaugeSun((t - rise) / (set - rise), fmtTime(new Date(set)), 'Coucher', false));
+      else {
+        // Nuit : l'arc compte du coucher de la veille (ou du jour) jusqu'au lever suivant.
+        const prev = t < rise ? day(new Date(t - 864e5)) : today, next = t < rise ? today : day(new Date(t + 864e5));
+        if (prev && next) gauges.push(gaugeSun((t - prev[1]) / (next[0] - prev[1]), fmtTime(new Date(next[0])), 'Lever', true));
+      }
     }
   }
   // Batterie : rouge à 20 % et moins, hors charge.
   const b = window.Device && Device.battery ? Device.battery() : 0;
-  if (b) pill('#/', Math.abs(b) <= 20 && b > 0 ? 'low' : b < 0 || b > 50 ? 'bat-ok' : 'bat-mid', `${icon(b < 0 ? 'charging' : 'battery')} ${Math.abs(b)} %`);
+  if (b) gauges.unshift(gaugeRing(Math.abs(b) / 100, `${Math.abs(b)} %`, 'Batterie', b < 0 ? 'charging' : 'battery', b > 0 && b <= 20 ? 'low' : '', '#/'));
   // État du pays : niveaux de la Veille nationale, montrés par la rangée d'icônes au-dessus (fin de la fonction).
   const obs = store.get('obs', null);
   const L = obs ? obsLevels(obs) : {};
@@ -1215,7 +1248,9 @@ function homeStats(now) {
   const syncs = REFRESH.map(([k]) => lastSync(k)).filter(Boolean);
   const last = syncs.length ? Math.max(...syncs) : 0;
   // Court (2.0.43) : « 3 min », pour tenir sur la même ligne que les autres pastilles.
-  pill('#/actualiser', last && t - last <= 7 * 864e5 ? '' : 'warn', `${icon('sync')} ${last ? ago(t - last).replace(/^il y a /, '') : 'jamais'}`);
+  gauges.push(gaugeSync(last ? Math.max(0, 1 - (t - last) / (7 * 864e5)) : 0, last ? ago(t - last).replace(/^il y a /, '').replace(/^à l’instant$/, '0 min') : 'jamais', last && t - last <= 7 * 864e5 ? '' : 'warn'));
+  const g = $('#gauges');
+  if (g) { g.innerHTML = gauges.join(''); g.hidden = !gauges.length; }
   el.innerHTML = out.join('');
   el.hidden = !out.length;
   // Veille nationale (2.0.4) : une icône par domaine, à la couleur de son niveau (vert normal, jaune vigilance, orange
@@ -1338,7 +1373,7 @@ function ownDay(day) {
 
 // Outils qui servent chaque niveau du manuel : [lien, icône, libellé].
 const NEED_TOOLS = {
-  '1 · Urgence vitale': [['#/urgence', 'risk', 'Urgence'], ['#/c/Encyclopedie', 'med', ENCYCLO_TITLE], ['#/pims', 'shield', 'Plan familial de mise en sûreté'], ['#/kit', 'bag', 'Kit d\'urgence'], ['#/radio', 'radio', 'Radio']],
+  '1 · Urgence vitale': [['#/urgence', 'risk', 'Urgence'], ['#/c/Encyclopedie', 'med', ENCYCLO_TITLE], ['#/pims', 'shield', 'PFMS'], ['#/kit', 'bag', 'Kit d\'urgence'], ['#/radio', 'radio', 'Radio']],
   '2 · Se protéger': [['#/meteo', 'meteo', 'Météo'], ['#/foudre', 'bolt', 'Foudre'], ['#/carte?c=Refuge', 'pin', 'Refuges']],
   '3 · Boire': [['#/eau', 'drop', 'Ébullition'], ['#/carte?c=Eau%20potable', 'pin', 'Eau potable'], ['#/ressources?c=Source', 'leaf', 'Sources']],
   '4 · Manger': [['#/c/Autonomie', 'leaf', AUTO_TITLE], ['#/carte?s=Alimentation', 'pin', 'Alimentation'], ['#/ressources?c=March%C3%A9', 'leaf', 'Marchés']],
@@ -4257,7 +4292,7 @@ function bootShow() {
   if (boot || !/^#?\/?$/.test(location.hash)) return;
   const el = document.createElement('div');
   el.id = 'boot';
-  el.innerHTML = `<i class="boot-halo"></i><div class="boot-hd"><b aria-label="Offline"><span class="boot-pw"><svg class="onoff" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5v9M6.2 5.8a8.5 8.5 0 1 0 11.6 0"/></svg></span><span>ffline</span></b>${window.VERSION ? `<small>v${uiEsc(window.VERSION)}</small>` : ''}</div>
+  el.innerHTML = `<i class="boot-halo"></i><div class="boot-hd"><b aria-label="Offline"><span class="boot-pw"><svg class="onoff" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5v9M6.2 5.8a8.5 8.5 0 1 0 11.6 0"/></svg></span><span>ffline</span></b>${window.VERSION ? `<small>v${uiEsc(versionTxt())}</small>` : ''}</div>
     <div class="boot-body"><div class="boot-ring" role="progressbar" aria-valuemin="0" aria-valuemax="100"><svg viewBox="0 0 130 130" aria-hidden="true"><circle class="bg" cx="65" cy="65" r="56"/><circle class="fg" cx="65" cy="65" r="56"/></svg><i></i><span>0 %</span></div>
     <div class="boot-log">${bootKeys().map(k => `<div class="boot-l" data-b="${k}"><span>${BOOT_NOMS[k]}</span><div class="boot-tr"><i></i></div><em></em></div>`).join('')}</div>
     <button class="boot-skip">Passer</button></div>`;
@@ -4398,7 +4433,7 @@ function renderMeasure() {
 }
 
 // ----- Partager l'application -----
-const SHARE_URL = 'https://github.com/MogTylan/offline-public/releases/latest/download/offline.apk';
+const SHARE_URL = 'https://github.com/technomade-pro/offline-public/releases/latest/download/offline.apk';
 function renderShare() {
   renderPage('Partager l\'application', `<div class="tool share">
     <img class="qr" src="img/qr-offline.svg" alt="QR code du téléchargement d'Offline">
@@ -4721,15 +4756,15 @@ window.onEpub = ok => { if (ok !== 'cancel') toast(ok === 'ok' ? 'Livre enregist
 // ----- Page Outils -----
 // Tous les outils, onglets compris : recherche et mode d'emploi (bouton ?).
 const TOOL_ALL = [
-  ['#/boussole', 'compass', COMPASS], ['#/vitesse', 'speed', 'Vitesse'], ['#/meteo', 'meteo', 'Météo'], ['#/trajet', 'meteo', 'Météo du trajet'], ['#/soleil', 'sun', 'Soleil et lune'], ['#/ciel', 'stars', 'Ciel'],
+  ['#/boussole', 'compass', COMPASS], ['#/vitesse', 'speed', 'Vitesse'], ['#/meteo', 'meteo', 'Météo'], ['#/trajet', 'trajet', 'Météo du trajet'], ['#/soleil', 'sun', 'Soleil et lune'], ['#/ciel', 'stars', 'Ciel'],
   ['#/lampe', 'torch', 'Lampe'], ['#/sifflet', 'whistle', 'Sifflet'], ['#/foudre', 'bolt', 'Foudre'],
   ['#/eau', 'drop', 'Ébullition'], ['#/niveau', 'level', 'Niveau à bulle'],
   ['#/podometre', 'steps', 'Podomètre'], ['#/antennes', 'signal', 'Antennes-relais'],
   ['#/sonometre', 'gauge', 'Sonomètre'], ['#/luxmetre', 'sun', 'Luxmètre'], ['#/carburants', 'fuel', 'Carburants'],
   ['#/satellites', 'satellite', 'Satellites'], ['#/notes', 'note', 'Notes'],
-  ['#/taches', 'check', 'Tâches'], ['#/calendrier', 'calendar', 'Calendrier'], ['#/stock', 'basket', 'Stock'],
+  ['#/taches', 'check', 'Tâches'], ['#/calendrier', 'calendar', 'Calendrier'], ['#/stock', 'stock', 'Stock'],
   ['#/conversion', 'convert', 'Conversion'], ['#/calculatrice', 'calc', 'Calculatrice'], ['#/trace', 'route', 'Trace'], ['#/aller', 'arrow', 'Guidage'], ['#/points', 'pin', 'Points'],
-  ['#/radio', 'radio', 'Radio'], ['#/morse', 'morse', 'Morse'], ['#/lsf', 'hand', 'Langue des signes'], ['#/pims', 'shield', 'Plan familial de mise en sûreté'], ['#/kit', 'bag', 'Kit d\'urgence'],
+  ['#/radio', 'radio', 'Radio'], ['#/morse', 'morse', 'Morse'], ['#/lsf', 'hand', 'Langue des signes'], ['#/pims', 'shield', 'PFMS'], ['#/kit', 'bag', 'Kit d\'urgence'],
   ['#/applis', 'apps', 'Applications conseillées'], ['#/risques', 'risk', 'Risques'],
   ['#/observatoire', 'gauge', 'Veille nationale'],
 ];
@@ -4760,7 +4795,7 @@ const TOOL_LIST = [
   ['#/meteo', 'meteo', 'Météo'], ['#/foudre', 'bolt', 'Foudre'], ['#/observatoire', 'gauge', 'Veille nationale'],
   ['#/lampe', 'torch', 'Signaux'], ['#/radio', 'radio', 'Radio'], ['#/morse', 'morse', 'Morse'], ['#/lsf', 'hand', 'Langue des signes'], ['#/traduction', 'translate', 'Traduction'],
   ['#/calculatrice', 'calc', 'Calculatrice'], ['#/conversion', 'convert', 'Conversion'], ['#/eau', 'drop', 'Ébullition'], ['#/niveau', 'level', 'Niveau à bulle'], ['#/podometre', 'steps', 'Podomètre'], ['#/sonometre', 'gauge', 'Sonomètre'], ['#/luxmetre', 'sun', 'Luxmètre'],
-  ['#/notes', 'note', 'Carnet'], ['#/calendrier', 'calendar', 'Calendrier'], ['#/pims', 'shield', 'Plan familial de mise en sûreté'], ['#/kit', 'bag', 'Kit d\'urgence'], ['#/stock', 'basket', 'Stock'],
+  ['#/notes', 'note', 'Carnet'], ['#/calendrier', 'calendar', 'Calendrier'], ['#/pims', 'shield', 'PFMS'], ['#/kit', 'bag', 'Kit d\'urgence'], ['#/stock', 'stock', 'Stock'],
   ['#/documents', 'folder', 'Mes documents'],
 ];
 // Rubriques nommées par ce qu'on veut faire.

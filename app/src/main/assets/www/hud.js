@@ -6,7 +6,7 @@ const HUD_TILES = [
   ['alt', 'alt', 'Altitude', '#/boussole'],
   ['pos', 'pin', 'Position', '#/boussole', 1],
   ['pres', 'gauge', 'Pression', '#/meteo'],
-  ['soleil', 'sunset', 'Soleil', '#/soleil'],
+  ['soleil', 'soleil', 'Soleil', '#/soleil'],
   ['vit', 'speed', 'Vitesse', '#/vitesse'],
   ['bat', 'battery', 'Batterie', '#/'],
   ['sat', 'satellite', 'Satellites', '#/satellites'],

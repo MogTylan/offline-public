@@ -266,6 +266,8 @@ function stockCodeZone(b64, deg = 0) {
 }
 function stockDateZone(b64, essais = STOCK_ESSAIS) {
   return stockOcr(async () => {
+    // Date imprimée en points (jet d'encre) : lue par Matrice.java, que Tesseract lit mal.
+    try { const d = window.OCR && OCR.matrice ? stockParseDate(OCR.matrice(b64)) : ''; if (d) return d; } catch (e) { console.error(e); }
     try {
       const img = await stockImg(b64), w = await ocrCharge('fr');
       try {
@@ -335,6 +337,8 @@ function stockPhoto() {
 function stockViseurFin() {
   if (!stockCam) return;
   clearInterval(stockCam.boucle);
+  clearInterval(stockCam.rebours);
+  if (stockCam.natif) { Viseur.fermer(); document.documentElement.classList.remove('viseur-natif'); }
   stockCam.flux && stockCam.flux.getTracks().forEach(t => t.stop());
   stockCam.el.remove();
   stockCam = null;
@@ -395,35 +399,146 @@ function stockViseur(mode) {
   stockViseurFin();
   const parcours = stockStep !== 'form';
   const titre = mode === 'code' ? (parcours ? '1/2 · Code-barres' : 'Code-barres') : (parcours ? '2/2 · Date limite' : 'Date limite');
+  // Caméra d'Android sous la page (Viseur.java) quand elle est là ; sinon la vidéo de la page.
+  const natif = !!(window.Viseur && Viseur.ouvrir);
   const el = document.createElement('div');
-  el.className = `viseur viseur-${mode}`;
-  el.innerHTML = `<video playsinline muted></video><div class="viseur-cadre"></div>
+  el.className = `viseur viseur-${mode}${natif ? ' natif' : ''}`;
+  el.innerHTML = `${natif ? '' : '<video playsinline muted></video>'}<div class="viseur-cadre"></div>
     <div class="viseur-haut"><b>${titre}</b>${mode === 'date' && stockF && (stockF.nom || stockF.code) ? `<small>${uiEsc(stockF.nom || stockF.code)}</small>` : ''}</div>
     <div class="viseur-bas"><button class="btn" id="vsno">Annuler</button>
       <button class="viseur-declic" id="vsgo" aria-label="Prendre la photo"></button>
       <button class="mv" id="vslamp" aria-label="Lampe" hidden>${icon('torch')}</button></div>`;
   document.body.appendChild(el);
-  stockCam = { el, flux: null, boucle: 0, fini: false };
+  if (natif) document.documentElement.classList.add('viseur-natif');
+  stockCam = { el, flux: null, boucle: 0, rebours: 0, fini: false, natif, pret: false, photo: null, prendre: null, lampe: null };
   const cam = stockCam, v = el.querySelector('video'), cadre = el.querySelector('.viseur-cadre');
   let piste = null;
-  // Code-barres : le code déjà lu dans la vidéo est gardé, la photo est l'image de la vidéo, entière (la date est souvent
-  // à côté). Date : photo en pleine résolution, zone du cadre agrandie pour la lecture.
-  const prendre = async codeLu => {
-    if (cam.fini || !v.videoWidth) return;
+  const pret = () => natif ? cam.pret : !!v.videoWidth;
+  // Zone du cadre agrandie de `marge` (toute l'image si marge < 0), en JPEG base64 de `large` pixels de large.
+  const cap = (marge, large, agrandir = false) => natif ? Viseur.image(marge, large, agrandir)
+    : stockJpeg(v, v.videoWidth, v.videoHeight, large, marge < 0 ? undefined : stockZone(v, cadre, marge), agrandir);
+  // Photo du capteur entier par la caméra d'Android : { b64, zone } ou null.
+  const photoNatif = (marge, large) => new Promise(ok => { cam.photo = ok; Viseur.photo(marge, large); setTimeout(() => ok(null), 6000); });
+  // Code-barres : le code déjà lu est gardé, la photo est l'image en cours, entière (la date est souvent à côté).
+  // Date : photo en pleine résolution, zone du cadre agrandie pour la lecture.
+  const prendre = cam.prendre = async codeLu => {
+    if (cam.fini || !pret()) return;
     cam.fini = true;
-    // Déclencheur sans code lu dans la vidéo : les chiffres du code sont cherchés dans le cadre.
-    if (mode === 'code' && !codeLu) codeLu = OCR.lireCode(stockJpeg(v, v.videoWidth, v.videoHeight, 1400, stockZone(v, cadre, 0.3)))
-      || await stockCodeZone(stockJpeg(v, v.videoWidth, v.videoHeight, 1600, stockZone(v, cadre, 0.15), true));
-    const zone = stockZone(v, cadre, mode === 'date' ? 0.6 : 0);
-    const [src, w, h] = piste && mode === 'date' ? await stockPhotoHd(piste, v) : [v, v.videoWidth, v.videoHeight];
-    const b64 = stockJpeg(src, w, h, 2000);
-    const zoneDate = mode === 'date' ? stockJpeg(src, w, h, 1600, zone, true) : null;
+    // Déclencheur sans code lu : les chiffres du code sont cherchés dans le cadre.
+    if (mode === 'code' && !codeLu) codeLu = OCR.lireCode(cap(0.3, 1400)) || await stockCodeZone(cap(0.15, 1600, true));
+    let b64, zoneDate = null;
+    const hd = mode === 'date' ? (natif ? await photoNatif(0.6, 1600) : null) : null;
+    if (hd && hd.b64) { b64 = hd.b64; zoneDate = hd.zone || null; }
+    else if (natif) { b64 = cap(-1, 2000); if (mode === 'date') zoneDate = cap(0.6, 1600, true); }
+    else {
+      const zone = stockZone(v, cadre, mode === 'date' ? 0.6 : 0);
+      const [src, w, h] = piste && mode === 'date' ? await stockPhotoHd(piste, v) : [v, v.videoWidth, v.videoHeight];
+      b64 = stockJpeg(src, w, h, 2000);
+      if (mode === 'date') zoneDate = stockJpeg(src, w, h, 1600, zone, true);
+    }
     stockViseurFin();
+    if (!b64) { renderStock(); return toast('Photo non prise'); }
     OCR.charger(b64);
     stockImage(true, b64, zoneDate, codeLu);
   };
   el.querySelector('#vsno').onclick = () => { stockViseurFin(); renderStock(); };
   el.querySelector('#vsgo').onclick = () => prendre();
+  const anneau = e => {
+    el.style.setProperty('--fx', `${e.clientX}px`);
+    el.style.setProperty('--fy', `${e.clientY}px`);
+    el.classList.remove('focus');
+    void el.offsetWidth;
+    el.classList.add('focus');
+  };
+  const lampe = cam.lampe = regler => {
+    const b = el.querySelector('#vslamp');
+    let on = false;
+    b.hidden = false;
+    b.onclick = () => { on = !on; b.classList.toggle('on', on); regler(on); };
+  };
+  // Lectures en continu, une fois l'image là.
+  // Compte à rebours dans le déclencheur : à zéro, photo automatique, lue sur place ; rien de lu, il repart.
+  const DUREE = mode === 'code' ? 3 : 4, declic = el.querySelector('#vsgo');
+  let reste = DUREE, enLecture = false;
+  const auto = async () => {
+    enLecture = true;
+    declic.textContent = '';
+    declic.classList.add('lit');
+    let fait = false;
+    try {
+      if (mode === 'code') {
+        const c = OCR.lireCode(cap(0.3, 1400)) || await stockCodeZone(cap(0.15, 1600, true));
+        if (!cam.fini && stockCam === cam && stockParseCode(c).code) { if (navigator.vibrate) navigator.vibrate(60); fait = true; prendre(c); }
+      } else {
+        const hd = natif ? await photoNatif(0.6, 1600) : null;
+        if (cam.fini || stockCam !== cam) return;
+        const d = await stockDateZone(hd && hd.zone ? hd.zone : cap(0.6, 1600, true));
+        if (d && !cam.fini && stockCam === cam && stockF) {
+          fait = cam.fini = true;
+          if (navigator.vibrate) navigator.vibrate(60);
+          stockViseurFin();
+          stockF.dlc = d;
+          stockStep = 'form';
+          renderStock();
+        }
+      }
+    } catch (e) { console.error(e); }
+    if (fait || cam.fini || stockCam !== cam) return;
+    declic.classList.remove('lit');
+    reste = DUREE;
+    declic.textContent = reste;
+    enLecture = false;
+  };
+  cam.rebours = setInterval(() => {
+    if (cam.fini || enLecture || !pret()) return;
+    reste--;
+    if (reste <= 0) auto();
+    else declic.textContent = reste;
+  }, 1000);
+  declic.textContent = DUREE;
+  const boucles = () => {
+    // Code écrit en chiffres sans barres : lu dans le cadre en continu, retenu quand il est lu deux fois.
+    if (mode === 'code') (async () => {
+      const vus = {}, angles = [0, 3, -3];
+      for (let n = 0; !cam.fini && stockCam === cam; n++) {
+        if (!pret()) { await new Promise(r => setTimeout(r, 300)); continue; }
+        const c = await stockCodeZone(cap(0.15, 1600, true), angles[n % 3]);
+        if (cam.fini || stockCam !== cam) return;
+        if (!c || (vus[c] = (vus[c] || 0) + 1) < 2) continue;
+        if (navigator.vibrate) navigator.vibrate(60);
+        return prendre(c);
+      }
+    })();
+    // Date : zone du cadre lue en continu (un essai rapide à la fois) ; la même date lue deux fois est retenue
+    // sans appuyer sur le déclencheur (une lecture isolée peut être un parasite).
+    if (mode === 'date') (async () => {
+      const vues = {};
+      while (!cam.fini && stockCam === cam) {
+        if (!pret()) { await new Promise(r => setTimeout(r, 300)); continue; }
+        const d = await stockDateZone(cap(0.6, 1600, true), STOCK_ESSAIS.slice(0, 1));
+        if (cam.fini || stockCam !== cam || !stockF) return;
+        if (!d || (vues[d] = (vues[d] || 0) + 1) < 2) continue;
+        cam.fini = true;
+        if (navigator.vibrate) navigator.vibrate(60);
+        stockViseurFin();
+        stockF.dlc = d;
+        stockStep = 'form';
+        return renderStock();
+      }
+    })();
+  };
+  if (natif) {
+    // Code-barres lu par Android dans chaque image (onViseur code) ; appui : mise au point à cet endroit.
+    const r = cadre.getBoundingClientRect();
+    Viseur.cadre(r.left / innerWidth, r.top / innerHeight, r.width / innerWidth, r.height / innerHeight);
+    el.onclick = e => {
+      if (e.target.closest('button')) return;
+      anneau(e);
+      Viseur.focus(e.clientX / innerWidth, e.clientY / innerHeight);
+    };
+    if (!Viseur.ouvrir(mode)) { stockViseurFin(); return OCR.photo(); }
+    return boucles();
+  }
   stockCamera()
     .then(flux => {
       if (stockCam !== cam) return flux.getTracks().forEach(t => t.stop());
@@ -433,23 +548,17 @@ function stockViseur(mode) {
       piste = flux.getVideoTracks()[0];
       const caps = piste.getCapabilities ? piste.getCapabilities() : {}, modes = caps.focusMode || [];
       // Mise au point continue, sur le centre du cadre. Zoom ×2 quand l'objectif le permet : le téléphone se tient
-      // plus loin, à une distance où il fait la mise au point, et le texte reste grand (l'appareil photo du téléphone
-      // fait de même, ou passe en macro).
+      // plus loin, à une distance où il fait la mise au point, et le texte reste grand.
       const r0 = cadre.getBoundingClientRect(), centre = { x: (r0.left + r0.width / 2) / innerWidth, y: (r0.top + r0.height / 2) / innerHeight };
       // Un réglage refusé annule tout son groupe : chacun est donc demandé à part.
       const regle = c => piste.applyConstraints({ advanced: [c] }).catch(() => {});
       const pointer = p => regle({ pointsOfInterest: [p] });
       if (caps.zoom && caps.zoom.max >= 1.5) regle({ zoom: Math.min(2, caps.zoom.max) });
       if (modes.includes('continuous')) regle({ focusMode: 'continuous' }).then(() => pointer(centre));
-      // Appui sur l'image : mise au point à cet endroit (une fois, puis de nouveau en continu) ; sans cette fonction,
-      // la mise au point continue est relancée.
+      // Appui sur l'image : mise au point à cet endroit (une fois, puis de nouveau en continu).
       v.onclick = async e => {
         const r = v.getBoundingClientRect(), point = { x: (e.clientX - r.left) / r.width, y: (e.clientY - r.top) / r.height };
-        el.style.setProperty('--fx', `${e.clientX}px`);
-        el.style.setProperty('--fy', `${e.clientY}px`);
-        el.classList.remove('focus');
-        void el.offsetWidth;
-        el.classList.add('focus');
+        anneau(e);
         await pointer(point);
         if (modes.includes('single-shot')) {
           await regle({ focusMode: 'single-shot' });
@@ -459,52 +568,39 @@ function stockViseur(mode) {
           regle({ focusMode: 'continuous' });
         }
       };
-      if (caps.torch) {
-        const b = el.querySelector('#vslamp');
-        let on = false;
-        b.hidden = false;
-        b.onclick = () => { on = !on; b.classList.toggle('on', on); piste.applyConstraints({ advanced: [{ torch: on }] }).catch(() => {}); };
-      }
+      if (caps.torch) lampe(on => piste.applyConstraints({ advanced: [{ torch: on }] }).catch(() => {}));
       // Code-barres : zone du cadre, carrée (code horizontal ou vertical), en pleine résolution, analysée en continu.
       if (mode === 'code') cam.boucle = setInterval(() => {
         if (cam.fini || !v.videoWidth) return;
-        const lu = OCR.lireCode(stockJpeg(v, v.videoWidth, v.videoHeight, 1100, stockZone(v, cadre, 0.15)));
+        const lu = OCR.lireCode(cap(0.15, 1100));
         if (!stockParseCode(lu).code) return;
         if (navigator.vibrate) navigator.vibrate(60);
         prendre(lu);
       }, 350);
-      // Code écrit en chiffres sans barres : lu dans le cadre en continu, retenu quand il est lu deux fois.
-      if (mode === 'code') (async () => {
-        const vus = {}, angles = [0, 3, -3];
-        for (let n = 0; !cam.fini && stockCam === cam; n++) {
-          if (!v.videoWidth) { await new Promise(r => setTimeout(r, 300)); continue; }
-          const c = await stockCodeZone(stockJpeg(v, v.videoWidth, v.videoHeight, 1600, stockZone(v, cadre, 0.15), true), angles[n % 3]);
-          if (cam.fini || stockCam !== cam) return;
-          if (!c || (vus[c] = (vus[c] || 0) + 1) < 2) continue;
-          if (navigator.vibrate) navigator.vibrate(60);
-          return prendre(c);
-        }
-      })();
-      // Date : zone du cadre lue en continu (un essai rapide à la fois) ; la même date lue deux fois est retenue
-      // sans appuyer sur le déclencheur (une lecture isolée peut être un parasite).
-      if (mode === 'date') (async () => {
-        const vues = {};
-        while (!cam.fini && stockCam === cam) {
-          if (!v.videoWidth) { await new Promise(r => setTimeout(r, 300)); continue; }
-          const d = await stockDateZone(stockJpeg(v, v.videoWidth, v.videoHeight, 1600, stockZone(v, cadre, 0.6), true), STOCK_ESSAIS.slice(0, 1));
-          if (cam.fini || stockCam !== cam || !stockF) return;
-          if (!d || (vues[d] = (vues[d] || 0) + 1) < 2) continue;
-          cam.fini = true;
-          if (navigator.vibrate) navigator.vibrate(60);
-          stockViseurFin();
-          stockF.dlc = d;
-          stockStep = 'form';
-          return renderStock();
-        }
-      })();
+      boucles();
     })
     .catch(() => { if (stockCam === cam) { stockViseurFin(); OCR.photo(); } });
 }
+// Caméra d'Android (Viseur.java) : prête, code-barres lu, photo prise, ou indisponible.
+window.onViseur = e => {
+  const cam = stockCam;
+  if (!cam || !cam.natif) return;
+  if (e.type === 'pret') {
+    cam.pret = true;
+    if (e.torche) cam.lampe(on => Viseur.torche(on));
+  } else if (e.type === 'code') {
+    if (cam.fini || !stockParseCode(e.code).code) return;
+    if (navigator.vibrate) navigator.vibrate(60);
+    cam.prendre(e.code);
+  } else if (e.type === 'photo') {
+    const fin = cam.photo;
+    cam.photo = null;
+    if (!fin) return;
+    let r = null;
+    try { if (e.ok) r = JSON.parse(Viseur.resultat()); } catch { r = null; }
+    fin(r);
+  } else if (e.type === 'erreur') { stockViseurFin(); OCR.photo(); }
+};
 window.addEventListener('hashchange', () => { if (!location.hash.startsWith('#/stock')) stockViseurFin(); });
 document.addEventListener('visibilitychange', () => { if (document.hidden && stockCam) { stockViseurFin(); renderStock(); } });
 

@@ -10,7 +10,7 @@ import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = fileURLToPath(new URL('..', import.meta.url));
-const REPO = 'MogTylan/offline-public', SERIE = 'cartes-2', ZMAX = 15;
+const REPO = 'technomade-pro/offline-public', SERIE = 'cartes-2', ZMAX = 15;
 const CATALOGUE = join(ROOT, 'app/src/main/assets/www/carte/catalogue.js');
 const args = process.argv.slice(2), seul = args.includes('--catalogue-seul');
 const [dossier, contours, ...demandes] = args.filter(a => !a.startsWith('--'));

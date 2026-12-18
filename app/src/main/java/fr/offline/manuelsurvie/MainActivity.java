@@ -40,6 +40,7 @@ public class MainActivity extends Activity {
     private Impression impression;
     private Dictee dictee;
     private OCR ocr;
+    private Viseur viseur;
     private Documents documents;
     private Mesures mesures;
     private Maintenance maint;
@@ -196,7 +197,12 @@ public class MainActivity extends Activity {
         web.addJavascriptInterface(new Cartes(this, web), "Cartes");
         documents = new Documents(this, web);
         web.addJavascriptInterface(documents, "Documents");
-        setContentView(web);
+        // Racine : la caméra du viseur du stock se place sous la WebView (Viseur).
+        android.widget.FrameLayout racine = new android.widget.FrameLayout(this);
+        racine.addView(web);
+        viseur = new Viseur(this, web, racine);
+        web.addJavascriptInterface(viseur, "Viseur");
+        setContentView(racine);
         applyFullscreen();
         // Notification de l'Observatoire : l'app s'ouvre sur sa page.
         String hash = getIntent().getStringExtra("hash");
@@ -406,6 +412,7 @@ public class MainActivity extends Activity {
         super.onPause();
         sensors.onPause();
         steps.onPause();
+        viseur.onPause();
     }
 
     @Override
@@ -427,6 +434,7 @@ public class MainActivity extends Activity {
         if (code == Track.PERMISSION_REQUEST) web.evaluateJavascript("window.onTrackPermission&&onTrackPermission()", null);
         boolean granted = results.length > 0 && results[0] == android.content.pm.PackageManager.PERMISSION_GRANTED;
         if (code == OCR.PERMISSION_REQUEST) ocr.onPermissionResult(granted);
+        if (code == Viseur.PERMISSION_REQUEST) viseur.onPermissionResult(granted);
         if (code == CAMERA_REQUEST && camRequest != null) {
             if (granted) camRequest.grant(new String[] { android.webkit.PermissionRequest.RESOURCE_VIDEO_CAPTURE });
             else camRequest.deny();

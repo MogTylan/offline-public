@@ -1,6 +1,6 @@
 // Pré-production : met l'APK d'un build GitHub Actions à un lien fixe, pour le tester avant de le publier.
 // node tools/preprod.mjs [id du run GitHub Actions]   (sans id : dernier build réussi de main)
-// Lien : https://github.com/MogTylan/offline-public/releases/download/preprod/offline-preprod.apk
+// Lien : https://github.com/technomade-pro/offline-public/releases/download/preprod/offline-preprod.apk
 // Version « pré-publication » de offline-public : ni « latest », ni version.json, donc rien n'est proposé aux utilisateurs.
 // Même signature que les versions publiées : elle s'installe par-dessus, et la version publiée ensuite la remplace.
 import { execFileSync } from 'node:child_process';
@@ -9,7 +9,7 @@ import { join, dirname } from 'node:path';
 import { tmpdir } from 'node:os';
 import { fileURLToPath } from 'node:url';
 
-const REPO = 'MogTylan/offline-public', TAG = 'preprod', NOM = 'offline-preprod.apk';
+const REPO = 'technomade-pro/offline-public', TAG = 'preprod', NOM = 'offline-preprod.apk';
 const gh = (...args) => execFileSync('gh', args, { encoding: 'utf8' });
 
 const run = process.argv[2] || gh('run', 'list', '-R', 'MogTylan/offline', '-w', 'APK', '-b', 'main', '-s', 'success', '-L', '1', '--json', 'databaseId', '--jq', '.[0].databaseId').trim();

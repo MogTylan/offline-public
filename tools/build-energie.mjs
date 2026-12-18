@@ -89,6 +89,6 @@ const fichier = join(out, 'energie.otiles');
 writeFileSync(fichier, Buffer.concat([tete, index, ...gz]));
 console.log(`energie : ${E.length} lignes, ${P.length} postes, ${G.length} gaz, ${H.length} hydrocarbures, ${C.length} centrales, ${(off / 1e6).toFixed(2)} Mo`);
 if (publier) {
-  execFileSync('gh', ['release', 'upload', 'cartes-2', fichier, '--clobber', '-R', 'MogTylan/offline-public'], { stdio: 'inherit' });
+  execFileSync('gh', ['release', 'upload', 'cartes-2', fichier, '--clobber', '-R', 'technomade-pro/offline-public'], { stdio: 'inherit' });
   console.log('Publié sur cartes-2');
 }
