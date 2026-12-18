@@ -1,7 +1,7 @@
 {
-  "versionCode": 146,
-  "versionName": "2.56\n\nOffline s'installe à côté de l'ancienne version : dans l'ancienne, Réglages › Sauvegarde › Sauvegarde automatique, choisissez un dossier ; dans la nouvelle, importez le fichier de ce dossier, puis désinstallez l'ancienne\nSauvegarde : choix des parties à importer, export et import corrigés\nRecherche : un mot ou une phrase traduits dans toutes les langues installées\nCarte : réseaux de l'énergie (lignes, postes, gaz, hydrocarbures, centrales)\nMoteurs de traduction et de lecture de photo téléchargés à part : application plus légère\nCode source public, licence GPL 3",
-  "version": "2.56",
-  "notes": "Offline s'installe à côté de l'ancienne version : dans l'ancienne, Réglages › Sauvegarde › Sauvegarde automatique, choisissez un dossier ; dans la nouvelle, importez le fichier de ce dossier, puis désinstallez l'ancienne\nSauvegarde : choix des parties à importer, export et import corrigés\nRecherche : un mot ou une phrase traduits dans toutes les langues installées\nCarte : réseaux de l'énergie (lignes, postes, gaz, hydrocarbures, centrales)\nMoteurs de traduction et de lecture de photo téléchargés à part : application plus légère\nCode source public, licence GPL 3",
-  "apk": "https://github.com/MogTylan/offline-public/releases/download/v2.56/offline-2.56.apk"
+  "versionCode": 149,
+  "versionName": "2.58\n\nNouveau look : gris carbone et or par défaut, huit couleurs au choix dans Réglages\nIcônes pleines dans des ronds, plus grandes\nAccueil : jauges de la batterie, du soleil et de la synchronisation ; tableau de bord en tuiles\nBarre du haut : bouton clair / sombre\nBarre du bas : page active en pastille, SOS et Accueil de même taille\nAccès directs proposés par ordre alphabétique",
+  "version": "2.58",
+  "notes": "Nouveau look : gris carbone et or par défaut, huit couleurs au choix dans Réglages\nIcônes pleines dans des ronds, plus grandes\nAccueil : jauges de la batterie, du soleil et de la synchronisation ; tableau de bord en tuiles\nBarre du haut : bouton clair / sombre\nBarre du bas : page active en pastille, SOS et Accueil de même taille\nAccès directs proposés par ordre alphabétique",
+  "apk": "https://github.com/technomade-pro/offline-public/releases/download/v2.58/offline-2.58.apk"
 }
